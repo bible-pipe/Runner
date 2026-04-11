@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Bible Runner - 성경 암기 3D 러닝 게임" />
+  <title>Bible Runner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/main-DGmTc8lF.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-kc-YgGQb.css">
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <!-- White-out overlay for ending -->
+  <div id="white-out-overlay"></div>
+
+  <!-- UI Overlay -->
+  <div id="ui-overlay">
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+      <div class="screen-content">
+        <h1 class="game-title">BIBLE<br/>RUNNER</h1>
+        <p class="subtitle">성경 말씀을 달리며 외우자!</p>
+        <div class="input-group">
+          <input type="text" id="player-name-input" placeholder="이름을 입력하세요" maxlength="20" />
+        </div>
+        <button id="start-btn" class="btn btn-primary">게임 시작</button>
+        <button id="leaderboard-btn-start" class="btn btn-secondary">랭킹 보기</button>
+      </div>
+    </div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen">
+      <div id="intro-bg"></div>
+      <div id="intro-ui">
+        <button id="proceed-btn" class="btn btn-accent">게임 진행</button>
+      </div>
+    </div>
+
+    <!-- Ending Screen -->
+    <div id="ending-screen" class="screen">
+      <div id="ending-bg"></div>
+      <div id="ending-ui">
+        <button id="ending-exit-btn" class="btn btn-primary">메인으로</button>
+      </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="screen">
+      <!-- Top Left: Verse UI -->
+      <div class="hud-left">
+        <div class="hud-verse">
+          <div id="hud-verse-ref" class="verse-ref"></div>
+          <div id="hud-verse-blank" class="verse-blank"></div>
+        </div>
+        
+        <!-- Booster Bar -->
+        <div class="hud-booster">
+          <div class="booster-label">⚡ BOOST</div>
+          <div class="booster-bar-bg">
+            <div id="booster-bar-fill" class="booster-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Top Right: Stats & Villain Distance UI -->
+      <div class="hud-right">
+        <div class="hud-stats">
+          <div class="stat-item">
+            <span class="hud-label">LEVEL</span>
+            <span id="hud-level-value">1</span>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <span class="hud-label">SCORE</span>
+            <span id="hud-score-value">0</span>
+          </div>
+          <div class="stat-separator"></div>
+          <div class="stat-item">
+            <span class="hud-label">COINS</span>
+            <span id="hud-coin-value">0</span>
+          </div>
+        </div>
+        
+        <div class="hud-villain">
+          <span class="villain-label">👹</span>
+          <div class="villain-bar-bg">
+            <div id="villain-bar-fill" class="villain-bar-fill"></div>
+          </div>
+        </div>
+        <div id="mute-btn" class="hud-mute">🔊</div>
+      </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="screen">
+      <div class="screen-content">
+        <h1 class="gameover-title">GAME OVER</h1>
+        <div class="final-stats">
+          <div class="stat-row"><span>SCORE</span><span id="final-score">0</span></div>
+          <div class="stat-row"><span>LEVEL</span><span id="final-level">1</span></div>
+          <div class="stat-row"><span>COINS</span><span id="final-coins">0</span></div>
+        </div>
+        <button id="submit-score-btn" class="btn btn-primary">점수 등록</button>
+        <button id="restart-btn" class="btn btn-secondary">다시 시작</button>
+        <button id="leaderboard-btn-gameover" class="btn btn-secondary">랭킹 보기</button>
+      </div>
+    </div>
+
+  </div>
+  
+  </div>
+
+    <div id="leaderboard-screen" class="screen">
+      <div class="screen-content">
+        <h1 class="leaderboard-title">🏆 RANKING</h1>
+        <div id="leaderboard-list" class="leaderboard-list"></div>
+        <div id="player-rank" class="player-rank"></div>
+        <button id="leaderboard-back-btn" class="btn btn-secondary">돌아가기</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
