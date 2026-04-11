@@ -1,4 +1,6 @@
 import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { OBJLoader } from 'three/examples/jsm/loaders/OBJLoader.js';
 
 /**
  * AssetLoader — placeholder-first asset loading.
@@ -7,6 +9,8 @@ import * as THREE from 'three';
 export class AssetLoader {
   constructor() {
     this.textureLoader = new THREE.TextureLoader();
+    this.gltfLoader = new GLTFLoader();
+    this.objLoader = new OBJLoader();
     this.cache = new Map();
   }
 
@@ -18,6 +22,73 @@ export class AssetLoader {
     const tex = this.textureLoader.load(url);
     this.cache.set(url, tex);
     return tex;
+  }
+
+  /**
+   * Load a GLB/GLTF model.
+   * Returns a promise that resolves to the GLTF object.
+   */
+  async loadGLB(url) {
+    if (this.cache.has(url)) return this.cache.get(url);
+    
+    return new Promise((resolve, reject) => {
+      this.gltfLoader.load(
+        url,
+        (gltf) => {
+          this.cache.set(url, gltf);
+          resolve(gltf);
+        },
+        undefined,
+        (error) => {
+          console.error(`Error loading GLB from ${url}:`, error);
+          reject(error);
+        }
+      );
+    });
+  }
+
+  /**
+   * Load an OBJ model.
+   */
+  async loadOBJ(url) {
+    if (this.cache.has(url)) return this.cache.get(url);
+    
+    return new Promise((resolve, reject) => {
+      this.objLoader.load(
+        url,
+        (obj) => {
+          this.cache.set(url, obj);
+          resolve(obj);
+        },
+        undefined,
+        (error) => {
+          console.error(`Error loading OBJ from ${url}:`, error);
+          reject(error);
+        }
+      );
+    });
+  }
+
+  /**
+   * Load an OBJ model.
+   */
+  async loadOBJ(url) {
+    if (this.cache.has(url)) return this.cache.get(url);
+    
+    return new Promise((resolve, reject) => {
+      this.objLoader.load(
+        url,
+        (obj) => {
+          this.cache.set(url, obj);
+          resolve(obj);
+        },
+        undefined,
+        (error) => {
+          console.error(`Error loading OBJ from ${url}:`, error);
+          reject(error);
+        }
+      );
+    });
   }
 
   /**
@@ -67,66 +138,217 @@ export class AssetLoader {
   }
 
   /**
+   * Preload all essential game assets
+   */
+  async preloadAssets() {
+    const assetsToLoad = [
+      { id: 'pine', path: '/assets/models/forest_tree_pine.glb' },
+      { id: 'oak', path: '/assets/models/forest_tree_oak.glb' },
+      { id: 'rock', path: '/assets/models/forest_rock_mossy.glb' },
+      { id: 'bush', path: '/assets/models/forest_bush.glb' },
+      { id: 'cloud_ridge', path: '/assets/models/cloud_ridge.glb' },
+    ];
+
+    // --- Pack Selected (Flower, Grass, Rock) ---
+    const packPath = '/assets/Ultimate_Stylized_Nature_Pack/glTF/';
+    const objPath = '/assets/Ultimate_Stylized_Nature_Pack/OBJ/';
+
+    for (let i = 1; i <= 5; i++) {
+        assetsToLoad.push({ id: `pack_flower_${i}`, path: `${packPath}Flower_${i}_Clump.gltf` });
+    }
+    assetsToLoad.push({ id: 'pack_grass_large', path: `${packPath}Grass_Large_Extruded.gltf` });
+
+    const rockAssets = [];
+    for (let i = 1; i <= 5; i++) {
+        if (i === 4) continue; // Skip Rock_4 as requested
+        rockAssets.push({ id: `pack_rock_${i}`, path: `${objPath}Rock_${i}.obj` });
+    }
+
+    const mountainAssets = [];
+    for (let i = 1; i <= 8; i++) {
+        mountainAssets.push({ id: `mountain_0${i}`, path: `/assets/models/mountain_0${i}.glb` });
+    }
+
+    const gltfPromises = [...assetsToLoad, ...mountainAssets].map(asset => this.loadGLB(asset.path).then(gltf => {
+      this.cache.set(asset.id, gltf);
+    }));
+
+    const objPromises = rockAssets.map(asset => this.loadOBJ(asset.path).then(obj => {
+      this.cache.set(asset.id, obj);
+    }));
+
+    return Promise.all([...gltfPromises, ...objPromises]);
+  }
+
+  /**
+   * Helper to get a pre-processed model clone
+   */
+  _getModel(id, scale = 1.0, castShadow = true) {
+    const asset = this.cache.get(id);
+    if (!asset) return null;
+
+    const model = (asset.scene) ? asset.scene.clone() : asset.clone();
+    
+    model.scale.set(scale, scale, scale);
+    model.traverse((node) => {
+      if (node.isMesh) {
+        node.castShadow = castShadow;
+        node.receiveShadow = true;
+      }
+    });
+    return model;
+  }
+
+  createPackRock(idx) { return this._getModel(`pack_rock_${idx}`, 1.2); }
+  createPackFlower(idx) { return this._getModel(`pack_flower_${idx}`, 1.3); }
+  createPackGrassLarge() { return this._getModel('pack_grass_large', 1.8); }
+
+  createPineMesh() {
+    return this._getModel('pine', 1.5);
+  }
+
+  createOakMesh() {
+    return this._getModel('oak', 1.8);
+  }
+
+  createRockMesh() {
+    return this._getModel('rock', 1.0);
+  }
+
+  createBushMesh() {
+    return this._getModel('bush', 1.0);
+  }
+
+
+
+  /**
    * Placeholder coin mesh
    */
   createCoinMesh() {
-    const geo = new THREE.CylinderGeometry(0.4, 0.4, 0.08, 16);
-    const mat = new THREE.MeshStandardMaterial({
-      color: 0xffd700,
-      metalness: 0.8,
-      roughness: 0.2,
-      emissive: 0xffaa00,
-      emissiveIntensity: 0.3
-    });
-    const mesh = new THREE.Mesh(geo, mat);
-    mesh.rotation.z = Math.PI / 2;
-    mesh.castShadow = true;
-    return mesh;
-  }
-
-  /**
-   * Placeholder obstacle mesh
-   */
-  createObstacleMesh() {
-    const geo = new THREE.BoxGeometry(1.2, 1.2, 1.2);
-    const mat = new THREE.MeshStandardMaterial({
-      color: 0xff3333,
-      roughness: 0.6,
-      metalness: 0.1
-    });
-    const mesh = new THREE.Mesh(geo, mat);
-    mesh.castShadow = true;
-    mesh.receiveShadow = true;
-    return mesh;
-  }
-
-  /**
-   * Placeholder tree mesh
-   */
-  createTreeMesh() {
     const group = new THREE.Group();
+    
+    // Create Gradient Texture for Gold Coin
+    const canvas = document.createElement('canvas');
+    canvas.width = 64; canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    const grad = ctx.createLinearGradient(0, 0, 0, 64);
+    grad.addColorStop(0, '#fff3a1'); // Light shine
+    grad.addColorStop(0.5, '#ffd700'); // Gold
+    grad.addColorStop(1, '#a67c00'); // Darker gold/bronze
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 64, 64);
+    const goldTex = new THREE.CanvasTexture(canvas);
 
-    // Trunk
-    const trunkGeo = new THREE.CylinderGeometry(0.15, 0.2, 1.5, 6);
-    const trunkMat = new THREE.MeshStandardMaterial({ color: 0x8B4513 });
-    const trunk = new THREE.Mesh(trunkGeo, trunkMat);
-    trunk.position.y = 0.75;
-    trunk.castShadow = true;
-    group.add(trunk);
-
-    // Foliage
-    const foliageGeo = new THREE.ConeGeometry(0.8, 2, 8);
-    const foliageMat = new THREE.MeshStandardMaterial({
-      color: 0x228B22,
-      roughness: 0.8
+    // Increased size by 30% (Current 0.16 -> 0.21)
+    const geo = new THREE.CylinderGeometry(0.21, 0.21, 0.05, 16);
+    const mat = new THREE.MeshStandardMaterial({
+      map: goldTex,        
+      color: 0xffffff,     
+      metalness: 1.0,
+      roughness: 0.1,
+      emissive: 0xffd700, 
+      emissiveIntensity: 0.9
     });
-    const foliage = new THREE.Mesh(foliageGeo, foliageMat);
-    foliage.position.y = 2.2;
-    foliage.castShadow = true;
-    group.add(foliage);
+    const coin = new THREE.Mesh(geo, mat);
+    coin.rotation.z = Math.PI / 2;
+    coin.castShadow = true;
+    group.add(coin);
+
+    // Add slightly larger "sparkles"
+    const sparkleGeo = new THREE.PlaneGeometry(0.05, 0.05); 
+    const sparkleMat = new THREE.MeshBasicMaterial({
+      color: 0xffffff,
+      transparent: true,
+      opacity: 0.8,
+      side: THREE.DoubleSide,
+      blending: THREE.AdditiveBlending
+    });
+
+    for (let i = 0; i < 4; i++) {
+        const sparkle = new THREE.Mesh(sparkleGeo, sparkleMat.clone());
+        const angle = (i / 4) * Math.PI * 2;
+        const radius = 0.23; // Adjusted for new coin size
+        sparkle.position.set(0, Math.cos(angle) * radius, Math.sin(angle) * radius);
+        sparkle.name = `sparkle_${i}`;
+        sparkle.userData = {
+          baseScale: 0.25 + (i * 0.05), // Slightly larger scales
+          timeOffset: i * 0.5        
+        };
+        group.add(sparkle);
+    }
 
     return group;
   }
+
+  /**
+   * Placeholder obstacle mesh - we'll use a rock or stone
+   */
+  createObstacleMesh() {
+    const model = this._getModel('rock', 1.5, true);
+    if (model) return model;
+
+    // Fallback if not loaded
+    const geo = new THREE.BoxGeometry(1.2, 1.2, 1.2);
+    const mat = new THREE.MeshStandardMaterial({ color: 0xff3333 });
+    return new THREE.Mesh(geo, mat);
+  }
+
+  /**
+   * Real Tree model from GLB
+   */
+  createTreeMesh() {
+    // Alternate between pine and oak IDs
+    const treeId = Math.random() > 0.5 ? 'pine' : 'oak';
+    const model = this._getModel(treeId, 2.5, true);
+    if (model) return model;
+
+    // Fallback
+    const group = new THREE.Group();
+    const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.2, 1.5, 6), new THREE.MeshStandardMaterial({ color: 0x8B4513 }));
+    trunk.position.y = 0.75;
+    group.add(trunk);
+    const foliage = new THREE.Mesh(new THREE.ConeGeometry(0.8, 2, 8), new THREE.MeshStandardMaterial({ color: 0x228B22 }));
+    foliage.position.y = 2.2;
+    group.add(foliage);
+    return group;
+  }
+
+  createFlowerMesh() {
+    return this._getModel('bush', 1.2, false) || new THREE.Group();
+  }
+
+  createStoneMesh() {
+    return this._getModel('rock', 1.0, false) || new THREE.Group();
+  }
+
+  createRockMesh() {
+    return this._getModel('rock', 2.0, true) || new THREE.Group();
+  }
+
+  createCloudMesh() {
+    const model = this._getModel('cloud_ridge', 1.0, false);
+    if (model) {
+      model.traverse(node => {
+        if (node.isMesh && node.material) {
+          node.material.transparent = true;
+          node.material.opacity = 0.55; // Slightly transparent as requested
+          node.material.depthWrite = false; // Prevents transparency artifacts with fog/mountains
+          node.material.needsUpdate = true;
+        }
+      });
+    }
+    return model;
+  }
+
+  createMountain(idx) {
+    const id = `mountain_0${idx}`;
+    return this._getModel(id, 1.0, true);
+  }
+
+  createBushMesh() {
+    return this._getModel('bush', 1.0);
+  }
+
 
   /**
    * Placeholder player mesh
@@ -189,53 +411,44 @@ export class AssetLoader {
    * Create a track segment mesh
    */
   createTrackSegmentMesh() {
-    const geo = new THREE.PlaneGeometry(6, 20);
-    const mat = new THREE.MeshStandardMaterial({
-      color: 0x333355,
+    const group = new THREE.Group();
+    
+    // 1. The Main Path (Solid Sand Color)
+    const pathGeo = new THREE.PlaneGeometry(6, 20.02);
+    const pathMat = new THREE.MeshStandardMaterial({
+      color: '#e8d5b5',
       roughness: 0.9,
       metalness: 0.0,
       side: THREE.DoubleSide
     });
-    const mesh = new THREE.Mesh(geo, mat);
-    mesh.rotation.x = -Math.PI / 2;
-    mesh.receiveShadow = true;
+    
+    const pathMesh = new THREE.Mesh(pathGeo, pathMat);
+    pathMesh.rotation.x = -Math.PI / 2;
+    pathMesh.receiveShadow = true;
+    pathMesh.position.y = 0.02; // Slightly above ground to prevent Z-fighting
+    group.add(pathMesh);
 
-    // Lane lines
-    const lineGeo = new THREE.PlaneGeometry(0.05, 20);
-    const lineMat = new THREE.MeshBasicMaterial({
-      color: 0x666688,
-      side: THREE.DoubleSide
+    // 2. 3D Borders/Curbs (Animal Crossing Style)
+    // Using simple box geometry to provide a tangible edge
+    const borderGeo = new THREE.BoxGeometry(0.3, 0.2, 20.02);
+    const borderMat = new THREE.MeshStandardMaterial({
+      color: '#8b4513', // Dark earth brown
+      roughness: 0.8
     });
 
-    const line1 = new THREE.Mesh(lineGeo, lineMat);
-    line1.rotation.x = -Math.PI / 2;
-    line1.position.set(-1, 0.01, 0);
-    mesh.add(line1);
+    const leftBorder = new THREE.Mesh(borderGeo, borderMat);
+    leftBorder.position.set(-3, 0.1, 0);
+    leftBorder.castShadow = true;
+    group.add(leftBorder);
 
-    const line2 = new THREE.Mesh(lineGeo, lineMat);
-    line2.rotation.x = -Math.PI / 2;
-    line2.position.set(1, 0.01, 0);
-    mesh.add(line2);
+    const rightBorder = new THREE.Mesh(borderGeo, borderMat);
+    rightBorder.position.set(3, 0.1, 0);
+    rightBorder.castShadow = true;
+    group.add(rightBorder);
 
-    // Edge lines
-    const edgeGeo = new THREE.PlaneGeometry(0.1, 20);
-    const edgeMat = new THREE.MeshBasicMaterial({
-      color: 0xc44dff,
-      side: THREE.DoubleSide
-    });
-
-    const edge1 = new THREE.Mesh(edgeGeo, edgeMat);
-    edge1.rotation.x = -Math.PI / 2;
-    edge1.position.set(-3, 0.01, 0);
-    mesh.add(edge1);
-
-    const edge2 = new THREE.Mesh(edgeGeo, edgeMat);
-    edge2.rotation.x = -Math.PI / 2;
-    edge2.position.set(3, 0.01, 0);
-    mesh.add(edge2);
-
-    return mesh;
+    return group;
   }
+
 
   /**
    * Lightweight floating text sprite
@@ -265,35 +478,30 @@ export class AssetLoader {
   }
 
   /**
-   * Magnet Power-up mesh (horseshoe shape)
+   * Magnet Power-up
    */
   createMagnetMesh() {
-    const group = new THREE.Group();
+    const canvas = document.createElement('canvas');
+    canvas.width = 128;
+    canvas.height = 128;
+    const ctx = canvas.getContext('2d');
     
-    const geo = new THREE.CylinderGeometry(0.3, 0.3, 0.2, 16, 1, false, 0, Math.PI);
-    const mat = new THREE.MeshStandardMaterial({ 
-      color: 0xee2222, 
-      roughness: 0.3,
-      metalness: 0.4
-    });
-    const arc = new THREE.Mesh(geo, mat);
-    arc.rotation.x = Math.PI / 2;
-    arc.position.y = 0.3;
+    ctx.font = '80px Arial';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
     
-    const poleGeo = new THREE.BoxGeometry(0.2, 0.3, 0.2);
-    const poleMat = new THREE.MeshStandardMaterial({ color: 0xdddddd });
+    // Nice yellow/orange glow behind the magnet emoji
+    ctx.shadowColor = 'rgba(255, 200, 50, 0.8)';
+    ctx.shadowBlur = 15;
+    ctx.fillText('🧲', 64, 64);
     
-    const pole1 = new THREE.Mesh(poleGeo, poleMat);
-    pole1.position.set(0.3, 0.15, 0);
-    const pole2 = new THREE.Mesh(poleGeo, poleMat);
-    pole2.position.set(-0.3, 0.15, 0);
+    const texture = new THREE.CanvasTexture(canvas);
+    const mat = new THREE.SpriteMaterial({ map: texture, transparent: true });
     
-    group.add(arc);
-    group.add(pole1);
-    group.add(pole2);
+    const sprite = new THREE.Sprite(mat);
+    sprite.scale.set(1.5, 1.5, 1);
     
-    group.scale.set(1.5, 1.5, 1.5);
-    return group;
+    return sprite;
   }
 }
 

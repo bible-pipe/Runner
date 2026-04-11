@@ -83,7 +83,13 @@ export async function fetchActiveVerses() {
     console.error('Failed to fetch verses:', error);
     return null;
   }
-  return data;
+
+  // Map database fields to game's expected names
+  return data.map(v => ({
+    ...v,
+    full: v.full_text,
+    wrongWords: v.wrong_words
+  }));
 }
 
 /**

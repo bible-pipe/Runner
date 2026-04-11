@@ -13,20 +13,23 @@ export class CollisionSystem {
     const playerCollider = player.getCollider();
 
     for (const obj of activeObjects) {
-      if (obj.collected || obj.type === 'tree') continue;
+      if (obj.collected || obj.type === 'tree' || obj.noCollision) continue;
 
-      const objPos = obj.mesh.position;
-      const playerPos = player.getPosition();
+      // Use World Position since some objects might be nested (though now they are in scene)
+      if (!this._objPos) this._objPos = new THREE.Vector3();
+      obj.mesh.getWorldPosition(this._objPos);
 
-      // Simple distance check first (optimization)
-      const dz = Math.abs(objPos.z - playerPos.z);
-      if (dz > 5) continue; // Increased from 2 for high-speed reliability
-
-      const dx = Math.abs(objPos.x - playerPos.x);
-      if (dx > 1.5) continue;
-
-      // More precise check
-      const dist = playerPos.distanceTo(objPos);
+      // Precise 3D check instead of naive Z check (since the track curves now)
+      const playerPos = player.getPosition().clone();
+      playerPos.y += 0.9; // Shift from feet to center for better distance matching
+      
+      const checkPos = this._objPos.clone();
+      // If the object is a buried obstacle, treat its collision center as slightly higher 
+      // (effectively 0.5m above its mesh position)
+      if (obj.type === 'obstacle') {
+        checkPos.y += 0.5; 
+      }
+      const dist = playerPos.distanceTo(checkPos);
 
       let threshold;
       switch (obj.type) {
@@ -51,6 +54,11 @@ export class CollisionSystem {
       }
 
       if (dist < threshold) {
+        // --- DEBUG LOG ---
+        console.warn(`[Collision] Hit ${obj.type} at distance ${dist.toFixed(2)}m (Threshold: ${threshold}m)`);
+        console.warn(`Object Pos: X:${this._objPos.x.toFixed(1)}, Y:${this._objPos.y.toFixed(1)}, Z:${this._objPos.z.toFixed(1)}`);
+        console.warn(`Player Pos: X:${playerPos.x.toFixed(1)}, Y:${playerPos.y.toFixed(1)}, Z:${playerPos.z.toFixed(1)}`);
+        
         collisions.push({
           type: obj.type,
           object: obj

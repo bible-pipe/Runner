@@ -13,6 +13,9 @@
 <body>
   <canvas id="game-canvas"></canvas>
 
+  <!-- White-out overlay for ending -->
+  <div id="white-out-overlay"></div>
+
   <!-- UI Overlay -->
   <div id="ui-overlay">
     <!-- Start Screen -->
@@ -25,6 +28,22 @@
         </div>
         <button id="start-btn" class="btn btn-primary">게임 시작</button>
         <button id="leaderboard-btn-start" class="btn btn-secondary">랭킹 보기</button>
+      </div>
+    </div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen">
+      <div id="intro-bg"></div>
+      <div id="intro-ui">
+        <button id="proceed-btn" class="btn btn-accent">게임 진행</button>
+      </div>
+    </div>
+
+    <!-- Ending Screen -->
+    <div id="ending-screen" class="screen">
+      <div id="ending-bg"></div>
+      <div id="ending-ui">
+        <button id="ending-exit-btn" class="btn btn-primary">메인으로</button>
       </div>
     </div>
 
@@ -71,6 +90,7 @@
             <div id="villain-bar-fill" class="villain-bar-fill"></div>
           </div>
         </div>
+        <div id="mute-btn" class="hud-mute">🔊</div>
       </div>
     </div>
 

@@ -6,13 +6,20 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "meshy:gen": "node src/scripts/meshy_batch_gen.js",
+    "meshy:monitor": "node src/scripts/meshy_batch_monitor.js",
+    "meshy:deploy": "node src/scripts/meshy_deploy.js",
+    "meshy:refine": "node src/scripts/meshy_refine_best.js",
+    "meshy:monitor-refine": "node src/scripts/meshy_refine_monitor.js",
+    "meshy:deploy-refined": "node src/scripts/meshy_deploy_refined.js"
   },
   "dependencies": {
-    "three": "^0.170.0",
-    "@supabase/supabase-js": "^2.47.0"
+    "@supabase/supabase-js": "^2.47.0",
+    "three": "^0.170.0"
   },
   "devDependencies": {
+    "dotenv": "^17.3.1",
     "vite": "^6.0.0"
   }
 }

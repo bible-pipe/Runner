@@ -10,6 +10,8 @@ export class UIManager {
     this.hud = document.getElementById('hud');
     this.gameoverScreen = document.getElementById('gameover-screen');
     this.leaderboardScreen = document.getElementById('leaderboard-screen');
+    this.introScreen = document.getElementById('intro-screen');
+    this.endingScreen = document.getElementById('ending-screen');
 
     // HUD elements
     this.scoreValue = document.getElementById('hud-score-value');
@@ -28,6 +30,7 @@ export class UIManager {
     // Leaderboard elements
     this.leaderboardList = document.getElementById('leaderboard-list');
     this.playerRank = document.getElementById('player-rank');
+    this.muteBtn = document.getElementById('mute-btn');
 
     this._previousScreen = null;
 
@@ -36,11 +39,34 @@ export class UIManager {
 
   _initEvents() {
     // Start button
-    document.getElementById('start-btn').addEventListener('click', () => {
-      const name = document.getElementById('player-name-input').value.trim();
-      this._hideAllScreens();
-      this.game.startGame(name || 'Player');
-    });
+    const startBtn = document.getElementById('start-btn');
+    if (startBtn) {
+      startBtn.addEventListener('click', () => {
+        const nameInput = document.getElementById('player-name-input');
+        this._pendingPlayerName = nameInput.value.trim() || 'Player';
+        this._hideAllScreens();
+        this._showScreen(this.introScreen);
+      });
+    }
+
+    // Proceed (from Intro)
+    const proceedBtn = document.getElementById('proceed-btn');
+    if (proceedBtn) {
+      proceedBtn.addEventListener('click', () => {
+        this._hideAllScreens();
+        this.game.startGame(this._pendingPlayerName);
+      });
+    }
+
+    // Ending Exit button
+    const endingExitBtn = document.getElementById('ending-exit-btn');
+    if (endingExitBtn) {
+      endingExitBtn.addEventListener('click', () => {
+        this.game.audioManager.stopAllBGM();
+        this._hideAllScreens();
+        this.showStartScreen();
+      });
+    }
 
     // Restart button
     document.getElementById('restart-btn').addEventListener('click', () => {
@@ -87,6 +113,14 @@ export class UIManager {
         this._showScreen(this.gameoverScreen);
       }
     });
+
+    // Mute toggle
+    if (this.muteBtn) {
+      this.muteBtn.addEventListener('click', () => {
+        const isMuted = this.game.audioManager.toggleMute();
+        this.muteBtn.textContent = isMuted ? '🔇' : '🔊';
+      });
+    }
   }
 
   _hideAllScreens() {
@@ -94,6 +128,8 @@ export class UIManager {
     this.hud.classList.remove('active');
     this.gameoverScreen.classList.remove('active');
     this.leaderboardScreen.classList.remove('active');
+    this.introScreen.classList.remove('active');
+    this.endingScreen.classList.remove('active');
   }
 
   _showScreen(screen) {
@@ -122,6 +158,21 @@ export class UIManager {
     btn.textContent = '점수 등록';
 
     this._showScreen(this.gameoverScreen);
+  }
+
+  showEndingScreen() {
+    this._hideAllScreens();
+    this._showScreen(this.endingScreen);
+  }
+
+  async autoSubmitScore(name, score, level) {
+    console.log(`Auto-submitting score: ${score} for ${name}`);
+    try {
+      await submitScore(name, score, level);
+      console.log('Score auto-submitted successfully!');
+    } catch (err) {
+      console.error('Score auto-submit error:', err);
+    }
   }
 
   async _showLeaderboard() {

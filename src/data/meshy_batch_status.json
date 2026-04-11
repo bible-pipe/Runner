@@ -1,0 +1,693 @@
+[
+  {
+    "taskId": "019d1fed-7ad4-70f7-95a9-306c263db012",
+    "assetId": "flower1",
+    "category": "flowers",
+    "variation": 1,
+    "prompt": "small yellow wild flower, simple petals, cute stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:11.982Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-7ad4-70f7-95a9-306c263db012/output/model.glb?Expires=4927910400&Signature=rNiHreELvjc7o~tHozBj0U5lZMBQ2Sm~8hEehey1uZmkS~twgAgfgSq-rwvUZXmsZX~B599JvkrT8nvKE9UzKjM9wzBRLgGy127ioG35bwmqzkHV2FsqcRujnnG~nWdRNY5k3nZPC1cfglJE9Vf2Mgs9hRAYtw28sVyhL6RwkUcz6NeiH9yjOOnipJCNL5~hfcw6tLgAOa8qhaQW3xhv8m0PM~KPMqh6jLFbnKStOhcp9Gf-h1pTx~MEy2QCSbExKk68X3-iM0uv~H3juDufDKEGiWPPfAnVKSDU1eM8UuI1nV4Pms7CQvdPO3CAJQty9PhX0fDOAXLCAAopqfgN~A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-7ad4-70f7-95a9-306c263db012/output/model.fbx?Expires=4927910400&Signature=PqSAPpFr174a9t6tI1zIOXoI~0qfX6ZTNx5o~iGys1DTa~1aH6jgkvyPimeV9s0rHo89B1T-1D~lPuzki~Vf~-~Cm~nkG2fcRU~xfxp6EB63GA2bypSXhYkbQONE9NsQ3-ZYaCi3dkK-AjKapuzBm54O993k1AhpSp3uWzRzXkk8RNhZnbUcy-KJWiVhmOLCWdpgA3zFBth5Jyw~1DPPK4K9MDxoGBhNQlX2XRNK~vz4QXer9ZeBQHWZdoXURNzlcGVyQGEsi7IH~w2I7H70deqtz7x9-KXgykslC5Fbq2BDWLu7UO0HwSvUFQlkkKL-765kWd9DeCbjbixT2wFNqQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-7ad4-70f7-95a9-306c263db012/output/model.usdz?Expires=4927910400&Signature=iKpVHfpo6akCnHwFV4dXfcKQLct8pYuOw2H46F6HM1G--vdxuB65Y0juncM2L-jo1fYgaFaPHptg2zK7m1QCTT76jzhKZIKhrjGUsj8HfS2reVngZ8HQkKZNTQX3LJaN9pSzS8Vo3M2rQnWLmlwF1zgWjobF8P3CxUgRF3-y0vP4e6jLS27lc1MfmaR4Se02MIvIed9vsvw5Wxe9~w1EhfDuheCaPxRB6QqCJEDi~LDQxwNyAQes99mPGTYQABnDZkGe7M0ipKZO6krGWzl2hCjE-Xvz3ukrOlGaNipatFLPtgk5Pa~wRzPb6rCHLTG2J9~wy6t9soye9g~SjtdHNg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-7ad4-70f7-95a9-306c263db012/output/model.obj?Expires=4927910400&Signature=Fds--zPc1X4U9K8-tzNbM1Q8M0xCwlrYPMjKU4SI9eF4dNoMY6PhMj~2tudo4RsfNENl3Hf3SMu0rH7a8EyeMq0nj08eNjem0X0aL7h~L0X2UnCbYGbgDvImFLL3EZjS6xcPt2f6wLIQxO0jNjj9gt-uTRvY4uPSUGkzODC5FTbDwT7VKjuaAX8gFc8KMSUtsDSXkd0lTc6ZU~1i84ZLJc8JzVVTgzoDpP5uU8Tz~0Cr9cYVU0dNe2ASItvSlh19gPuslbL-5m4nac2Umt7j2L1IiFbKL7xiP-XkraiuImsxpyoHn8DP546qSZynpEe0GXoEMadFGGtqduu0GTOoJw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-7ad4-70f7-95a9-306c263db012/output/model.stl?Expires=4927910400&Signature=YP6zyb0XD5GlWCQfvvXJXqyL1TfM7zh7sx7AMW0y4Dv8xsyeUTz59Yj3bGk3uo808QrpWjnShzc~eNCnVPEOcVqkS4YB0zdeEBVHfGlTIPFqt-O-GgPudighwTpGH~n2~LQPOpkeMlG3iLln3DYYQqLZGoXjRiGDH0~JtfNpP3hRn-pq5EbwghfYLhVXaWXa0NBlfVXByaQxLlaVlg6CCc0umZwmwf2rX-jKxTg5AU1K~VJGxZW~TLuloINVkcLZYjKA5haS~2VgaEhJpZBznyeTEvw8ri2HdoYeeehW1rtVFERdMNt2EEqYKRC8t~hvfiGv1X9QonPdzN3CNfUF5A__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-880d-7383-b537-a732526eeb6f",
+    "assetId": "flower1",
+    "category": "flowers",
+    "variation": 2,
+    "prompt": "small yellow wild flower, simple petals, cute stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:14.170Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-880d-7383-b537-a732526eeb6f/output/model.glb?Expires=4927910400&Signature=f68VTW2GdFWr9KjpURa9C4J0E4xtx75gCqMS9m1I7im0~hFXynBljoSJ1eiyhBwoftbO1teDbq09PgvDPZxa~3MinyxT2tWoeRqcJU4X659tWFZ27NdP7IMCEcEWlkHPvHaHxZHrZwyDk99neLtrc4NaAdO3bTzsrV4oSWVGB-BB~bwL-1GpPj428JPy7zNCG-B9bpSDJybKGD9MxnjaS2Nuid~cSctq9gyznsVgOeIRvYdu3ddc1tu-9tJjxtbrHZYWcU~wUCp3H978-mrJEcbR3VsmPuIVFv5xbTvnPnxdB3fW-QYhjhCVExs1Hf5neNxGEoFkvlECmGq0n6C5Cw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-880d-7383-b537-a732526eeb6f/output/model.fbx?Expires=4927910400&Signature=Wi7PWnn7MPoXMKcHuVNGQtT6q0k75LMrvjsHauF9A4S-MOccpsKGZMu75XEiL8ac1pEocjVNz7lB-UioU17XYZYCMyWAkgt17B6HP09XyqrCJdUQHB3RdJO9f02uHVkY9MKoU0LHlo3Wd3vte82L6wNcd-QzUXndE3hlgjGj0llx8Sfwgk~nMclUJZlDPMYzQlKotfTTUIQMpkk-Eey6qO6O3fmxW5JM4n0UVZsEkG~5HUtlkm7tW~aNEqJbEwyQ7oZFfPsSIjniqNTm9nieyWV9jbrQBwgkkRN-FWA4Ftr~n4DlDFGtje~l790tFEapUwvAAi5FVoe55J60aFILvw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-880d-7383-b537-a732526eeb6f/output/model.usdz?Expires=4927910400&Signature=CEOUmFIQ-~U5AzSEbkq3GNAhNiX2jlQ65O9MqkRN3LjD-fmc1O7WAf1wkGX6G-Z7nIxsmtqn~R1HU16OWn6RPYnr-ueghqOjPXIhrUARlO0Q5VaajvYQmsF3axAbzcS0ByO~SE8-JlY3GaI7dLta6wYAoBDvEGvKB37XhcpXDFIWAQA~~gZh71RN3W63hSoBHeFJUztrgv9giamRC4h9TQWrQ9ZHTXVJXgJi9jn3vt0M0LvE7jCycmBF~NFpVbKVGeLN10fZM~r5VdQBIANbEdh6-FKjUfEjNwHmeIFw8R12H~Vp0HO98dzy--UTuz7O4PTJmXGSxeyYo0ybzWkh7g__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-880d-7383-b537-a732526eeb6f/output/model.obj?Expires=4927910400&Signature=Ef6pGaQt24dQC2sOeUJnNFbJwz-3P4bnMJJk-yHxOeXNJSM~1K1mq~n532k4s974GZ1xx4EGo~S1RoNHU6thkMqEHQey9kYkwmuFKRk7d~QgbCBCipIhpQzkjquLyO4qshRaN33gjY8UdnAYag9VZHi4Xvre7bh7Tfgvm15-oiH9VGFh06--cduDbPLdSBfff-pSsTEZD7HY6JZGEV~UjevYGkGjqbsO~JuwjThx1BjNNLUuTEU~hHlkUNOeY3-LkhWx88So6CljzKA68EpG6zWaHIVPKW~8YP7VvRyg90nmliJ3vaO8tW8J~zh0QoMAH4t7D~x~VPFDUxj0n0l6bA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-880d-7383-b537-a732526eeb6f/output/model.stl?Expires=4927910400&Signature=OpSZetv0yfwbi~dksPGVhRAPdKT8V5vFyLLfCTgwWFs22eOgPY-NBEaptcBmi3MzmviX6t5hk~n~01chsTzh37yiTOWQ~6eHNPjYkwEiZIOshe1TmIunAcV-J3fMs8V1cJKyseyXzH-XjwWhDWKUo8ba655N9RCjnYrC-1byezWbxSsLmH4LJSPozX4EpBnBwrXzH2WDjW-bqsJznJHAIL616FRS6nfDKZXClAdiU~63WbWo92sj5HpVzrk8hb0lR2FImPqX-HK~uAq7kADjL~04LoKw-QtALac~zhGSNu546ONmEtdpA7j8RF20WEAuIVT-QMwsQAxnWy4LFKtrpA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-9098-70f7-88f0-4cedcb3a0ed2",
+    "assetId": "flower1",
+    "category": "flowers",
+    "variation": 3,
+    "prompt": "small yellow wild flower, simple petals, cute stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:16.363Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9098-70f7-88f0-4cedcb3a0ed2/output/model.glb?Expires=4927910400&Signature=CjLyr9v8mz4EFhjpnvtb3MU2WjEg3AEvacngW7wxUzjZcOCGfDxhB44JDU4tBj2DFw86CdPVNUHJWLiasI6l9wy2AnscJJs2c8KgxpcWFlXzbvkTbVuyISxo4NKHTVCyOe9-ATMBV3d09zDM2E0Ltex6BPNt52zeFYo3me-opophQYmpaD8aEbUq~KRyrbJFn3t~TngGtY9PQXKBoLpnkBB9R~ONDdtgln0duK5EsqdFHJQCZkHgb0M8ymqQfR0Y0qXO6ll~H2FrZrExEWQxG8y5ddYYJY4~M6Kc9WV0Q00tTmWJ8VysOYAiJIM8qO8btybaA8AiUOGcFKlg4SjNlg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9098-70f7-88f0-4cedcb3a0ed2/output/model.fbx?Expires=4927910400&Signature=ACnjHWQ3kMjwGKCfecOljszC-uwh1jVCNNqACDxrBpKhvs07B8CiVflMZuocX~vm24mXaNNLZriPnSB8CO5kuPz17GLmwaHnEBneI0rKMP5zm6K4zCYnv9ErsWPZSZw-~DEddiXqcuppDK0gJwj9OBZrMMq1RrXQAezQG3~Ma2GaVKjFKoq9ev7SsPU4uqUoaRlt8RLCA8aGDalv8aEF--YQcWgUX7VVUAqa0ZbVfsT5bPcA1k1Uaqb5EH18mOazGbmTMZ4MhGqtGJPYRu0kKEyrxjgE01cUFMUvNO8361aVUBwVYuPbbbupSRdV8Js5G1leE0NI5F2vTY~cksBVRQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9098-70f7-88f0-4cedcb3a0ed2/output/model.usdz?Expires=4927910400&Signature=OobtsoWXuR~DRwRo0Kgdr4wLcXXDMGBwp4Qvokb3sWJYQeRMA9GStbmA5COURwSkmPSLfL8yMTrq-DXGSVLgBhML-DFJsYtxk~289qAntTY71UCbBTRxRM9Xk0DH49fYBS9p2Xsho2K1MXbSlshCkqirUVjUz~RZflF7n8W7e2ISs0iL~3gYxGtdP3RXynmqUGTbfYBxSh8ahSFDmZcNHvi~1tpQzIEWbW3sh~YQlZN9~-4cl0rtRteaWBX7XFyTDyt9Au-oPdP~3ahTzIHRM3IRBOAV92jzf9bkg~Z45KVRkHjCG9znUPzClZBEm1TNjrmgQjCMMTt1UoMG1LSk3g__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9098-70f7-88f0-4cedcb3a0ed2/output/model.obj?Expires=4927910400&Signature=qOsYPQkoeBOrHjwGJAUNZ6fBSO~7AYBxW2QyJ21IacKDRERqXFaRfzTSfS3joVToz~nJgZszNHqpcmOXy-zlXOLZZ7tDZnJ9UDc456qIUge~Kubg1M25k-rVUAZQvBQGwsa5qeWcbiwuTni3h3ZMtDYsYtS10uE929PLiGJlLV7~5HHA-IiGTN1c0pKNg3ZrkIhFuzQzpEaUGO3evujgNMHwOyvW5kkUFQNS-Q-1NsWLrXYgHArSr7iUn2yyla8UQqp-TibsDbbnfYYPdZfArZaRVQ2XhEoCq8g7B~naygHG296Ygq6b3~JVZPUSxfDLW6LKJZBtkTDHx4unzntq3A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9098-70f7-88f0-4cedcb3a0ed2/output/model.stl?Expires=4927910400&Signature=hwxLE4VLSwHixrAP-wdhyQFctUy2tDXiHiDL8CyM37I~3V8H5QN4HpIisCwmDKlT2gY1Kg07h7hCEzqhf0FV7R7sUJUzG3f8L3SbllcloEvYMmA8XY9AhEXjA1vaCBs4dv9UK5OZxFIuFXCsKURBC3vFUc-uJM8oHrr1BiPV~On-Db1eOhROoUA8aAFT27MfRnoEOgrJ9TIyBrch0kWn0C~UHF2f8ksoXqgaS9d4uXR-mLhcKEzfIJ8sTY9uXCiEAMtuuYcX0vPL0lUM25WO6Lnwx1aSnKvDtp0DdyIY9fB8fIeZAJB2nKuoqMuVwaIWPAzrriozpoP9pITRoXsqZA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-9933-7386-ae74-701b40b7ec67",
+    "assetId": "flower1",
+    "category": "flowers",
+    "variation": 4,
+    "prompt": "small yellow wild flower, simple petals, cute stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:18.563Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9933-7386-ae74-701b40b7ec67/output/model.glb?Expires=4927910400&Signature=VkvrpdvtVpEcBZHVf38GgRnKAWgmKYFlWnSR1LoZXLjSBND9tV6evWMLXPfE052sAYkdswDvqHBKFmMPAP3SD3MR3QWOrXReJ6pvwvD6QngU09TaI94P3VsYnE5xDTtVMi1hb155EzxqlZWoIbzIgeEaIbqZ65b8D2UHoeibqzPhwqvpijLfsea007waoAX2jsqJLFnqDW0f5s1Tip4krCx6ntB4DQ-uQwlGFFV-06fUpg~JLvVgt6cRU8xdFKwlTkyWg7hP8YdXuvX5yG2rWpHaJ-CRjfkN~A-iUo1USXAaB-vx35ktVTi4DX8b61LygfTUbX3Y8gUOVVvj0f-ybQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9933-7386-ae74-701b40b7ec67/output/model.fbx?Expires=4927910400&Signature=bGMH3HeRAjN8UfaYPlCACBrv8Miv7WhOBffU8F~xUnBPRsG~pk8SMk4xcJRJ8rEI1gEyO-64f9YfmQGw31T82JA~xFko5DJERAU0-mbHW1aePdFhzxGfiJY60zAJ3yOGhSgIsHqaQ3LqQtYWxaXfpPnKqwY0uOEoosmmG9rI1x8ru3Xn~tOEFsO46Yil-sSB1GB731OqVKmzvSxeP3OuTEjUu-8AVGwkdF6aJdSN-mBqLa-J0ITGnNuABf~tHOE~C9ros0BZm7sleeDJ1E8L4gbkXyDqsAb-B-Bni7~JDlmMjWTjFC-RdXExGwRNnPoB4AhDQsceMM1JmWr-3xe4Zw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9933-7386-ae74-701b40b7ec67/output/model.usdz?Expires=4927910400&Signature=BgClRDAxvfsAg6h~Esz~KSmmtaWLhTTKI~QmqzNYW7X8ASSzU6fknJnXXAWOD6Y2uRi8MKqGop4EdJPX2~5Y6NUbmGySapdkxFNGwrRkYQI3ajlBtm2RaxHDxUVC3agSwg2V68xb7OvMX~y-Y-FAyFucElQ31D3zCfHvlpm8q8A9k2CqTngRjVU1BkQDaeU2nR3Csa~BAPt9kjAS1Mt-CPl3Rn-j4ckUCEkjJ9GlF~UqjcTM-j0cUNMFsfMeZEjXK8E0g~-8Z8ETDMjNBwTydkdJZNj4YFkFjyv1HvjbnKu4XB7lER3ns-7~C7biRLsWluP6Gx6lfWqd9VPfs19hbA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9933-7386-ae74-701b40b7ec67/output/model.obj?Expires=4927910400&Signature=N9SAEXEb-cGIynFxAJVqTqrqZ-3AvJ7hCAMzpZVkggV494LDdafskjWDXLh6~XtQn4ZY6-bOUJStjgXP8GfSa~Cv1SQpzoBPdzspQH4LDdT3w4gKkXEuDBn9cjG1R2FNH4v3pf~h3H9SOkxxt4Q3cgKagajxh4sIZ1hKRuH4NHvwYYddm7tDVX~HkrYmcOrm~K2-mdZnTpWrYabd-ZfXp4LGihBIrzrDRcnbR632gzjIkJ7LXh6QA6iP2ab-QasS2wz3e9YDckaMU2DcwQjXRvcUgEU0H466uvKFclgzMIwkygt0gkkA9TvMl3QXWu~NvdMzLWIQMNj3Oaa3Q1rxqw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-9933-7386-ae74-701b40b7ec67/output/model.stl?Expires=4927910400&Signature=Z8FTSZ-oJ7WW~maMjhR7JjI-33wuWyDYdA1zaxXVo0HX9wezLH8pSxjBCtkwru15iDv2nS8L9S2JT7rFkC-6NI8MKGrhUpnfb7gpevAxu7QwL989XeE4FqiBv00D5CDkMqTi2mzMpOnIpg8LjsRuQT89AQJOEBGkDFB4~qwiMvdQqjfdvMvm5ZzLoYMx0axOnGK8FHGezZ70lNRPNmi9XNaFPkRBcCZ0brgY9xsxC2wDeoeWK7qFE7CwtLXyk4~FAMMGq-LitnVgMA2Skx-bqqRcDy0FaIjARBehe53S~v945hhGS9OurdWoLDxp0NSxbWFLiK7ULKHoGhwfMi8ZzQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-a1b8-7843-a0e1-4c41aa581afa",
+    "assetId": "flower1",
+    "category": "flowers",
+    "variation": 5,
+    "prompt": "small yellow wild flower, simple petals, cute stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:20.744Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-a1b8-7843-a0e1-4c41aa581afa/output/model.glb?Expires=4927910400&Signature=XaFkAMvvF32btyuyjInuAIZa-e2KROa62zkpk~hdWW7fmoa3VHyuQc-NvOatAkyJjGpOcY9wlwunwhF2Ak0tB1yx45ECW57QkSOpp8UMb7jaZmx8ET7pTbum68Dpn1GoRVl5RqL-audN8q1Sv7ww4WDJlmNrfz-6jHyfk0Elm2~wJWxfFW72HLpliLTc4WbzXfS03oENE8StGPOO3iTqXkkdgBdv09RFgKs4YKJ46jIwh9KpWcPvwmYpY69~kHhAVIZEgtaBoTrHzSaThXjL4pyUC60kO1IHwSKyUaUC2EUlRp~y~0xDw3y4xr6lilQ5NdggNbCDOtNH0KJ1sj7kxg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-a1b8-7843-a0e1-4c41aa581afa/output/model.fbx?Expires=4927910400&Signature=UiiyR81dpOj9qHwkKFJK1ObKyTLpjHHvytkf50Aae-eDyk2fmojsHocPXE0bVt90fMUshbAqMVxPBYlI~T-iF739auSsJ76-ue1JAwMEhJpBzElf89kxi8tOGejUrv06anKkH8OcUPgX29qWYzVpG4dCXItI9aB1xB58mu6IE1~vpFMVKpFbBiDTDAwT-mKLOo9tT~4C9dPwF5nuUygK64nok-szGjjr0vCuT4QGt8qLOeyNL6Oe~LhrJ94pZB~mxkCSBbajKoFErKAEQcxAa19O6M4aWj350KBcQdmpyTwDHPcB~xvgzj-b8N0-wzaam3Xsu39Ub7OfTohj672mmA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-a1b8-7843-a0e1-4c41aa581afa/output/model.usdz?Expires=4927910400&Signature=DN7pdntaUlnJjuEmbX9V64nYdjw04V4jNEh1d8vhVSTqqXCw3L8-5OpqXNtoBz6zTHt7GjewWyUT45Oo4nVDQ8AaT3dNQp4ltcQjROUS-Qm35sxP7KMX7ar432A~JrLg~hRJHdyKtHlc5EeIG-lx6OR2sYaN9CC7UoWkUeVZD3AvsUifQHpEQtMC42nHSHMxPhpLBUQ7JdJm9dOe0nfRuvpNIRMvRvfJ15~an7Yj~MQ2dcNXXtkchP9fVUjtamDQ1kE-Dh9OLSpf-HuKJ4qA3sis9ZDSaK3qAUDbsgYJkjs-W7KxaZc0Ok-qY7QOizXHk71KoYe-K1YGjmmoe2quXw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-a1b8-7843-a0e1-4c41aa581afa/output/model.obj?Expires=4927910400&Signature=lnYgIF-v6Xshp6IPAq8YUig24a7EWiFoyO6z1d5cVKc~SVck98SIHIoa2rveozKvdA-BYukYWyO2YvXHGqA~-uiw8NFXQcRCr~Hn6cIGZmfowjZ~Gdn0Mc~Fce0F56RczALoJYdxzxqmy0~KDvDwU~67128CYIeFouQygrONDTgXXX8YRADdp52dr6RXJ58lhSvKqhMWtkQufoa-L0H1cuSmR1dtxP8NgX7V~9Wx02JbrHdBnabbx~PoLqB8OFG4Gkrap2WDI8DvpRwnaqMGmm~jBBRrFiym7HZZb0sYnGOfIHfDPoCGQw9GvAXu488fmub7ZcMo~awpUTY4ykDPNA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-a1b8-7843-a0e1-4c41aa581afa/output/model.stl?Expires=4927910400&Signature=JwfoIdPnZ56ARDQbqOF~ejJOn1-MO0-Ltf1wIYot3sImuy3rJUkg4K5u23v0nDgXhuKdrpyGUjt~n~Ieu00fuEBq1dY2TKjtNAEgwabs3PotJrtIFhVrZ-p4txhPTGE2dbTttowPZBYwsK4bpll2naD-32zysVM5OOXRM0TB4HR1XDPXz-~xMvVQqA-mZgO-HmmLDyGqLN2dnu1MI9SWM4e2toViKz3ivygpdAbBAQBQTDcfxNpXqSNhBgf-FEp6tLz5YfvdtVK2uefWglbZPYTynfX12Pa2WQINiLv03SaoCdzp5cnEPj6dJXNU34~Q4CtZCzQ3fP~Az3rrUdR~bg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-aa44-7843-970f-a8bf0f512a2a",
+    "assetId": "flower2",
+    "category": "flowers",
+    "variation": 1,
+    "prompt": "pink fantasy flower, rounded petals, soft cartoon style",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:24.567Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-aa44-7843-970f-a8bf0f512a2a/output/model.glb?Expires=4927910400&Signature=Bskw1seVKJHj4OF0Cwcb797g3~DYgbOXZTd~7uEAzNB8p0BFCQr85C-ITcE~r7j7kfH9RVmcTb8u4Giq12ClgeT3DYBoW9XRBXDsdqNh5w8DNcKfaE0-5P0VKhRlCeUtt2II0hq7CPyYgofTsaLWkvHluYK0Bh9Rt0JLoHS85LJ5x9bS-rXkBwYJQp0CYcraKQBc~5oxm~LaSIwzez1wKJzpmR97kNXGdBhJ9WsKSarpbSxA2e2iPIwYnWR-BigXzuCBcle8h-1L~YqyR3Cbu-IFzWIjj4EbDpenQhCTqDKsg~QWEvucvfZHGwzeiNO8Cp8QYMtBWz6Zkt6uyERNug__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-aa44-7843-970f-a8bf0f512a2a/output/model.fbx?Expires=4927910400&Signature=aJ-971jcjbkhVpDuBKrLc8Svdk9xQfIbiNKJnowE~dHkBS45ks3winYNFLPo968kTi18h7fJpyXvXF3H1YSZz3ob~yz~6iMxmeR66RQAGf1lGBqng3Joysci0-sNuVPV6BJR99iE3JwbjyGMOS2n5fdci~51Pm64bHP0cXuvd~ubj6XRDrLfkuXNTh4x139QFLsu5PPKtGaROhAU0LFOnoAkBh8y~OZrQPdGkiqFEdqt5ZQljUMqGusQiV7-hX0R7vGKcsLbOcZEwN7yRS28TSRUr3EGk5HTcZzZWGveC8j-1W3lr7lzSxN1QjmCp56xRWniG7MkMjlsJub75-m4dg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-aa44-7843-970f-a8bf0f512a2a/output/model.usdz?Expires=4927910400&Signature=busxXlQcHmogfKEVaremYH5XHfEHavlPrnf~2ae9ElPALWw3l1axaOWpXHAEuIXQylwolXqCCtmcvQbHbonjpy4vZGf-Q3lBHabOqFuo1oLnaI1T6mMghsULAQAiVWgyQ8~bC2F7qzLoEe3mPI7dF4uX07~9ry-Ge4RaeMphXiUdAYfNLecauK9WhiRj3zNqMeEn~rwUI1kYeWDd2UsqMgcuD4M8MWaeQmXxyM09kkPqnURbTr3rS-6czf-Hu-2Jy9cyTAU-JRp3Ewyit7wgiGxe~cgR6VAmC73FRrnPrMwrvBi1OMFP9c7gC~PYuUMgJzILQjT1VqmPSx-EfdTV5Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-aa44-7843-970f-a8bf0f512a2a/output/model.obj?Expires=4927910400&Signature=NSPmTF3U5vVgJApZWOx0mxze5lZ2RD9yqHQtxGZvGClSVpFPUB4jPaxCnysId52xIh2eobUDkBrP5yQJFlTbiHs6ysYMC8-vcS4autTtMsHcqjhsON4tfuKgDZqIG1Xaoeo~OYhFZoCOwHS~ZloLbWNWYu4b9kr6QDTQKhi~ozUIPWPgXOPYVcC-hocuPA6Xe5Au1gGtacbJcVA3EYkdV-tb9eyQCAo0~2ZPWX-1oZfbkAuiqecI~74H6oCjXYrVqGIH5sdgX02QNbYyizMSuSvwNALxYZxIW-j07QtzQlyI48nIXFwfFfS10566XnqWEjO~HRiVGFWZv~Y-pHfyvA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-aa44-7843-970f-a8bf0f512a2a/output/model.stl?Expires=4927910400&Signature=NhO005tqzTD2x3pq~9w9j7-kAnBxA6EfBgtwWaMykn6Ws7BEO20Jomdx4ktkETZJk0Ut0np1h2n0pzYfsS4ZaiI~YFyoIoeU3ZJIvk1PPjKBV-v0wAhZV7-oOruF3~f1OrH8F1rRiHTQDhC2kfKrhkKeacccQ5Qnu1M4-z99GhWsR1-j572a7X4IiUfdgKa9XrCqwajdApsJCRM0VFDrb-oqKGiSye9mSyHSaXGyMvQpoO2uOvvjuc4bPWJ9-aqZqhgyF6q6C-WbmWf0QAX6-~mwpylsyGLmcwGUBhBV32Fsw7FuoLeljDxCOd2IjavE3svcwpKj8w5GC5Z~JmqBYw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-b932-7845-bb16-e7ffac5b2b26",
+    "assetId": "flower2",
+    "category": "flowers",
+    "variation": 2,
+    "prompt": "pink fantasy flower, rounded petals, soft cartoon style",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:26.816Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-b932-7845-bb16-e7ffac5b2b26/output/model.glb?Expires=4927910400&Signature=VxR21zNwd9uC4w1hPsJsomVThINfczEquPEKFw3MamF8-PT2JebJUdiVx0a2QjWpka~sHsC4~PZhagAK3njMA3YqjYQXHJaeNqa91-oSgUpReLUDvTLdD-aM8rTxYxJyK~mPy2AzwbBzeBsqvlNaaJ-nlT2TcmYLRCBwKuryubQ0LXJvxxfZwehaA6VzR27V-qDBa2VtOu6H3Fx4WVYkTdoYUNYi3lIQo47tWy8yD5t10frm4wHAAcHqocq86l15PfrEFnAEKXM0Mei0e~hiELjpJvs1zlL8eihxgY3~mxZBpKyVaXM70qVPVwEdDPwD760~30dAmz72m2rT56Lfrg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-b932-7845-bb16-e7ffac5b2b26/output/model.fbx?Expires=4927910400&Signature=L97MScVYTNTNaU2SK1q3JZi8FBv4PJUpCt9p6hBnklcHxRbA62viZSSIcqxxiXtkzH2QM~4R1wesWzUN58Sm8GfKnylQws~0zXMKmWc7COifil80bzE0Qtp9ilw3PpRyDORT72Pp76UPm6YF7bUZg9mety0Q3bl6G~gTsG9tQVWKouRYh3JkTgO7USSUcPqiocel~j7VGVW7OXy4B5-FgcSBJh33UDDDeC4ziJDUa4LNJO9MXQmYRM~D1XxbnpxYi66DoO8qrYekbe1xzqrIB56QSKjz7YaXQSU3npf~G4hUn54UmIoWg0iKMbUhuyhJSZJ9DR6GQG01H9CWEGG-uA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-b932-7845-bb16-e7ffac5b2b26/output/model.usdz?Expires=4927910400&Signature=PemgI9BG84h7sDVHCjMJT6kL2nK~GfJqADhzcX6lMJx2a6JDSqYquF8TXWrRf4nNhIlz9ZfeIVG5QOpdxsPxxhYSozcoV~YzNHK90a5yq~iHHttTCY2Ttcvh159OcA2yRkuUdn2lpPFHfKWv6~xMQVxdgewxMwxXzGgtFQAt8IUEE560r~G12TXv0Fa6Cii~ZTDSPwy~RSPI-NVHJZl~CmzxOjXai3~V7zO4K-hjFxUYdLdFN28gKjfp6wps2L7rqYCNO1Y1kKsIJ182OD-VKfvs0yyI8j99o~4I5C7AP3ytjk7dTZQy1YV8RNIRgsF18ItWU-qkU8BalLzq~ZsJwg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-b932-7845-bb16-e7ffac5b2b26/output/model.obj?Expires=4927910400&Signature=dnf3WSzRpN99E5IfpFPxrX5l1AzqutwARb-YW5JZvXbQiTM0MPw~PsxYFwZPpxbbzsMj2RFfG6cynuaCYBSK0Oz9uV2N67tbGGc7YPFQbuHpKScPuh-uYAOqyzw4pQ-xomJO3G-UctQPeUvtTMVvsqK0w~W8FwB~pinTt31fMd8iOu6nAhEAFVr864kGH-z3-~olakdXoR6EWvIzv3wZMtJMKwlFAlpsmYMTPYAW0ATRffXCtD5z8iZR-sMnItivegMNfT9tJc9q9TPS3ImIBANJtQqHUATZnIED31DYWlCq-sneUcg6Ax6gRJl65ktdBKJQMls6ebBJlCgehah7Hg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-b932-7845-bb16-e7ffac5b2b26/output/model.stl?Expires=4927910400&Signature=jBVnmp2T7CR~F2Jj~Sy1TO-OM1AsaHYERAKQ0yT10634GMXb54jEB1RhodLs9sle2slb~Bq8i1WFe1NgJ1Sx0sCXC2XJlDAHoFMtwVK71JQESb~HNxaH6870ICPkH1BHo7VJkSJQor0my9lyXxyii7PafPh-9J3~QcfImMHsDg1ByXHBT8FmuXBe-t3n1ejz2TdRY3SB9RQI6JiT2p4PDNpggfa8L-w4I4xYpTHGBC60B7PV45pQtg49ZfJarFerMnCsn2j9LmcMDreVW3u-ZN2sGud0j5--xD71OourTwpWF7uCsMrb-uUz58PRhSCnmWmRCiEPZvxj6-DSGbVszQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-c1fb-7387-a74b-e688b510966e",
+    "assetId": "flower2",
+    "category": "flowers",
+    "variation": 3,
+    "prompt": "pink fantasy flower, rounded petals, soft cartoon style",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:29.005Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-c1fb-7387-a74b-e688b510966e/output/model.glb?Expires=4927910400&Signature=gUTLkUjcuFW4N4Ub-3K0Wr1dwyVFeNeDnPEGh4vjotgyA1gmN5gknwEWV7uJFY8yy7XLa6C5hDYD8wWf~ad1JTGYWLh9dd1tsFM75893mWiRoYS3MgmyFBWH50YG57h6XDfdxv727wGBaXa24Ar5K9jHqnpVsqqlBI4ZMmGnkxp6ZPxdZRSG~8jaxu9o7vC62PKaBoP6Mca9tKH-kV4RoPK9lV~VktUZhHcXP6Y5KaTXs-ca5pMcOryBf-65kCEcyFFVBBnpKP9GpANu~7ic2ZTO7rjvbTplUmO5BiWensaBA21zSkcfdIUMxwsrD8ZhUZ1CpZRzL~wE23-P-Dh7IA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-c1fb-7387-a74b-e688b510966e/output/model.fbx?Expires=4927910400&Signature=lfb1kJBGSgSr3PhJatOfftU2h39uLUdoayo4TPRRIKAE4hTNX6YYU9NPTAWShzuA-Ym7tV8mRjUVNkCeJb~YuJPaqs39IyLUoBbLEid1Quj4tSivbZTc0daNtcogUxzDxKUE~jUhDOa4Sa-guudesNsekfVWZ6OmYp4gz2AvWg4OY7oLeHjLCtKnoC2S3VBY5i1vEcHJRaUonyNtYMfklorcubCvAldfddSBClrU94p4Htyg6jrTkCJ~WsIoQLG3BWNzESod89XQPnspiXTAHzTmVyuyS~n4OzoOlNNZFWicj~L7i2oWxgY8AmYFRGEPEisj5vooTwvFyLTbbY9eLQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-c1fb-7387-a74b-e688b510966e/output/model.usdz?Expires=4927910400&Signature=qfmdeeedwp3hBx8~Yht~fQ1wqnB7dzETJK1jA-~GzL~MEHwVyWHOwp8jatdZBAKEyAd7lCeIqb8I2BEzULkFlFIMFNfeTF6A1geEyi7CKXZFHbWMt0Lenr-GORFOISqkWCQgblDExGKTWz83vIvsy0WRQXAESudGpLwvHmh~GtqnvnyZ34OiZ85NT9MSQFMBrwQReDoxrWntRDYDuwbXZsqn3PUnWPf7GDLS~IuyR7JsBZuKUk4SoEru6Fb~ok5RTgFdm5JdzFvuwVojl-0mpUi2KRqpA4cOkarT7ibHVtNOCMQ0yDaZj4ZJVJXKFTc22YkzE5V6c0wjw~yOw2owZg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-c1fb-7387-a74b-e688b510966e/output/model.obj?Expires=4927910400&Signature=k~Wsj1Vr4xPlYPVRFZVbzpA7Lh5r7wVoKwMCcyJ1AP3PQLASv8akSgSl8NANSfgedLKN8UrK4VOOan1j0QVX0wEvCf3WrQil~zxE9YCYyiCoKW1Yss0fDe3QWrVaOf6ifKyvooHFpWcqC2DNA95Z4PO3Grs2V2ah3M6XDZk8qA-RDUq39nqhSRRm80NUxS6SoUxasWwDY9y4h9B47xXWA6tfHmSPaj~zsz4jHXDQ6Gm1Hkqzm24iOCUlcm0VLYdwIdnZRESw10X~f7j14lZZwRO0jFbRwgJBYQsb2~MOkik7wdLXVd~NTQ32svVnCZHet9wAGAQdxokC-dnNKR0HiQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-c1fb-7387-a74b-e688b510966e/output/model.stl?Expires=4927910400&Signature=JnQDBOACX~cxIV~ZIgjESscWiR2neV1Xz0GDWlYobwfW6oPKLWJsN1f90oHU-r7fzmpcWH9OeNx~KaT6-SNPFZzyJ4LfzQcyCOxlhxoaOtKsc9tIdLAA2O74rdp3-TbJfpcZ0foI8kEaMXWfhGzOXMhzur20PiH2jE8vtOaTSr7XnDgq-Yr1INCUtFV5yUF2PIYcydbTbggGy9tAe6SY8gxY8FMvDU0wmQsm~3gOIhbOmOw3M0DVnx5QNK7pThyGYvK39EkRen7DD~cXOFwxIpfXqFDwhKhOu7CJtkIX6-rlVrGBujjBB-UVW9FIWa~hynMivOYbyMtihjs4ILP5cQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-ca8a-710e-96db-a54e6eda163d",
+    "assetId": "flower2",
+    "category": "flowers",
+    "variation": 4,
+    "prompt": "pink fantasy flower, rounded petals, soft cartoon style",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:31.220Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-ca8a-710e-96db-a54e6eda163d/output/model.glb?Expires=4927910400&Signature=nOllXlDofPMfk0ePeKcapGtp6kNQGv~l6aChZOY-gmTY2wByEjvWfmOXPmGgowmUD749sXixkycvr5nmR~AHe0LsXqlrknPo7yQ8vTsnnQFRPVUaqbDSd4cEv1RqZoIbljeMdh698eS7afL~ZHe2p4iD-mvmu0eSTCT6hM-n8lysIJYMzLIIUizaKsYuQiXkZQqj7mqQV~eIvBYrW5cffh9xlWjR2x0om9V9jCzScoxinwMe-4NhMtzcZB097da~~0mkY~8IknW5RtuyJ4QfaQC7xxYtyw8o34r-vaXMa8fwgcOgN-hyilxcKA4FuQ1bJuwiUNDo7upHhzgfY9bZHg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-ca8a-710e-96db-a54e6eda163d/output/model.fbx?Expires=4927910400&Signature=XsKiP7lVGPyk5cOyYuHAvW~RxyRS1MT53TIqxgk8wNl9G5Ah67TRTxcTCW~vLtrdIC5WWyQvtid-o~50hMMU8iIno0jqeiBFBq8AksUywpVdeT~Y3w2kme21dUZ2HwXPY8h17DE1BCBg3KVwqsIojeVEVwFY-we6x9RxKrmOm5XxU8YLdcDAFYPhbirBjaxhkOzVy9NIw4HdzFIMaWHRvHeWg6YbIbdKD0AsWgUtZM05ChBmiqaoLPSypBP3aPmZPWLiMINQCNlO3L~EWyFT89w3xXZ0CCj2pHt-Li3Mnc2H9zhJopEoJU9CvCr1KWRYT719XaE9MQInPmjvtPA0cQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-ca8a-710e-96db-a54e6eda163d/output/model.usdz?Expires=4927910400&Signature=gN6OAF~tfTJinFntil-XFE60GVS36rP3zWXaZ0umeCgGAMxzt1pZANdKBJTHn0SUHUulceUVkQyPwCX2QZZi9JPEdxsYpBrSGLGN9In3~N0yr6Gz-jmW7pwhdSuk2snbm7ec3nBUHHLFX026FixrZD5CxiAj8NsqyCguuH8SqewCkQAvpx1RJzvLoBBW1SIAp9p6d0sSipC4SSRUFaJHx1NButnEXCKajici~Bpr7DzxFM0W7VglrjSwvgiCfPzgwfamnpZ3ydRqyp4GEuz90C1y3BZWhahpPOCvDT355Ij7UdnhxHz7Mz4EvJeUv~fWQeXblJaMhjUe~UEz5pJEUA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-ca8a-710e-96db-a54e6eda163d/output/model.obj?Expires=4927910400&Signature=MTjFzk6gUEd~6uKDLSW6pduNCGS9EoVua~45iRxRgrXEGRC0vUeMymLm4tRyAmou2l9yrnhRQ7ICkesk3EYiPjpnzLsna5RPwwVnCDQdvGIxBuqocADem3tvyBanpbGQCbS1cqDRZTIUzYxuOiK~FFPlIoHiQBkKMOkg8duGeGZ4OWleMVlJNhE5nAbF7rzaF5-Msgpcv3uKhE9csFN8auqalyRuKEyo8cOd7ES0mQ9KjIscub7uzzJt-j1kgrAazU-ZbgiknhL2EOm9AJuxHdiTtXzuOGnUE6sogEUADj2h6eQS8PDY~7qTvEhxqIP3WT6aW5nm~pWqCMfXJOXyXA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-ca8a-710e-96db-a54e6eda163d/output/model.stl?Expires=4927910400&Signature=XUBvOp6POzhRdZ6rU~DQr~~eNkkjNpcLnynygubwRtf45MkHxd4gxC8X9-jnzbrQSL7QfEv1tWgPwzrXVFyqxIMMLKq~epLnrgGp5~j9bZfYYOxKdGgY4yEnh3xRJTz9kT~EzfJIbAKJ1NFMWWC2SZwQd4ca0wAzQlXKJMis1z4JMkTPZRGJpHjzk2GxiOt34rJia91ZulaPGrK2ssDBscrmum92nHGIB6gJkBDrw6-nwu3s6JdD9Kdb~ZmTilATTblQ9IQLQcr8qjCDtkREEgtLlo~5Ptx~qbHWu-mXdxSWU7THCQOj-S6sHlQDpWcJ9VcSfxMvQTqEMUN0Ho8cjw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-d333-7387-bab4-8c89f4cfb247",
+    "assetId": "flower2",
+    "category": "flowers",
+    "variation": 5,
+    "prompt": "pink fantasy flower, rounded petals, soft cartoon style",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:33.470Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-d333-7387-bab4-8c89f4cfb247/output/model.glb?Expires=4927910400&Signature=iiZ~QR5sQMYAajIf7pvM6vBMDQ5wCpAuzjX3lKAfs-e6tIKl~l5pMDF84tIhEPtCnrf~0jpHq3l49MH6Ad3QV9sYodUGb7Nka66-MmRfoPjngGvYgf8uXXmapZfDgxVtFH856sBJZG8Fb6qn5mCWgMnUk60HODreNoM8WkzjeSzYncqObxZKlq0zstyVOwAr9zg0WLV9RM2TcL4Mn2EH3dxk0NLFlzB81Dlg1KMLq4rPVhQIqhjBLGrD7z29dQAv9AZRM0xn7-WwenAMrqu9Zq9Lvf8zVUNUX6etRmFIc-eHT5dSmxGmQpRlC5DfJcKZBVxVxSvnQ~trwUd6w7kNyg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-d333-7387-bab4-8c89f4cfb247/output/model.fbx?Expires=4927910400&Signature=WIT6IkBLtEHJ2LdIWlM4ABQRfkcsVng~DnKOe8U607Tp-qh2cP-sgGfQjVmUyGbthmlKaMlrYgpw5PkTGZY85ndR37BWD4AbtYKeb7uoZ~PagceRDPx0OMTKvtdeNvRS2gRpjZ0DuL3osaAYsPyLqtnE7T8ikFCnBphxwDRiiFZfsTxTZPoDnCp9ewo~Quky7B2CzQsqpJ7aDIOEiR2IC0-fwJRr29CKwsHn3XqDwDaCXKn6pShd3h4Vg9bGdCUjRtCo5l3VLcZ-z5Aj2LNayqYS6cJNYS0wLbBrSYzIglQWQfLlvAohkqwt5i0syKhcK27E3xq46FHJazCmrhc6uQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-d333-7387-bab4-8c89f4cfb247/output/model.usdz?Expires=4927910400&Signature=Cxd2TguPpov8Bo1XjHtk37FZN0TqHL0jpt2lD0UDQoW7vWiWguJZFzqLVAsHBBZk0jiItAzlvXyrraM-r2AFFzRCs2FIFVU5rn0838-ZXuc5~zbUzAakCbXfwSn~6mkjdZxV1ATk7Owjwlk7vi4IHIvZN9wbLTx5gyiVD23i3SRlhNgj~tkLoTi7hV3eIVxafAFOexU6aaRD6OVsgaES1FAfdayQv2Bg-z1jM-GMPOB-1J3vbWzqb4exCtqxnTydIFT~N7HnU-K4OSv32YSREg~auL1AXmL9QLzYkY8inFzYSu40MGzILppyJ7vBJMrq4ZqHXChcc2x7koA99NfcFQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-d333-7387-bab4-8c89f4cfb247/output/model.obj?Expires=4927910400&Signature=GV2U0OfNKVeHFGHKUS7oLBjFDdGHdB~gDpEFzu3s1xrsrLAgpwEeBIpqtCAIkmJT7fSlr083YUEN9GK~q~TRwldJEYXbx2YUwRu6-tP7SLMKBPL8iUahooOocjqzMDQyQisRF86H6z6j1gZvlV7wrGIZgUXi~LuDZgUE18~xX7CSkz1uH5WOrp-j8bHw550o~cc6ixXEZ6odobhMsiCtOpBnOTtqvoK8PNcdc9WhI93-bpwVeE25FVzam5EvXzxNVXGspAwv8mYHsYBrGeri94trtToH~ROjcs3TMGnXJaJZoVa0pIgGXLWyXcgXBp3-072Q6Zwq2RhDl-ezdkji3A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-d333-7387-bab4-8c89f4cfb247/output/model.stl?Expires=4927910400&Signature=FGoBTPOTwANNM-SLa4uehuS1B1C0ZQw6djnhV5u~BE~f83PiFKWh8HNrmnXfZm~EfqjoAZuU0aXS4wJ3QiAQ9H~rLTVIzPl~3w6e9ruSGA5ZFh7wN84T8lnlMxkmG4Pj55VBLTdRSPKtG50b50s-OSxI137gJFjbbqywPBSzt~3zty2n4DKzVhaG1aKh4W9S76e0viEZYImYGfiycfckfVuvASiktSOe7P~fpQz-DBCUtvBqa7BXUlBNOX7lRU6bO0xn7W7dIAvNl6Ov~ZYcup~~SDnrLOIBQlyFB8-CLz8ErJIXe42VYyG72fYARuJf~RAwhhDmaLRB7Z6Q2w542A__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-dbfd-784c-aeb3-e099561a6bec",
+    "assetId": "flower3",
+    "category": "flowers",
+    "variation": 1,
+    "prompt": "white daisy flower, minimal clean design",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:36.645Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-dbfd-784c-aeb3-e099561a6bec/output/model.glb?Expires=4927910400&Signature=LZqXv9OSDxtthQrOXfGSFGZQKfnZRqryizOpSUtW8cQmH9PpbmKDl7DQl6kvmzR6AKkYAzeuSxrbvDVZKTF9H3WO59h1S7~wNWH3ILP1iCE~g3NnBvUN6pl~9wbM2RFe2tOE7qZYFRpsxxNP8-LEbbgsKTOdwblm~XuyVGW~S9bphQ8ahMPc203OrUv1ZqbqVnci7MQxa0SrqRvmGwKMiLlAZmHfCNFBmoh5ud~zcJ7raXdKMNCl3Zym5qKEHfUQWO9-cxJhwdglM0emHYdJmqcG0ailh4HtjfIYFC9SlxnZsp2Lz80pJ6~fp7LtnppxV~Skw0tozgeZ50YhTxaJhg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-dbfd-784c-aeb3-e099561a6bec/output/model.fbx?Expires=4927910400&Signature=GeqLa7gG5kA50qB17yOQdNAlDX35Tffw3Jsdbhrcwl90jmCOsIYev7QWaU4HnaYaIxxX0NUiMYwpLMA3mn19xONkgG9lU1R81bdFS6GlVI-2TF2ZlUJUJ7vmZ2lr9-oiv0ACU-VYaONVA21I2MNmnC7LrLTvTSPYuAzJkjyjTosqOkCocBz08l0aFtiBlC4ePCUwDcDuec23fP2MAXoBRF7BFi87kM8VBp~RagASuC2atTRhg6ZeGJWAMkYgyxxaY~sxiC85~fs6b~g2hRG-ITRc1ulgFm3uXl1wT~TSanFA-DZAlMbQjUFpOzt6jcbi~LqxM~x1BKf3uq6LDsiBFg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-dbfd-784c-aeb3-e099561a6bec/output/model.usdz?Expires=4927910400&Signature=sLlKTMXXkRboMHqS3P2yMY8hRN-zYs54fFa1kuHXqEgGmxkozRlAfaOU129QqC3M1Sg9Fn9eT-UatplljDqm9EzEs9deNTUrWfiDHBg2T6hHZ8kGNRd~BGUFLuZc3k2ixuwMLXj~R~rogyuGN-WSM8Q12y3jooMlwachokZCobgKB5JjrWzIHp37xP4-g1wsGHzCnwoZIAnEo8K5Yd4Vv6uVMFo0XYaHaD5x2i73fqkg0~Rb9hJr0njwn7pYPIGUg-ahpio16s3vNALagQ2cuNBI6KK7IjFeuZR7iLElt39lkripFD~BS6plANlV8QpsVJrB01KqGFYq6BSjyOO9cQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-dbfd-784c-aeb3-e099561a6bec/output/model.obj?Expires=4927910400&Signature=KY~goLl4Ml066z7JEct-u3XdSgXN-Ijj5~cRrh0kfn8E6L5ZUkbpBxJkbdvvd2KywzUJI50DsmNqc-6YAMM145IjD8okCPLiU7w18HqOT2Jlgz~PWZJFs0XuKyFYIr8GUNG8H73t-J1LjMuUBAAmLwcF4qStnbF5wYvvsph53QlbjpgMgrxjR4rVoqchGgiwNg4h5W7dPGC92brsyRa1LXzdqFWyGnm0dCMhpBDoFgtRBjsDZ8FAb14VTT9tm5~mofTG-jbRN3B7fWRonP6xc5hiDsIQEDnqRT0AlElMmM7wlUkOcuThVsUb-uQht5dUhE9XLkMuXnXyf6V8hIqF-g__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-dbfd-784c-aeb3-e099561a6bec/output/model.stl?Expires=4927910400&Signature=PEqVh5fcVmZM5mlwkQO80Wcfy3T5Ha9lUJL0scMfRjMudu6Y~JBcNoS-nUtpJCzQjvVzPJnsl3M9B4I4GQQaUXZbXcKmLsETTPbWMTgyY96YMXMU6eGcmh9i3mbhSXjsttdyi~6XNwj1w7HspOfxhvgwSUF7ewb~bbSt0A8UdGWnITBj9g3Te6Jivg~BIDm5Asbz2hHqJ5AfLpdl8Aoi~1KPEN8E~qxY9kR849lWG2s7VrmziHd-LmFoYknEO-NehZEDTBbG4iQOBMze2vB3uLaqo3jUlo4W3F2h1jrdRr8UDIvgxOvYACgHKglH~Gxyj24w7uqO-sCWeC6jXyCnPg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-e86b-7387-b6fd-4f10bc1d8eee",
+    "assetId": "flower3",
+    "category": "flowers",
+    "variation": 2,
+    "prompt": "white daisy flower, minimal clean design",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:38.885Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-e86b-7387-b6fd-4f10bc1d8eee/output/model.glb?Expires=4927910400&Signature=IBLRhoPR2IHOaO8djWvaA7Jr1I9WdtnScbER7Ckn8wgiJmCuMTS1D5CKjuz5fcaEWL37FiOFNz8K7tQBAZddse9DMfBw0TAFdSDSvzd19Fa9l-5m6Nu0Rw0kmLFIPWzc3KE5cFodKilQ5SQ8JZUD-2WF~uo1c5abcsEijaGbRuOCyX8IJlS35776VJgQHyHYq~Cv3dIDFcd1hLDWEwwD47CtHHcrb81nLWuzCceY8oAHCsbWMThNrYku-yZM66tjPEVcyiNJxz1WOu0giSMyQRY7EaAuntDlaxfqfPjv6x7M1ey1lI9ttDpdOFNQj64E-FbTlzWS~v3Bsazd3Jbggw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-e86b-7387-b6fd-4f10bc1d8eee/output/model.fbx?Expires=4927910400&Signature=jIE9rHXm4pE~GVWsyeQdFFQ7BImIXYz1vnQwkPc0JWwdqLM0sCh-QSYR92gMSQTICszDiBsTI8URBXVzDI2SCZkfnkC4PA8zJC0XlUonDSEDNTa5bzqOvwtntrJvUv4Cio30~-pRVdV9jhnoOY8PLUPKNiuW8-qA0atGkhr7izGZwHonoR06a45AoxLnVTVfAG-cYec7Hr22ZPbQTi8BYOezKclRJfAR-PLWbZmnWOSRkuklkLJSjs5cFV-JqnBQrE-YHNTOo9L6beBV5N8XspD-di01N0Qbpont2-RbMpy5zZJ7irQduabgEAb6Rzhaem1kydmyH3tvzadHICX1ow__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-e86b-7387-b6fd-4f10bc1d8eee/output/model.usdz?Expires=4927910400&Signature=WzI-h-VlYveHXx6hDulx~Fm7XmS3v1zjRkyQnMw1CXkUBPwpSX9P55fT5iCPbnjawGCGdml96a442gJfLScbFTZaf8Fi43q~rjzGsvN7Jv-MFZ3dN1SajxiPkKFQrmaSrD1K5Uo2y9cGq4o7tUbui6n8QaZd-UZ38WSLLhnXyiK3a-qjHB0ia2Lt8MfapzhJroWjsGDICLUvWnXvfXsFieqk-1DUQJjrZ96lhIRyhsxFKH2kG6XB0EiH-QB0Bc-bESRQ5aSrwfAT~Lpx-BELDluRljuZ29Lfr~uKTNxh2lOuzi6gMIe9EP4i7hNXnT-lNykU~45NXjggPV-b3gxgYg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-e86b-7387-b6fd-4f10bc1d8eee/output/model.obj?Expires=4927910400&Signature=pcorBipGYjgc4YQsdyPSllRY4c5f6Eoc0S6mMiYUPBtyyYcB0tUjVKlXZ8pA0rbJefK73ixpL9pFw7~bomzc38Obmvt05IwA~yXMh0uEcTgS0idPFyVZTUvt7sxa6Ce1XKAhGAfpEt3sP9vgYmMlOWDyIB~qEsYwV92eMWvBkcedg7mPcNEZXUWm7YNsf6y~mnNaO84sQ8uBJBXeHDVOermFlRlpmwNuVR3MxXSZZhQOHQ2SgD4VZTAQSw7mvkAsT8MTghDwTGqiPsZN56-okElp2pyJBs8pcDXETRsAwwjqbYiKtrg2KfdSGwZ-LK5HxHMgD27EVAMtGWQOKGbxOA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-e86b-7387-b6fd-4f10bc1d8eee/output/model.stl?Expires=4927910400&Signature=HOHHp-8NU08V-6jSaXWTyqkc~wNYWNOw0ELk-zgIxTTS1u9E~5HCx0lJn6jqhHgph8zHRacptOGd5XTiput5T1WttfG~XvzeRM-vAWn5wnifYY0iX~q5PSSVKmBGB~7i4rzhx5WR0cTqV7HZlLwJDD058rnrqbHehzpQBSjdckDs~F5f7ofao7JSb0N1uUnSd2QGnlNw4Z0XTYpzQM-ARYf4kkq-S2WGf8NVrMkPha1yLvDIlb~nJC~Kvl-NzFVCn2T80x1zUXqRW1pZFxsTU4LaH86zzDneATESkEV~I-C88uelpb6Rm5MspRPU3FCfFvFAPxx5iMhd9HooIxZAHQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-f128-784d-b30e-464d04f43b4d",
+    "assetId": "flower3",
+    "category": "flowers",
+    "variation": 3,
+    "prompt": "white daisy flower, minimal clean design",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:41.091Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f128-784d-b30e-464d04f43b4d/output/model.glb?Expires=4927910400&Signature=JGKafYkJSVeCBDtZGXPP9qVIkbF5Y48QfSDDuetlkNq7ecfivkveP0mUwxe99kujjtY~SZIoHtCJvA8RnnT836R0dINj4LWcj2XYACT1XHQ-fa4bbDY4rCfqgiaYKyrox72GLeXIUsKbBRbyL93F5qCZdtt3NFdogXacUAAHrjSDFjggjfsiQQk5seQUm0kaXcgXfTeN1OCehdczW-oJJavd96bXpcCzWrH7ElgVqs48QX86uBYcYf9nu-kLFD67CuAO9HaTJwABqrgsNrrCzfiGprkXz86CTUxe5tZz9rSFTNqeO33HwnB5oMQSWVZ9p1Vi9~M6~3ooppsPyYX9wQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f128-784d-b30e-464d04f43b4d/output/model.fbx?Expires=4927910400&Signature=FJ0kxg2JUrHtdcfC-4M-1EkItnwJtetigRgmfVYZI6s7X9DBATgewDEDyg1O5v5H9CwlzthWaaGEuGm9FJBrOK6NvhZALxRvorQ9n1t0O-rJ~y0f3aSCbM~E8W06hnbRhiSz~1n1ZJTk7hddtlu5NpyXXHAGOjPbbkBRKWvrIJYWuB4hcrwW7n39lJikN8pA1~iUDuXf50bqVlHdd3P6NVRb70opDIETX~7FJPn1DPlEX85jx9OZn0IZWBLsidxXn4RmVzTKlni1xpYhs0MXvdDpq-TzDEa9qC0LWkp9IqHp9QW8raTfsaL5NgwEqDmyJAlQa-R7PTgTknPKYl6oMA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f128-784d-b30e-464d04f43b4d/output/model.usdz?Expires=4927910400&Signature=E0~EGlf0VJMPKyYbsIWA0n1zzw0O4nCf7CeIf4~zCW2jdHF~VkP9iutba1kTWhdYJLj-VhiRRIZRak-Lotl0b5rTkW-9FkRKMlfjsywchx2Fy9SnoShVk7QGvXPd-KfmtRA7eTxY7-DT0YUE--AjqZ6FDIYBmfe3s5CxB5Yn4VNClFMS3dj2980qi~Y2vpAFl2gu7yeAzAaObCUE-kI8~CmDSoiInd~2jLmBpQhf7M5sO1FvtL5i-W6Bm7DDCctHbUQQzfewL8YlsIdFoWtZxc7fjpiB1bKfbqncmhetFc4enx7swesTA72g95zGZ29Nr105X40X~4avdfZHK3Fx5w__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f128-784d-b30e-464d04f43b4d/output/model.obj?Expires=4927910400&Signature=igziFVisqi9bgSkLZBThj~B0ofCwDZnor5GudTjaTTnzpBd8cb4753ZSkZynQT2yKZ5Zwph5IHTysAaQwj0hEKIxF2SzYLuJmnk6BCAsEUVdgD41SUAOOFIQM9bNwaH3iucUxL2LkNfDEQ7CTIN8cqPnHpEw-jWYPMJ5mrw5iQLphZG~nfLTLY2oro7Rc5jl0u~T2GQbCMNbWG1wHaMln84EdNN~euCo0WdSIvM41Waj5ekUBZRuTSC4L9bpLg2ksKawI9dHBn6BHcUsDBUoVWp0jLVuhxndltPLeEPLF2mZ3fQ9RsEyzeb9r-ZZQzEOYj-RBQRh1VkV32IBQNS2DA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f128-784d-b30e-464d04f43b4d/output/model.stl?Expires=4927910400&Signature=nX~fe9Rdxdq44d-Vo3wRniMnwnRGz0edlz8pk593qFzxI~i7AYvttksDKvIMXpQvKLhOcmASjU4LdErIKL8FVOD9WFehpFesGPMCA8UVo7NGlUlzrHCV51B0IroBQn8ChLBA3clf8Y9eN8ROVwXSjlu6Ru27Q1LcNT7hJUD62~~QczuY2C36r8ThfHPdqbbyxzpyGRs7hrvRumP~bsm0wxa~bAI4BO6bek6rBOHmbb~bNkTc7g85FGYqk4RX3qk-zQ-XiHgbJfOdXFeX3nRd2I1QJAePVx3Td~BOc3IOg8jPSVUzOEz9yinu3497~eX8fe~cTMvnxnZRGkQzv7AVyg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fed-f9c2-70e8-82c1-71c1955b5a61",
+    "assetId": "flower3",
+    "category": "flowers",
+    "variation": 4,
+    "prompt": "white daisy flower, minimal clean design",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:43.329Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f9c2-70e8-82c1-71c1955b5a61/output/model.glb?Expires=4927910400&Signature=DMDNFliQ43H4oXmy~SyRHUeMBGBWc56sB7Jzy0FGJLUihnGPVCworqMHxM9DFWHYa-9tlCrKsg60W4MgH--F7VhMNNE1DBZc~2FPmDZjMCPyEIqs2WaqG~9qavN7YV51Ld6hQMtbJD5bnFj7qyEiPEjM2~GeGiGGOkEWwAFeL5pGlIhMM~TYxtobXZQUDGT0lxKTuJ0NSU7al2G5FdSbD-Qjq4vSNIVRa~aJI8pLG9bD1bHY0LRp~nov34UciKHFkMigK58NhcYbAocSJBg5J6bUPU9ZI2tHTnmqzu1~szJv3ynIE7F-30I57bJOoD3j9AfDgLbwbeRT89TxDNLUcw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f9c2-70e8-82c1-71c1955b5a61/output/model.fbx?Expires=4927910400&Signature=HX0QXlBHTOnlQ1Y91sbzhOph-z3g5~vlzT4VtvK0JwaXDYqaVr33XG1Onogs1JxB6YzmkEn1bMzxnB~a7DYRQDZWrlp-UihSkqaCpQo6r6-xjdZKlkgVgAn1kyXvPZLN9coeX7TLgshr~YYwy9inVdtY1T69TzxnWJBjSDRobn-zq2L2q9-a~DpiLtsKsrXHqMmqbmOgG-v4rF2Xi9rmvOlNgufx8RjsJ5p38tNM~idQaZusKKado9nzCpURXtPOBlcVO3dvTfSUP654a6LTBvChJ9jIQ3kmYqhikrw8DL72v5wGAsUiArF7vS2NabAw2n-Uj~8sezFspYpS-O856Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f9c2-70e8-82c1-71c1955b5a61/output/model.usdz?Expires=4927910400&Signature=l6Fkakh4tk1V1cV3emXM4QONe-m4X1CLyjiUUhD0z2NDPZwxM2NthluPVTBFMMSEEZZVLTiS0TRYWoeRDGVxJ6iGmD15isdAjPmQStEcxxpFyaEiDYrDjknh5qMLDcc89d2os0fiiwuo-wKB7Qo1~dn3jE5wTS~dpI5wvvCpJA~PsZyjEtsqI~bBRZ7-WM~6moib1Cfs1xctVXfGJgIQj20fSPZYq~BzOpe~q47G0hJEzEZvOwnn-JW5HPR9A0y9OSDrQtlZdg-9Y1WVY-PmUvDTtUbG~i-NQZVLPrAqYxlB3cIjmX9O~2qEKgeTN0BCgkDKY3hM8rXugxdD23EQkQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f9c2-70e8-82c1-71c1955b5a61/output/model.obj?Expires=4927910400&Signature=iC7KiMx3rm59U5ahiIoOETtE~zZqHjBdZ2PTAVgVNDq1rkNX3ZL7YdU~QC4oymXI00u6LOb059XpUg3od8w8uhftFvTUxuuQc77iE-UJOxdCnjYIamnO5-Sk3yFcFBtZU7OqJdt9n74h-NZNKPd2vYopgtHsDzmSSoLRVoo4F79bNV9BK-t4EaJ6lFbJAhulEof068hZMRbpiuWch29L5On0w5SXxyIhKBzBz-CQihsO57dPFUz2r6PZ-CTlbchbgLKyJxVfxnmqLef3Jx7H~i4UgJb4kZFphk97FNcx6sRdcV17CIi1yszXDsO94FOMCGUfKZj6vrb80biCgOcCdg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fed-f9c2-70e8-82c1-71c1955b5a61/output/model.stl?Expires=4927910400&Signature=p9f-AO8R5yO07MdtRVFK5HCPO85jtRAZLtyiJHfny~ymH89C4DRHeqoS3IXQifmUwe3WnP~0bZJoCNZLEfZFAVdY9roLnIP8GEiqL~sBj0lNbVKzmgRP0-mpfaP4eo82MDKC4pURvUoApLWIJoRe27aRzHP9EajV4oJKqFXHYdFmDSmQrdnosKWCdJoVYO1TAmmIE5CDl5pqk9W7X7lPi649IwChNqzvIBlld1QXSHxm9ptMZSbxTwyjz9TcjQVVYR5E8CeV94YVqy6QZk0j4NeXGObkgbgtty5Nr0I1VJVHGuCCs2l1udP7-GFrKt4Q0C1dZwu1E~9ykAn8dbCKxw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-027c-7853-b81e-d47f3b8b70b4",
+    "assetId": "flower3",
+    "category": "flowers",
+    "variation": 5,
+    "prompt": "white daisy flower, minimal clean design",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:45.554Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-027c-7853-b81e-d47f3b8b70b4/output/model.glb?Expires=4927910400&Signature=WlKo~n78zaZ6cJFWDYkGGl9ZK4enUBnRegOUFbJxqMq18h-lLOvJSoTlPZ~gS~-~Xpt7DYn2v0aIQLiykl0iGH2QI2k7W~EFxJ6J0cGcEQsAAicmXUAwJGvu6rW9xUM9xSxcDpFt-8ZPRBYN-yspV7sZEtZ63FGGD1i79UAQ5muo8PyUW3xQxEGBYwb~QvvIPBH3ty52oqS0d8ZlfH9atsltRBgCCG9TOZj6vYmgmbzvMSw9GfI13sE2XbLoplFb0foqo0OMcOH5OIAe1P5sG1R1k1cnRFOpr5tRuHVFxeSaiFNbmm00HLSKgWpeDskJtpW7ZyvdkQ4FbwZnxrNTmQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-027c-7853-b81e-d47f3b8b70b4/output/model.fbx?Expires=4927910400&Signature=sW4za2m1QE8DLDb1HQ8Z8dpd3BHnQGImXx2zWvKN94h~x2TaGMJ6EYWSMLN7Tz5gYb1Vw-9kYf7CjXBiVIK6Svtylk1fB03iuueFKpTFiKhH49fYA8Fd2Bv92eeX9kBdXsMPikpSI2sge83QoX~9InEUUQMJDAAvAPq4X7x1jOxdgfnsZj6OmsUluT0VTzBRR368I0Ql~IJG5xNPF4IGaQRifHiCvgyYGcMlCSy6UeE-wShQtiflluvkiFDFVfDI28OND8ZjOVd0kQ1ayL8TXafCmcuZEUq3aby8H1qoo~5lekd7m0Rh8UG-CbVx7-46nKCL8wiEh678J7Etn8xeaA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-027c-7853-b81e-d47f3b8b70b4/output/model.usdz?Expires=4927910400&Signature=SNNIzOxinTMc~XO1XrfDORsy6dFlF2ejvv0Y79F-sj7WSGMhjneW5Bf8hXL9Y5UUiswYkRf36zbctvhdMbapKlGn7smbwVWm08XzpDfUNVL9~jvJbB2ZstC8rkaB0nSj6fqcK1qsxyNRb1A8TQs3tWnjV0EePL9Ri9JAhIZNNyNckE18FpDbSz6VWpjQJGwS5-MYyrMkFvhbi5Q2h9XHstOhKJpR68vyOWNckEbANT2WYvAaZfQRCkdibmVSQWiCsBv28Di3HyePiJP0j5ilpC2K6zM79vmsrPHdiOoEtH386xQu1Kx4s5Cd9K~fLmuAfscSo8cICkI9THTlrQ-8Iw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-027c-7853-b81e-d47f3b8b70b4/output/model.obj?Expires=4927910400&Signature=YOqI-jA5kxl59Ft2SYPIlrfSi24jiBppo6GJCZr583yD-yu-U1WWVtjR2oJR53wj38GxoFhZyiuNHm09q9~RzRDqZLYW8oLij7XDJOJKE6a7rTIhWBVBBJKrLFqNXzlaQtEX3ctXyE3ruxU4vzj8EelZldZXGmCLggiWu8zNdicfbluOhh-Zh7wv8tIh4LzrB06UkxoR3rNGJHKwCYr3wnQnowcks1HHYCRpFIytbNmQtiF59VWgHPYTPOgb1ZpgFJM6VqgaHfxJD-MsIJnOKZutJ7AfKGLaIT0wMIv72sr2~ONJKrUzsICIPPwWNO5IPoT6q9AXSe9O1Sps91ffEA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-027c-7853-b81e-d47f3b8b70b4/output/model.stl?Expires=4927910400&Signature=rrVmQBb1tFYhECiHdyfuqq-Yoa7ughC2HiqJIYXVXnvTXhHPSys0T8M~-BhTTABmJE6qiwebR3bV7iSD-Bl4Zlkf6F~mrtlXMakrKhua5BJmxv4JCcSkrFmdxcUTCVjocSSFeAz7vUH2qJ3f8vpAthChW1-LqZE3Vn7Y2NpyWNHKyYDnBy66etS0hI0bRw-dIHS79d3tZeB19IX1W565EtrjHESMfT-V-0wHP0mME68-sO6nyCeaD1msNjuLbCz2IRInWvPReCw2vtJsVsySFCIc16JFfwhRrGYecXjYR~Ptv60mIIbKDM79rJUSyvS2yn2ErUg~BgoZw-S2TNBMgg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-0b27-70ee-99c2-adf92dc70d0f",
+    "assetId": "stone1",
+    "category": "stones",
+    "variation": 1,
+    "prompt": "small smooth stone, round shape, low poly gray rock",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:48.831Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-0b27-70ee-99c2-adf92dc70d0f/output/model.glb?Expires=4927910400&Signature=eVplLOum-GKNsXbzIiM1koFh9LxqHQedjgkBE6q-3IjC58Ng~khgMwy80TIpQ3NSXdXVHx2AFWJLjUULEsKafT6LXVELNqqixhPPHHGHmZSZUa6ZJKaebaeLVJZLEDiRXjrA2Ewl-ZT3cc-3VBO6Dg1Cu9JuLPgkyXzGLx1AXEmowsZQxvnTWOY7zmf70fYDpXCJJRIBkJV2t2drw7A8NYjXbTwmMVwXwaT3FJsdef6yNrt-SIMrQXOA9GpWFNP~pRWKjoGngaBS7p~DzRdhY2T~polyrHH~OL9SbwL9D9GKLd04iGMeAjTNh7-66py4ui~RgheiLCsrCyR9xJxEmg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-0b27-70ee-99c2-adf92dc70d0f/output/model.fbx?Expires=4927910400&Signature=nMDokqNdYiwuP3k1Fvy4Wmj5Vsy1uNtkTlDLbkulcIzX16hynPggtIsRGzGHPq1T4ugfoCS7gjharWiFaTFjmk~iIpG8ND2YiWTMXrpidfzuKZWNCnaW-hQ~x9mmtx-mF8F3fHE7Ljr~WK7-beCO3F7nhgMgvCbv4l3dICMoz-AJ7t0zJ7Ih7qOJ1IwWA06ry67NXGNn8Rcruwx416SsJdfjJ~r4Rs4zXGxTRNP6EbJgWFuVRMs51svRmkZ9uEXK0lcO4PYOI6-znCQTLPyCaRJ822cQYXwTo2ZGDTTKDNMkjRxr5mW2tp29OCwUu1z~7TqrXHtjSVgcE7ybii-dbA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-0b27-70ee-99c2-adf92dc70d0f/output/model.usdz?Expires=4927910400&Signature=DywP0mCQLxifOBKysOpNKRsi7-XIzGq2k8OY95azRksoas-oyzopCfF9CISQAlHOS8GVwRwJPBdJ82xjdFpC-xDs~9A4Mba8pkvQyiCZ9ZKmITefz1pMiTwEJlmb5JyC58lDIumrxQ9Rf7hO0Pm6h0raEYTwg8Cg61d~rfkXMO-Sz5JaiNWoBsCI38rWHmscvk5DtmHfVmOag81k4Wm-7lEkgFfKxRMzXi~KOO-ARc5SElz7FaGu6sYbOg7NlhhuKrZ70fS5zRAJUbaG9wpOKBkzgrhLY~-VsT60mF2caaDLQvn6fGkKjxaaJyFSszDgGKJ81ywpJvByg1boJ713EA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-0b27-70ee-99c2-adf92dc70d0f/output/model.obj?Expires=4927910400&Signature=h4RarMGBRJ4UjRWt7hFfh8PJAVGoXdGxjnItjGjM5h-RM5PSmleRP2es3-Bkf4MCrsR08pztY4O9HFY~CvkywPzOTB6u92BpsnAYKiWMeSRY0EOrv3bYIEay2-WSY386o5mw-zBVQ8IoWupomTdI~bn1gjAZmc4dNxIGhBSwe9tGdx0z6G9J~-dJznRRyg-6DBU7uFF4bmVqjhaNFqOslwiwoTQ70XK8rQVncPD52T5M-HkG3zhjEkjA1pNftJsgHt-LViwz-hDNVUYKsNMK3hj58SFmEiRdcxeT7cDkG9munh2u2bb1LBlVzaA05RuFGAgX~P704k1~yplWtfzNVg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-0b27-70ee-99c2-adf92dc70d0f/output/model.stl?Expires=4927910400&Signature=lhfpbdC3ix8yvD2cmjxgVPd-hkPKpXVlwxLcwO9tkyyINRJE7hB-5yYEyHBBXlhEnjoUsE75gLduaYMYvu8Dy6zpA0O9ya~XYejruRNZrInEUCOzwRjb6yr8qkyr7UQ~Yi9gq-1M~1ZiQC-4burtF62JQXFButdrV-FRXmK33fxOvH8GHtgKOsEGrW-f4nvSc0buLM3L81jFdZBjS~LMgGKa9-NFK-6UCe5QhqMe5OHOMGKAS6XjZmJMxGZIWq3CWRyQsCVnFbWShA7AZitt6lZYgaQzLtD5BZj1lHngAZBWqFEYJuqk4Tdme0cGTA56Smh6za3YKfjyUrUoRSXmTg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-1806-70ef-9afc-dfc627dbf4bb",
+    "assetId": "stone1",
+    "category": "stones",
+    "variation": 2,
+    "prompt": "small smooth stone, round shape, low poly gray rock",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:51.043Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-1806-70ef-9afc-dfc627dbf4bb/output/model.glb?Expires=4927910400&Signature=aQjQ-urNfc24-4Zm7Fh1DHfXirvqnKQhiQOq38uloTz7BG1xcyuT2fH8UHGZPooBUKN-5vEkkTDZFtImxMrzUOFY~XZmWL-TV8Sl2z-iP3oecd0mlHLnQA7ro8zLj-23hvaMibDOJ4dNuc0oTekPLRLKz4XSB~-KjaBxLEF7mRoXHkdI99p8JHNcb4uACD6kNxdO4OBF~~4i629PL62A10IkfftxJS6HSmz-AwSMSvcofWvo~FmI2YGq6fgIAg1nvaCuPb4xuYYUx-Z4uaO0j-QgCWfGCVrA5q0nED6Y71MQPxJwhyRVSM0e-STEt1ZVjZ248bs6Z06jB2vDM2M3rw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-1806-70ef-9afc-dfc627dbf4bb/output/model.fbx?Expires=4927910400&Signature=dDHaZWvQwh-1s6Pl6Jg31mSMn4b9gdKTmfnxMENpdyPCbjUo80OtEcEkwSTf1Kz7sVGH~Gw492OayPvyZ~069gSbRZm4mepXQhLtO8F1FRvI8ZxfLSTlF5BieCWJ5i40vb1TCG3EHZqNmknw2RuWAulAPO3WeWx0rJNhZi~kpVyZ3HL4R4sEo8UkEGg9IvW8H924RbVQPNPAQZ4DHaw57LYkU8LWpFE5-hisDBCqGa~t9tjNsrW-Y2iSvXthQWNS1nMNPBmJuLfmSGt3UXjy8WSuEl0YmUYIeciEN0y7ZtP5weSSLMfhyQLjYC5SQ497n96r4RgvAZT8s1xhPLZ9Og__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-1806-70ef-9afc-dfc627dbf4bb/output/model.usdz?Expires=4927910400&Signature=rpXxFzdKtK0ZM-RrmeoINHvv3WKAqa6xQ3PR1fmyO~AxjkeLL-xYDt3ETL3tk1TKym6i2HSSAV9oSmZbc65EdVPYFGUVfB7nqEmrWT7vUf64K3zjHr7cF8qZe9u1Hdft4OsgdDYTCxwbpLBxHYVI39EvjNwfkA0vPGpF~vsjOdwcu7zYeyGO7QBW0ON6r25Rlz0zIU3fEn41TbkA4ClQ0-YWlG0kZ6Z15rLhAstKy50wDFGns77c~hVZgqb-Cyfl8dsNRtPIErrSUH9HES~abQrPi07tfvUCQUO4APb0e54eYcMB5XV8DceuExCydLhKlILrBERqJQ-6BM3hLMpCKQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-1806-70ef-9afc-dfc627dbf4bb/output/model.obj?Expires=4927910400&Signature=RYz8QmjlM~sf7I7daZ-CCbkjQg6~0rC-Ycqs4hgp2qgXm273tn24jfwAviKTEqmTox7ZGczpEIbi1ZZ27ARvVf9VwoMQROrameB27m~VQ3Hbz6SfXgBQ2bHLA3c2GsX5It~WDolSC-s1q74~6P6UWtWGysuZB4HXD4UYLp3babIq7tFJRGv8wk9KDRsPhJcqA7c8aPT2tpTRN7FzlfjFKDL5ub0yPrezCCcwy-M1hT16rp6i2Y5mVnjQHqzc0UYOlksolmIUzk5zyk3wnJqVZ5CgdE8oFm9QjwxIAN7XM5Zfna5XDEwPyrqYzkm1za4Is2A7YsqU44NU2BprgT1YtA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-1806-70ef-9afc-dfc627dbf4bb/output/model.stl?Expires=4927910400&Signature=bfktALtVGt68SbbOT5aKc~eijxbbR~BEMV3E4ZoXwFmgO88HHAVOG6ECnZS04Ei-YJvbIxaThQj-nnB784-ZqZOx8id5JeeUQaK46mc2K91OHd~CWAm0RU9W83iTvzpN85sNDT5wktCxoqYXffDasDiTpvWzw9GOfuyvgWsjy3EoL7yRY7XuruxpWsbcbma8rcrAIsGFjPQezrnagPR3rBfSF-5yjuF4vo-HKjJa-HP0LEdAePu5deRrU1urImpMgDS3snaxDtv-IVYuolbxqYix7eXwx6vK9sKtmyPGMbzCL2T2jUtMAZ4ERoWXpKYIVA7DHpwfxXECbccrPT4DeQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-20a4-785c-8b31-9725a9b98700",
+    "assetId": "stone1",
+    "category": "stones",
+    "variation": 3,
+    "prompt": "small smooth stone, round shape, low poly gray rock",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:53.339Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-20a4-785c-8b31-9725a9b98700/output/model.glb?Expires=4927910400&Signature=psB9O-TdOaPIfDlJWXUaBwFhhONrOPBFPEQnf~KtuYrKrNP7CY2GNElDKw-4zURix3~m7xvG~BWZ2NDnTAlTPPjz79-zDAmwiZzOCkfGk4ESSOAXufHW9VGl37xXkVW707DBKk51-MQ8rQGObpfH5hFxs5VKj-CnBHdC0oAB6rS0f7wAAoFAupmkdIdYEdBeW~H1AbOBnJ38plGYmdk2y05vN2YUW8hGuWo1N2YYJBIK-s-TOQYR4x~sMs3mz1bMyd8TjvmJvhxL-uy7SIBLw7oqOi0m54wwY26LPzjMXNsV--gywPPxZl4CwOp89vBSN-iQbMJgha6rucSDvVNC2Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-20a4-785c-8b31-9725a9b98700/output/model.fbx?Expires=4927910400&Signature=TuuWDCbdqzU6zcqRQktrT~dnLPgb0Ny7oU2sHgH0DfTRXWSlifJzQW4nuHV5zd54b~A2-HCJCFLn3uEhIA62EzTQvjm3qXK9Yfp9hCjldL2gIz00fNsuJJGzCZ6KR5uxKjDvPZS82RxHmO3-f2DOq-l6IpOUPSxGdW4KIesvKgy7R801s5rF4eTt8No8oPdEl-5XLnKxCUOzee7TR5r2NXEwfJ53XiQmQfCCkuC-HMOd~V-1u3M8PxuH4Ed7UUu3ZCbG9ErygjUJ4GXOiDbSExupPU6vfSbFgoSCnHSoCdpBR5jE-fzDMWVqXTiTGVuom~n68-jJ7f8Gdsulmg0aPQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-20a4-785c-8b31-9725a9b98700/output/model.usdz?Expires=4927910400&Signature=EyQa~F~ssog8yb1aDUorrocottj9gmi8n0khNdsPM2tFozoWoicboLAh5WZDW1MoICqbFaDMquv-TdEnekGJAyDzq29-3tuUPs~c86uJVCq9MHnKFNpYFXgMsW~jswrEVOkvpTDUX2bg7ttfgwBrp674GdYk79yzalIjktJudGOrT5C~6I21aDn7ZfuEWUGXj5Eo6RScff56s8LDsZs3YPyActzR0Dl9eU9695zdHEGBjLzGlT-5nTrtFykSAAbiLz9UxpCb0PlpSBk-OGmgbxLrXJlwMeSPElrCX9N6eKtVGC4X-HJu~vvcz8q9MFCMPGbIgze0USMWOndznhNdlw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-20a4-785c-8b31-9725a9b98700/output/model.obj?Expires=4927910400&Signature=e8Z4~FAwU6F8qWSUoXsHPFU3nEmza7lSow~wWnElzmrACkQhSuQh~ajvFM1ywRNn3HWEJn0L8qZeoi479LT0UKSQuhS5mn8p2O0lRG-KOdkAQFBOAOPfah86mMpKiOEyRBjGko~DgJl76E15a01C80IBiUb0m~2YUb5Tvs~0txnuCdI7PtH8mjdvAVuvwNgYhB2D2x-C7oYgMJjb3Yxp5et6mxZ5atlXgek0O9PGnSm4ucB3iIAbO4Mk2o5Qzq9HrOm7JdBcK2N8AchTICa~tYebL-2PltKA9N91nDxkDWRzWyWBPGEGJrWipKESijdGcPTupRJYJZSdp1hjbs3L4Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-20a4-785c-8b31-9725a9b98700/output/model.stl?Expires=4927910400&Signature=UrVMethgrdEDFe8w9z39zxtQS7GPpDpCEzQ4JMurX50JfE8aIvOOKDNERlTVxcyb4zvzgyo8dUueWq6Yx9~r8MuU7wvskU2mbMOZlqq5hs4aoLtAI2A02qsDVdANYiZCufo7IgXsczrnLlCqsawY9H27r2ZjL1cSL7Cp9WViYI5HTH5FyH5b3nJk96WYWZubg3F9VALd6eAwMBDLYttdBKQYS3Lz3Zx7o2f-SZb9tEmH0GFi43OOfOhGyXw~heIe3Ch~JHcPkRi-va6QBmAapUzG~1dhK6nBewD62li~E6GCXpBrIns70g2AevlxinHKHQdd5c4GoLemloFqKUxwTQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-2993-7398-b9c8-6d1282ab18af",
+    "assetId": "stone1",
+    "category": "stones",
+    "variation": 4,
+    "prompt": "small smooth stone, round shape, low poly gray rock",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:55.568Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-2993-7398-b9c8-6d1282ab18af/output/model.glb?Expires=4927910400&Signature=PxcqKX9J4Vw5k7MHxOFMnfn-UKBlBfirLKZ5DASUWDgIxLv8I3u~tZxUpfmZ5LdXXR-YXUhbJFxl2mEERMYOcHOs8rnR5ML3IXYKKKtM9cfUcg2vPyrSx1RpjqQ9-PM1edc8upwJGZi1~-hlcWSlvErpoQO1pBPwjmAMWBTUlZrqKHoB9qfhwp~baWE6XPKWJwlUn5XsjoTBMRskJdX8eBwHdU5q4-ZsIWDm9L7kGg2I1htY~uD6AHNVb1nwFU5eiArHzn1OwhkMWKyJ~UCOuqJOaBlGuUXzwAr104xI9IfrQaSx7ygROU7Tw1w6CchDXUm9pdgnWSsVDhiI0glz0g__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-2993-7398-b9c8-6d1282ab18af/output/model.fbx?Expires=4927910400&Signature=HemGqrIftFt~Gl5Mli~7fEvEpJerjNfIhoAHJP4Dio21Zjy8idrmTL~rTrZhKnM-ZTmOKi5Fho5E21DWJTno8uZinNluYtqx1Qs6hM3FFmX3Hyc~VaP2egKkpkqSVzw9llGOGtzWGYdZuGS4XIR6AtJ1pHJl5aHCXkJiT1n~k9hVIIzZ6O7uM1OSG3vddDbr69dfVkHqOaNOS-3PldPzKogKA~kIfrzzgh1CjqMt4MfNpOn7yfv6AgtQ0FrjSwnziNTFyL7TKorEW6Fw9P8fe5uuJ2hVJFM4y~BgJicYPAFVTW5BEUy5hS-5DTDNyt1jlycT~gWfqoKL8V7Dr7L8zQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-2993-7398-b9c8-6d1282ab18af/output/model.usdz?Expires=4927910400&Signature=hYhZsxXXkq4aZ0jVNw-AnLztpOS99au1NPQAncQup6d9Gi8-gSPxmXb-2ub7A7nizDdcBQazwc7vCkw3gRC3jekKlhvVxij1H-W2D1Jke-0bj1CuOXpZ0smzWUbPQsFRhCV4oUL0j35w1ajoBRIU6Hni~GzR2MYSiGHkSvC77LfzXClcoqxrA8-OVQQPNlG5MrwDBOBtFEh7CIaX~FxdpEtjVoQDKSLe8LutqwsITtBBGd3-I8o510lghltXPPMxlkYw6IXSNtcqD0BUdKYqBmighLATc6y-xWVqy5BOSO7owE6pO7GX5kTc6H7MxDeFPcKwIHUu4EXTUS3rgEIohA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-2993-7398-b9c8-6d1282ab18af/output/model.obj?Expires=4927910400&Signature=ZOk1fbZbIxKAAfmPnko87nZsX8UgepCCGfWGbQ61OWX1qhbLCDSGgE6yilUI4e7DtlAoYXGqcTeka7NmeF8uGAbe~gOgUfgoUE7nk6EsyrO7CfDOA9PFQ-cgcEVtwC~P2dwh2k~3k92KrzsgEcKO0BIWMFgSzyJRiveys3ZduaHWLaUS4Dk2HWiepJlULZsl5y6wABcyvPZhfSuAk0yz7t1tYfSibTVpZRAet2C3ym6YeQTMVKUeViKnbWU-~Edkc37Ycml5sow7uR~-PLidhZZ5LRozZoeWBgcW7UdyMi63qI9wQvJoTHm7q8vnwdYr4azaZS8L3jlI4LmNchuJ6Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-2993-7398-b9c8-6d1282ab18af/output/model.stl?Expires=4927910400&Signature=JywWdepvqaRXHdYZkR0Ss2ZpnQo9094sBGbOQgZI7TwmSBixH-4wSnNDVatsTNt20UHDbPpUhCTWJtEuMUZo9xoyRgcDMATXeD0DE0vmuL-pvy95v36aq2d5XB9tS-qafwdAQemx07yY0xIA4izo2MGRTsOka7c5nUSZTgGf83f7nZxeO3QOU5Yec6B05qRG1fX0b69MQJu2hnvVSjQhZiJxkxVq7Gp3X47-rN6xtBO3oNCsbfuH-CU~QqtptDlaKGpLjmBdKOzIK204SLm55jUFveyMhhKuaMqZ9snbbshFigaRiRfNr~rbeyqjvoLmbsPIAy5AUSa4FVMn9okEqQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-3252-785c-bc98-d0fae9578153",
+    "assetId": "stone1",
+    "category": "stones",
+    "variation": 5,
+    "prompt": "small smooth stone, round shape, low poly gray rock",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T12:59:57.842Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3252-785c-bc98-d0fae9578153/output/model.glb?Expires=4927910400&Signature=IBMFO~Xs460JFCNIT3yMWTYwhE40wNbGfqBoSozeszkEeqoVQJxvI5FNX2wA8nKhGqcoSQXpJeZYvXUfqvYJB~m1QrLVNlQKXBsPN326qPSXdznbAMJxngJ-GCTvUnk2g9qZIzFHUlSCj8nPg6aqbLmjzS9oUeiJmjIXZaahqVd8iTbHv0ulN7TXFWtMb8QVJ80MR3CUsn04IJ2U6olfwukhOXPaV9qMYB222Pi8N~abi2c35WmTf~o-rSTNpUwUoRQaNzRMDzPp6gEFOfu~QSfjT8vv9tAlYgXtlKRPwMVemxwK6fp37Ww~Lr-7wCQMltiaMoAjhU~1r7tJ0GPusg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3252-785c-bc98-d0fae9578153/output/model.fbx?Expires=4927910400&Signature=mc7V--1rFdFaiDiNWcZ81omFGJcZMtnQkXSiDnSWw8eJg87ZVi9QjY~CYtAiqapO8IfzIWqrVxiKEW5mt~ec68eFny~FdI4N6jTkbp8aiCUk~qQKsja7C8O3luEUv8e5X3yz5D0kcu-CzK~OpAYlPtC8aXJ8N0DXENvK8-kgnCusq-4yPSgzwka3b34cvWpmDEnfUN1DqxXXeWzivxT7y5KoFr60Bvin1h9vFHE25vzkaazOdm-X2rFbyqtgjI3d-gLP21SaSJk4KYGZxxcMAZzQh1rYYMFdnKhp64T23sSxJwz9Rk5RQXgsaDPMSxg6m~VCc32rXpdehZufKuzRHg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3252-785c-bc98-d0fae9578153/output/model.usdz?Expires=4927910400&Signature=loNpUhggNhemO5grRHQRaTW3NvwbScyxG-7N7ny-xiFNiL2uER-8qn47GTnmKqHZjKFH6wp5MC--HWEt11mhyoy-i4WvAzaFaQe9IM1jo6ZMtbMyec6C9uOXVzqSbqLAfAw4L72MaKKyng~X2T3TG0sHgSI3yjJmaHc78zmfKWvkMOrXNMMS7f~91R1jMSLGUc5etfZE3v20vaiUzLFDVH3u4nHLE8AE5Sr2QuCUm4xZYqHxPZdQv4SMi-x6RZUDl-VQTyVqmq7OWGoCkrPUM0eQ3pFrrEEXOPOMDdLMYL2Uu-ifTJhEuR3aqgZzPM8SOPqo2gY17r6eLfd~Ci-VZw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3252-785c-bc98-d0fae9578153/output/model.obj?Expires=4927910400&Signature=PgjxknWVqoLjbRIr-IjFj0fwlhJqNbahtreXo50-tJBHefg5xtJx-gFHz13Lcns45sqltpBxFLAvZoV9YjPeu07QLvpsccepvE5Vdvfwqy8rc4QB1hYiG8oRZzyu7xuNzWRSYe3MczYEUIyemRudinA95SkNZmnObYyvhj6uMuI1Jmp4azNHaTl8KCUN9v9UFYwvt~SDKI7kpFiu8BAnDPRIKmlQ9L05T6bQq-199ZaTa7hHJL87AAEUa56qR2xpuk7Df-uCpZUVeUNAhuf-5TttGIXk5NM8x4KAuEV7oVyNOFB2wTsSfISOstVVvPp3WI1bXfOc-EQxWqTr-oWG8A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3252-785c-bc98-d0fae9578153/output/model.stl?Expires=4927910400&Signature=RXU-KkkO77JmeeMuJvxFNx0GoV0eGxd2mHBtmrcRumMA91Mw9UPJuD8ien~gY5eEpn-1JBsfjrPUA3A5FvZsBCfe0rBm8iFoZoHTo7ByFvkXT3n-fR-CSYJZlKGoPOqpjtdSNqau2-Q9IxxONczVwTj3WC50czottcEXzHrQONjQSqBh~9VOKcBcqs-x8sc-PS1pm8cdJBWDIGGYuuyMF0UxX-jK~0xi35InRNNyjBqq22j4tvKEJqB8IPY01i6RlyrczYaBGsAXU6uhG9WZ-DhOarGsiOebO7S1ve594hGg-ufuogjoFpx7JTCv2coYIhVMmnXRWfCLqft71u30dA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-3b30-7106-a4b9-efe54094f4ca",
+    "assetId": "stone2",
+    "category": "stones",
+    "variation": 1,
+    "prompt": "irregular stone, slightly sharp edges, stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:00.878Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3b30-7106-a4b9-efe54094f4ca/output/model.glb?Expires=4927910400&Signature=H8r-XuVetZMtFohq-1PyL~iRbvLwq0VCOfSAwLvakOkCdp~zHWMijF1ERhrFwNu1lOXU4QBh9lG1f6yQD7kECcQY5oL5O~hXxxUyasUjqc8kRr0LSMYJGlN7X~hsIO2uYXtTmyJpk88fC6i-JN1Pf9AmLSWHUCHe8YhGts7sTZNPLGxxOaMgMi5pZeYPja16I9NLm7O-LwRE39mfA0NFnzZQGKUdHTsIOEBo7XWwRhLFn9iK4wxe7rafOcoze1o1awoc8d0nYEAgJey8RUMOJveQdkekEbyBKR5ImboKBNv72w7FLxykvoj8-cDY51V8LX3ss2muPmp0tG~qz7vXFA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3b30-7106-a4b9-efe54094f4ca/output/model.fbx?Expires=4927910400&Signature=LtGPPYpvG2K~VJ5HGJYrcsxFy1pLygibv7SLEiYCbkZK0XHvFlKnGTFcjvZa~4cw4eiUFo8IrUM9PsQwOYEfk2jrcIUXSlOb941wdhBRC2LtVmdYzWbBzDjCsGfK5dgqn5gsFsMJegqYoqUiua2NKUwgmxm5T4HICEpPi6UAN~TOlNIwXOyEPSVaIkPOHX5ZGj7H~lNVDa6vyhXpxSWYSbmFXOAt3ls3NNLtK1GO~UrXxY0CSSveIUnf3iy-V4riTGZvqGGUhBz4p3WDmqI5bkwyodwObBUvvPI3ptcJOoTN0dnS79Y4eWnZuTA7bJ~jPSPa4hMP6G1iMuDkNbZsBw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3b30-7106-a4b9-efe54094f4ca/output/model.usdz?Expires=4927910400&Signature=YY6TIgS0MHadSeLjzGjTIcx0MdeZR6CwfWvX-s21TEHppvK8F-XHKyJ3gHHwLY~lmhroAnysB6t85PGLlcOebpfHVLrBL~i3xlq15BIVK6VPwaNWfnWUWpG8XcsrXVsouvlcMUMGMlm6~KuWL0z3m0UCEUMcZL4Rt7R9IDYLf62pHNv7O8en32PNJEzYq3mQ~eNbdUyM3ncj0C4wiQbCil5ScnbKsj47Q1JlX5-3jhz-zUgl~-6KKvvdGQC-5E-LScu3-9Kw0Zwge2mxUn6Sx1hSpWEyrcoFPMhJCyDZlp6r-FsHFtjnv9Xbhvxs6XBrlsTYqGdAXda0zD2piuQkzg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3b30-7106-a4b9-efe54094f4ca/output/model.obj?Expires=4927910400&Signature=Aq1hbzPYHuUzKwAVmwx7kd4XCpGkcCBhtFsF0jN8JyrpYct9uaPGn9oBGKpY-8Gl03Dia4qUr0NrKSw9u441WXyQrAI4p7VOp~0fsSEe1ic7luo-0Qd8S8qyW2~eH-8tWCZpqe9YD2p3RpBds-QEBqvj2OqJgyh36Wh8xuby~lz4voHqnttlI2yqzJoalSpk1zWda4UBT9EHqUp9riTVdpOnNUWspSJdaFq-WtTD9fUyhp5qeSzaJ9yHxHvZuskNIfKZ32C2qZ1OlS2PmBI7VnDHCzGf~JEbY3vgwyAPUVepRiZYmfcy5KdnaBENsnOT-iosK4cAYslbfkxyWPnG7A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-3b30-7106-a4b9-efe54094f4ca/output/model.stl?Expires=4927910400&Signature=jThKZy6mSbnEiKeM9P3HE7MWMfEHlYQ20yj7LSE75SwqGdjbD2tpuGEcjAxvbt9Cv~-BmJ8XBTLdmgPg6NJXHJ74lxnf12Jh52fpy2gfPHlqDsvQ3Y-VA~hLIdXMun~xV1MrkFt7UpiMfCtnBvzF50n634~-nfvzWOU3PaN-50GtxTiKTNTB5vkF0AvoZ1IhTeKOVjr3T8OLsCy85T0fFoyZcAWOwsL8p13M8H2Adlkx45SZWVE1-MmlP31fhdOo5LYUufCGc0MIVigJpiDtvtY8rlw2d9N2NG52sADYGoDR5ucmWEjMp~Jh8J8iDzE9zl2H4QJQKnhPjpeVmPcWUg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-470d-785d-b554-efb685c14f96",
+    "assetId": "stone2",
+    "category": "stones",
+    "variation": 2,
+    "prompt": "irregular stone, slightly sharp edges, stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:03.078Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-470d-785d-b554-efb685c14f96/output/model.glb?Expires=4927910400&Signature=k3kG5gZLBQeLwXri~hx3c0smXvizu-m~gR9O~0PTlsmePqbGD6vGjHiEc68uND3jKFo0XgcEu~Aipk0eU8Mu0h5Z~P~YmNb324jfd1pIxONi6jUfKiJ9gjdsHHjNLdcgiDFjB0vlmH861firhuNvEJHaXluEtSLSAuKq1vDMPvTtL9eHXs-eiDl3Kr7CvQxu1200D06RtxHCjSC0Db5Hk0n~kmBCRzDo53V8EFjIoAxpjXRKM-p44IKIPRdTQ4YgKGxlce4XymM2TMw7Lk1epUxST5ArLqn1z0F3xuMgkOix5mOHboDsNzHJPbrpcb3o9fTk3YpZncfVHKU0fFTDTw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-470d-785d-b554-efb685c14f96/output/model.fbx?Expires=4927910400&Signature=hmwqc6PjVk02ws89m3tbklWn4hXOLdrojHdhYYXdc5EvYXI8mgyWfekGU1guF5bq~JSrSR6AiRPtlGydd1QFD~zWgSpMNwEgO7o8BW5BBUcN72khCJf8vVyZSyAyvhkIlxuVIfP~9-~5v7QdviGmjw2yRle6zPjH3-NL3vjO0eMXOn3FGTPyax0b1cSybzgIAXn8bbuKgBT4Z5xCNjWt8GE0YbH8H64IANFJYfObJLq4a30ACnu1UrYu5X4dVCrCuxB0oD4cQfUIdweBPAht8QDwaxNcXKbg7Qg4z8eM68Pc3nHb6bqhZgvb6TLBkT7upm8eWR08qNKVS7oCjbIFJw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-470d-785d-b554-efb685c14f96/output/model.usdz?Expires=4927910400&Signature=KjyBAnIoyzKJg0AjjNWH1ngibxunS4dHoJYSP88jRPgN7n1d-2as3TAoWEEIoiCnJ~SvsttglUkB1FO-l~bWhGiaUavqDLy-xKF7~qr6ZC9IJ0waG43s5~gGnEmubM1l7pygZ7MvE9KqhsPn0Ttd6KtFODJmQ6Wtw78rORyTjHA7XmLqcGeffo8wlC~q~vMbSgZn9ePRRVmynoqgDAdyyF-Y4Z9nN5Ebleg4yAowj4DMCVU-6KN6cYBpQsehhb~ZpC7CA1PY2svc2140CYmVa9M6BmhyB7mcElCipP3~Mt1kfrovmYHSHpE1vGOaAFiicL~1mvZn6a1a0mn4UdMxEA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-470d-785d-b554-efb685c14f96/output/model.obj?Expires=4927910400&Signature=ZSrp8BDQ8FlJIUD1bNICpCiExho89--HxoBK9wBWZjuY0-dOQgTzY8VNpIa3e5Jd3lMkisLr6tF9uuJ1H9JbskGsxP1vJVN6ERc8Al2FkkU0EKY7Gl0gUMoRs3mj3QBGsa-CfIISY0zVAF~sz9N~G1QL33IHUhfCUWiY34w6pIUGfkFysHDwOlaXwYjNGCuX10Q2AOpkRKN5ncnMbhktKJh7B7I1Ii5p6sc8Yni0oaij3iHx-sBCD2j5C6ZdZEguhSAk9z2MiZ44-NEnsV5VHfuUW550NIVjcAN6wkpAyC-O00nZgSA6n-nrwXMzwhojZ-48iphW1NlhuyEmOqtuRQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-470d-785d-b554-efb685c14f96/output/model.stl?Expires=4927910400&Signature=moa0D3EFmMWqti49SXcg5ehLXDyi9HTvbaErzFaccR6PPiaQzfManZjMyEAf36jveEj4wtkAvfphg27erez2bhbAeKURwOshrAEWmLyLV10nijbLNpv2weIUZ4pa-7iuGrPtWv58CSCVW3i7IZAJRmKExlrDiLvZwyLdzem1rzp6y0EOuutQLcXExgBdxlytUTOa4JzTBaxj9UJ5K9QnEqLmBAhcZpZrHzGxYsWiVhB-ehfWvkOwgOTqvUL34-8LUiQJljexnmVRSsC1He8RsaYcIlJ6U2btjAOe~FTloGHqbYumBJ2IFWIGaQj2KjUGozOJMU1CwKy0icWB-Bmv6g__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-4fa7-73a6-b212-0809bc21a59c",
+    "assetId": "stone2",
+    "category": "stones",
+    "variation": 3,
+    "prompt": "irregular stone, slightly sharp edges, stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:05.317Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-4fa7-73a6-b212-0809bc21a59c/output/model.glb?Expires=4927910400&Signature=PBo4PcEwwNOca4DS42owbg-C3Jfu1Z5Q-Npz2ljRxqZiLKLDn6XvZjxxZV~5pR-hBBZOaTrJTT7MTaXjhpGa2aux~I9EmQNgG1zmAodAlix1wpgtO7CiyXxUTJCyIII~ugPgnR0BUFWro7BXTXyFrb~xI8NcvCvFhgB8V~mzgIuL5526R1ybndxUhMlCT9jA8BdcIndVHJFfF~2UypqAOzQ5KWaI1opCQqUweVRWb6gH95M7MIffJ1qlHGe-n0qh5573GuWhk3Cy7xH38YBPffQcE1BCKm1rnMM8tTq3iWmWpnosfK34BO7VBaGb-wlN1Y6WDv3o7NHgPDzj0YNaFQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-4fa7-73a6-b212-0809bc21a59c/output/model.fbx?Expires=4927910400&Signature=GotUkTvFeLzJ6vJXsWt5ZLj75gYFxft-kCaCLU0uZkszWxV6CCm8Mmors4wioYVva4~em08Ye2X7T61XR1vUMcdT-5sfudzd6lA~hIvR3aehTqoH8C4xv~06jpW-JQTVgZCZyrTO1bPOFrwR0NmxDMRkzVqcMz37-38Y0-inH5EfYQ6V1E0jIAZ--VAQb-OJVO3kfHPTDl7Mv6GzKTS61t9BTtsMrUdTnSRK7Imy6Yh6OndUfD~BJv3jPVzkRH~c3trNOZOt3QdLjAed3LM3dhFcFfqocpeMLlhtJbINMxp2OPkTMYjingYvaMmZDEUPcCgHATq1cHsYYaBG6B24tw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-4fa7-73a6-b212-0809bc21a59c/output/model.usdz?Expires=4927910400&Signature=NyJnMmpBkT-JsBzFbBXOclsqeekFsJTiIPgImyVDhV0RMYZhA9ufT2OSwBVKsVN5xCKoZyhCTsCKxxksQYJDL~fO28jBXe9CpiYCCwaKfyyyVWxmsa1Xh4A0U87IhPeQN3a4lwS8-3yFqpPrJJ3xXr2EvEShkCnFl5y7mkCbDrZvw~MFBJxN0R1~neUJ6bOfOKcXfCyqrBmdJ9d48S9Egb~UTXZpVFV7pEov9k6rkTYu8ifsOaxGTo7rhTEE435dX0y22W557LAgECraen-xhl1WyZMHfOIYyJcqAwuoJYIcee5qop4F2UeIqA4xK7FEzvKkxW1Ww-56e16LEEbcJQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-4fa7-73a6-b212-0809bc21a59c/output/model.obj?Expires=4927910400&Signature=UVDsgyBTdmM3xfnebSBlXhWgZPhwB4srpIpfB5lVvXa~mk4ve8oQ-v1C6F8YVXFdZFdaa8ihEDCD6M4AMy8RrFF66fFiwRgs3~GB8g3AyoA2vI6Jr2JNofSAkP9LLYtLfBNa7YkHzsTUCUZSjHqbwAQWvHMq471kiHau71X4O91cGeS9b5JdsFGAEqwdNwgz4zWMMUcddsE5L-JaJBqX4n6LRmAUvn2gZXUEaYi37WiHibA8Tg0s6Zi~3sCtKd9aArlrrSqsBYxlBhbzTL2a~cWzzJlnMn41a7Xp9~Kp-Iko8MKfFIm5X257WSBzR9TjGLM5RAyvmohHBpdiHtA4wg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-4fa7-73a6-b212-0809bc21a59c/output/model.stl?Expires=4927910400&Signature=W9Roffhe-7ro72f1Jz9tXNrvQDQMYSDB2VIwTeXdof3AmJlQyBTTkwIZqWPa3XRL5getM-lRGIl9mcm-L7~lKkhA1QqULttzN2iurLvQJ7RTtENwQ9GEZWU6Dc5HwVwoBboUeDsdEIIngiF9LdpegmLVOyVCeIdI4i4mxW8KEXXZcbi6rKZllOLTxygxBaINJCZ4WGVNgOxEYpl7zdjHBti1XDUVZiAmtkOuwrf8Y1tW6QTRTxok4hxTmL-9eSjNxTVPAwDr-WOcqFz8ezbn5dLCvPkHf-UGinSpxkgSq8-J99SSzeEYKyUwCwDpEHJOx5tt7BJYYqqXxIA1A8VRDA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-5861-712a-bc33-cb292b8cffc1",
+    "assetId": "stone2",
+    "category": "stones",
+    "variation": 4,
+    "prompt": "irregular stone, slightly sharp edges, stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:07.570Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-5861-712a-bc33-cb292b8cffc1/output/model.glb?Expires=4927910400&Signature=Vjh3QxfV2~hIVRIn4d8~PlBflL57REsI5GC23Bxm1dUgtx-FaPtbXLlGaznDJIO2U~PEiqOBnJ-7Y0k~WT0HxfEDWZBSPQUqJjLdKSMWqeyZHs5sOiI3vJV60dU9M86uBauvO~le1wktq5C92YpWYIAEnfFif~9NmhYoDJ2a0cqedld3x72sV-YpkxgP7nhYjh1oJ3yJuNQxxci-Q0HwfnHKuTFtt7eytelAxKdqwZOJvgxI9yy~R5vhf3-Y9QcoYH~68YVh1FpLy3MfjlD7u60ugOtX6Dhr5QOgJESc39YFumZFZNQn1raG0SJq4iNYXwTTKrWjoBj1HX~3W0c2sA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-5861-712a-bc33-cb292b8cffc1/output/model.fbx?Expires=4927910400&Signature=Q~0nPMissFBcApasjBqjWIk6jdGUysgB4YPb~2rOu2Wpvf4e17ttOENzRt9mWMWr3CxWLGg0bUN0PcljdHs8PVNWSWXj5ZbhyixCDqkg9zXozea2C0XQPD~8t9uNB8D29EX6A3Fd12c8fSksqOO8rRSBtrw3llYnBNpe~0V3P0klo36racB~Z2UQp98~yzooLc646pSioiGSyzEvcLlSJFbcoi7wBXxZAOr8HklDkYXpvsoHPIokIDq4D37Jmukk3FtPmsazNPfi-UcmeObJILcHOW3aFuxVrDWWBpnHhCmNZnb~iketTwch8nubsowqWg4Nuvi6t8BsEi4KF2bUmA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-5861-712a-bc33-cb292b8cffc1/output/model.usdz?Expires=4927910400&Signature=hzPH9QwRkoMdfKtyai25YpSH1RIjI33sJiwBZvKSMLVgYlFtR-x~Ir4LyjraRvpQb5e3lgsThk391sBJJBo51bph05J-bx4q18J3QgqmFBCmsW9xY0XnFw7CJU0RgA8UUsaMX7-lULWMA558l0UTYWJfvjL0ca-QYTjjx~UN2w7jGuCOP5x9NLkcQ5ptozIK7GWaTPyXB8Ry93tZtp6HDD4K7G55fTJPNIxbVZdZLeiZeJf0MYJiD4COUVuBI5877zdWKx18sMNekFqfO8PWFMWFmBc4xkGax2x8GZf08r9yNURRUJh0qet7BoghwtCJ5i6RIzOcCJ1t4PavQzdjuQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-5861-712a-bc33-cb292b8cffc1/output/model.obj?Expires=4927910400&Signature=diVnX-kpplTf6oFaFGuUIZg94bgpX3I4rJakdsSZv9zCwHEqsKHDb8RJjJ0Cx3Jjz03-sd8cCC2cbvPb2CWGokCIkMyq339SPpVBWvx7HAOrgc3JO9lwQmzt9FkjbpeDJlf~QX6zs~ZFV5Z4Uzi1jbWi9aTRROqt1vsvhCOyS~Vece4Nh8LqnIz4b2AJdBqkMmRWubPfoEwuSWiIjHNg8otp18XGaq-7ReaHnI9U6THwHQZlR37rH2qXB11mviNDJJQerU8Sou0~dNlyw1H-eDhF05Qrlc8KHS5mEzvYiw~NSiBe3jISA7cMPt3~HJru9omgCLUjxqxsK6P0ZN9AKw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-5861-712a-bc33-cb292b8cffc1/output/model.stl?Expires=4927910400&Signature=INX2SQTw2jJBisOpzP4~T7THxv2feRwDudMDzdXPBQTKdYoIhG0JjhDzopxLTnkzn5QS5jjpOBg389e-gVQeoJ9merQXxcwkLV75IMArR1wpEGUlD4ym-VtcKXEdttBxeR3CkNA6NPlDG7l0zMbcsTsn1OXGRNZQO~gYgY32ZL9-9aK~l0suIOMcvTSV~qkawhIfmDjgD4XG93iWvwhs4ANQpwB5hM7Xhj-EWnA2pVUQykUspnImv~SWpObkGE9JKeyig2OUXfdDkXbvmG-8fJoapiG7h1XrKkuuTTz~zS0tKAqU2Q6ioiEEer0BtY8cElAFNE0EFyDVotIB5z7ipw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-612a-712c-a1ce-8aa880a102ea",
+    "assetId": "stone2",
+    "category": "stones",
+    "variation": 5,
+    "prompt": "irregular stone, slightly sharp edges, stylized",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:09.822Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-612a-712c-a1ce-8aa880a102ea/output/model.glb?Expires=4927910400&Signature=T18nDXEM8e4lvSKyvNRxJSOE8SU7j541XdcgKhnbVbvZxEWwCsIA35ENTgvg4FQs~jM-Q46iqwNk9Cs9y1YNGtx8Rsz8JsyVD2b8yChPhIP4VjHdPy~5Qis0o-FLU1CalpqWA1tgtTrfMepMENteJkN~OOeCaekMWHNzu9Uk~UjIXCkvABnqI2WKK1XyH7aB1~mw~4hIUrToKU9cLk772YEYkQsc2lU14-FtVfPWtKagLaT6xmp50mOpzFHcMNbhuFJosJxGlmlfahdwdRJom~n2VCB7TBEYYYFXnml1FIMzg-zkMBY1gWThUx7E9QtHZjHVpoOuL2v5q4eJQ289yA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-612a-712c-a1ce-8aa880a102ea/output/model.fbx?Expires=4927910400&Signature=hSwDlzmdjPuk~Ua6RYQTa570IMKFRFi7QZt8EpuaaEiol5r6FqCVWVjXetL0jx~3FdsQZXp2e5GrBzcNnkXNq8~5DjNDDZeDuyPb3oSIH3YRwKQlZtnKHQ7EKSXVqKSLUSzCTAAOlYjfHAUJS8utxuqe3K0U9K63gXxox2nqNQSek5S2XD4SsQl0~4vRFKI3xHZmoiYsot5aLmMkLQrzyqCPmZf7TL-iRv6hzT6Zl1bi~8hWCWywwWH6VdFSEYBZUSvDQ5PZUj4Q1ORv40NA83Yg7VetTBkuwbSXJCA6rpvPeiUVzJhl5cEVOZVZpRCcOTeRfCOyOGmoG88-XoA7RQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-612a-712c-a1ce-8aa880a102ea/output/model.usdz?Expires=4927910400&Signature=TwMeLE7hBo2T8jVSZPfxQliX4dX0185w5RZ8QbZWCH9ZJzdLk265esM84ZC6v2virzGYH-5HlZmUhX5-jVHiosOpmD9A5NLVRxGhUxB8aVIhejRmBtkB737ogvYcm4iJLVNb1iqX5ZJCwyeV-xjqiIypKqfjQND8E7y8ydS0TvRurM4vr8WkdaALAI~TaFwVLNQ6hAj6QmCflhQ9ZbZ3ySIVP2QEexahor8WrEs6rxSqtzwp0SnFC9GxHRBCPxBRABXmTCtf2bjYmF8YjDLqFS9eZu0KtISwcv3LgwMTGAxGo-j-YpX6kuOwhwvlePKeg3085arePMv6ur2hciAI4A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-612a-712c-a1ce-8aa880a102ea/output/model.obj?Expires=4927910400&Signature=UqJrGm-9UR4BgimLB1-YXnfZgWWnflkcdYF3d4zB953k4mD8nVNfE5ikmGril57RnWiS85vQcck4rVqdjip5o7bUAZDXIAT3kTcVfeM0cV1x71caBNc-KmbAXoihoB78taIV8EIvNbH8htUXybfdSp2sVzyKZKGE21yCYseYR1I~j~Q8U8z6Lwe0fE5EZICxohuDtdzw3Y4AnaARiTJfbixGSClvEvolc89alWL0ln3F01ndqVrqjX9oNoVOVSmqmP-wR-6nq870EHt9fEI5eKRAS6X90JKVw2affUqCF6~IEQL5PWECDL2eMiHQTSfqug3kMjdRZ4uo66ODDzvwhA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-612a-712c-a1ce-8aa880a102ea/output/model.stl?Expires=4927910400&Signature=DfV~dF65-Wt32Po1WYTqkQZ-z9O2yuEiLODD4W3PTA0OzAHaY-yuhtuCUf8maDbs7UKoEUB4HJCfjFqJrZmOa-~inEXPmEIPXNeWLgMdh6Smae27d0pNgrLgsHSEHiJSxburci-QHt0hTwK-xCIuSfqQjECU6ndOYEGDWTeF8EpRNK~-xF7GSbmE-XdP8ZJTfWv8PP5sCK379MQlgwof6kHXn8ouXHXSiGQR0stHoJiWH2c80sbuJ3HzVluUF8ElBB77r6ruC-qUguKqt5MfhfbmYTx20ZkDGRHwne9UQRGB90lwCl3cfJp8NWN8Ld7WGS7xLfdeWSYJsBtn0EiL9w__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-69fd-7132-84d1-e1a813bdfb43",
+    "assetId": "rock1",
+    "category": "rocks",
+    "variation": 1,
+    "prompt": "large chunky rock, stylized forest rock, low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:13.305Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-69fd-7132-84d1-e1a813bdfb43/output/model.glb?Expires=4927910400&Signature=bm7nzFcGh0sNC3c1wPowaaRANfXZkhdDy4nnAyxbUaR6BbpPDq300sU6djnoQ48Vau-Ja5nJCOaEbLwq7-PAVPYhrCoTg7RUevYGq-SsuYF1QpV8c4Tn0KD-dl9mIyYUFE0b4QTIS0Rm93CijcC-3XO5Fr7MqYcrcldttUBPSeUOV529zXL4Fc~D3nWU-OriJ0~T8s2pXpluUHbUR0AX5Gpiq4CqN99C5BaMUV8ZtM15n-LJ4Qgkcr3tO0SVV2s0~R-pakltHvVZIv53QMIVQpYubNU~9PlYrYqOCyl4UgH-XDzb60p3X9sxWNHEYgCSKWe-XCu9R5lcRq~wYZGDNw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-69fd-7132-84d1-e1a813bdfb43/output/model.fbx?Expires=4927910400&Signature=eGEcChIY0S5x4d2qkPaEaquJSWbB5KBUzP3-kx5auHKj7anTIt1KzILuAVa80ezlxYcAionUXB4Zqn8-QMeWrGfBlJtVq7zpiqIj7J-RrlJNLz9D6nwdr8CrKbNms6gTgrawCxrLahOf7Z2R8LDfnkwXaq1I0MFAkXZc2fZ~AlOKzSRe6YI4cbwCsZfE0V5VNg0wlKQVEgsFbQtrK9QUWFR4pC58h84mDpbau9tRo46inlJynf9eKJQ1b0Lz3~vHI2LNOJoqTIVdjAKZ8VprOST4lVqKaEgxD90zJtE0LL2JGgnt-LrZOUb7xpQsg8aXAECqpC8vW-SZvwQ4tybkRg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-69fd-7132-84d1-e1a813bdfb43/output/model.usdz?Expires=4927910400&Signature=SuqeSY4pwF4odfqRrMXpci6uo1Tcy5APr9CDdU~9R1NWMsEN26zkpF7QtmaIJGefj7kwAqF3eq87ylxkex~OlFmnzHRz16tPVZPXYsFJ75mqgfXGuSG0xxmTy2oROXUmtpW4whwHuKMXFxaqe5NMO1WENSiTttB6usYvs~48lXcKlUweZECjRlEQl-EVb1NfTIRPyHXQhtdm0X-BG4xCWevVYGvq7kWJnDEIw4s6qA2d2BsoVyUoffQ4-lRYo8utMDRQ1xV7M8AzaK4OBsqrlIhTaXaqqava2dcYCdUj2XYy87EY-1LSj2NIAwH7ha41-46HTuX-KxTnH6NXmpft-A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-69fd-7132-84d1-e1a813bdfb43/output/model.obj?Expires=4927910400&Signature=HK1xDxhxeesnUE5-ljozE-d0j7JdjjaL8uWPO4NrvxXCKY73uc-I0uHz9Lndk9ehwGol5fBioSkyHylOEGT9Ob75X4qiG-WUiNXPAJBSkolstxqwvHDfWgcCQL6w7ozLP-LziK47vIkhr5XJzrtV3q0nQB4nFTpgqceS~6jdbEeBULNouFir~nbyiwEL8hsEBRBqkiO~bhVsUWh-BPw7fFOqc-rYvdisVkJPCtjkIe7pwznRENwhkVDxS7j1p6Mzwq1XS3xkPmRylPDOuz0ZXL4IQmubF8mOKU2QB1b8gMhpKCac5q7Iik8MGDPn8ABX138hQhG3nGfDXcrWZBgVjA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-69fd-7132-84d1-e1a813bdfb43/output/model.stl?Expires=4927910400&Signature=aP3p4Dj2EUT-7W8fJwiL~uLdhXTbUCTZot5U01hAK52SOJQpu4VnOBeXOq4syjkxwl2clG1dJusBusuyCGTYoaZlQYVWYnFRe5tNObI6lSvAzck5CQhzvWQH95ytwvsegn5zaWalG9EhFZ2bUe~Rh6MknqsifRRaZXdXQ7QZJj9LQ6bQxWrt0LRwB-SbbW3CiMTfuIUEpgOFvJL5tiI300SigR6Rlz4XxvXDHavFoTurAMJTwn3Y-73SSvEUQiKX6VNV8QCcN1ChIHeui7fty9x6lut205TSLLvgOo5IRzbOcsePDH66IDPVCOpBcQk57APw661gb9HQHHenFGnyNw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-779b-7135-ab78-ed42b2868c58",
+    "assetId": "rock1",
+    "category": "rocks",
+    "variation": 2,
+    "prompt": "large chunky rock, stylized forest rock, low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:15.558Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-779b-7135-ab78-ed42b2868c58/output/model.glb?Expires=4927910400&Signature=SjsFolBDeyv6Oa-29IVCmI0ujf~5wseRKZQXM0-5DsxECB7v80fB~G0LqFfBUkE1cplwgFwvq12EjKMz20lGfvy7czl7MwZ7MhdafY24y8UjYeC~cpi7AooqkGshvN5FRETUREp5Nkw8TG6c1YHmMbTA7ruNKZbBzmVlmJpeUCEQdaiehdRJjm0jhwAhgmg~8RaoMpIKGedco0IEoz4smakGke00fe-cEd9o0nfRYFdTaSIYrQqTnOSn~DxsJDN3v0lUhI0iRRjYMeJAkBUmcjkm~0nlFafCu6PK047HEGGZ8UQ4WMpCi1h5kgTjJWoCORfKbSgHVNGBZ5F1fgt9mQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-779b-7135-ab78-ed42b2868c58/output/model.fbx?Expires=4927910400&Signature=L5RpF3fkKkvAaLEoaie3Mts9PMqigIapMglwL8w3et675tuueNpXOYrYj5ZSN4N10BsKE86n0sShN3BSImeR8I4wv3aS3~z1fLxlPkZkEckUxxyc3HRFozP8jpLpBP1dhCDy6tHLWFB~UwD-yTfp7VCCN5syDxDZFJa1RcsNrZDdFnKBjlsDSYC9J38M8ccC~zTN35vtJNwG2dxUD~u5O19BdnVbKy7hQdC7fJs8UIC0JuMWMc6fA8dDtuJ35orgHX3sf9lhJXu2zD-gNeewm68VB2iL5eXyZaaJx-WUQpmhCFODANn9~ZVtwA4JUA-W4NjiSv68bYoiT4j2i01KxQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-779b-7135-ab78-ed42b2868c58/output/model.usdz?Expires=4927910400&Signature=bFp1FCE66gH-tbZzGBl0GwZC9ahMKVy-1OoTQVyYIo6UzR7XutaC4F2ro-ku6u2CkC1vQJDy~G5WQPEiIKBe0eENDlrORIQtK4N65Y9TFWt7m5w8SAFuFzrp01pSp36tdZWqqoF9AHYVe1yHHgA9pb0NdKqwz4~Uca2DyIsz2yMqmcmA15stjKqmRhFG7MhClBXZJg-w0MP5Onh63RzIQgylVKOkvYeOLCZrba7TQYryn5M7GiRM0AOUB1F2dpKHrxT2re9hY7JfIQeRRuUii7mrfQMz1xQc6J-Nfv35JJGeSVmQADu3VwuyXKPRYJfRpBsLLbCMR0MV70XOMbOiwg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-779b-7135-ab78-ed42b2868c58/output/model.obj?Expires=4927910400&Signature=fvl2zXKHulMtGg8-yWjz4I1qsscYP8ldBu-mTu20vdk~GINXTXxXWfN~Oq1d4yCcdPzsjkGQYjdGKRCtrpLHgEqrleEu9wpIDipFw1qtYE~nTEmaBeD-n1G6hue-1qImuHK1ubQZAYj1nlmCX8WsGOrDq9wZjTZcgiFTWEh5n3bfBvzQuwItQ2pkGq~KTEZE1AEWOYHecAA6hyBQ5gTG8DlU5ttOYIpLS8x46zkkj~bJJCOYPc-9NOF0OAwrt5aNGj0c1PdtpOpsdW7~SFfUydAfB6WTlw9n1f5zRtoXnWvfswh-uyrmVFcxchtd1qok65mX-QY2z-nJlcgCSmiJWg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-779b-7135-ab78-ed42b2868c58/output/model.stl?Expires=4927910400&Signature=IIgxP5QUux76lgalDRn6BwluMBsPqwKcgy7wfchAXtj2MnE6LI8vAaWpPnxu8VdFMjqb0FiBfxUINnZozE25lwccOE20cLdLVGr701gmtQv2AQLrWefw6A~xkRq7wry7sx-XZQ4-pXBk3OO6nSarxWNZp3unuBPdTL96P1jj1~olKikVcwiyPQdNCcAPUtApIGUZ2oaVJmW-DHxulvRCyqzV4PkfakAzEgtf67j48HqZpdlexE6RNxZiweOY6K3zflnhJkideDdNnVLtomCMSh67nYujTUY5xit3yQ~8VLQl4Yb2j~TkaLlxoDDCWpJBUt79elJhInBGfpCpi8eipQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-8058-7136-9a26-6fce1039a097",
+    "assetId": "rock1",
+    "category": "rocks",
+    "variation": 3,
+    "prompt": "large chunky rock, stylized forest rock, low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:17.809Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-8058-7136-9a26-6fce1039a097/output/model.glb?Expires=4927910400&Signature=YhFO5G5LSb6SUq11tug26nKBcGX1et1nL1Ic0-3S1~nx7RM-OQ3ry4lKGuVY81ETYJH1ulIJ~WxINFoN45asPAr7KzlXOWi6OCTK8W6TqymTbJzXwGIzfeqaFVeWZAc~LVyRD5oytc4Em-KyPSoHtZ8fH6W4zxE95Fk6~HdKRet5lAFj35bCBH9FsVjJR8WXWhCaQ2DZrDVtl9UKsIRExJsxynVRoQGfwwBgULiAojzm6hhYW3FBRcNEXBfq4SInXmhLa3tQW71LRoOl-YVfFDUxrkfyudsAVUa879NfyYDR1-0Wk4wq06xOQoJE71woHho7XEr3J9JulPIMpaAqKg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-8058-7136-9a26-6fce1039a097/output/model.fbx?Expires=4927910400&Signature=db1dJdNwJXOMeVIMjD317N0PCXLBCvZU-RUWR1JzMIsb4-cTpICwHbB4pvoaRwEjmUCjNkc~2YQBZ-tbfje70Z9lK0zbqDqIstSZ7LKI2GXhg5F5V6KhXKDJxprbfVca5uKhJzwYyHqEREI9FOUYSVvx15quiuU5bz9AogrSOp~aBqsq98sMHK-v7IwPL5n7YfoRdzgIweWvKFbU0e6FTzRkTHpPGBrkUyd8X-GZuCjK015NHJFRlVlqe7ek~4k~CfJxg~HN4vRvLwWu5fXf0O9A7WFLtFRx3DpM36nFU5rtFXGiUioWXi4HM06VDtm-eTF1YVtsDu~-dJJ4xitCqg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-8058-7136-9a26-6fce1039a097/output/model.usdz?Expires=4927910400&Signature=K0D4JzjQQ9-Xl~sHIneQjd3n29Vbk-fyj~UTtWWKytz8jZBO-eiI6KJtNO1mJWH~VD0rdvLE19CL3Q-x-swm-ZCpelmAE4u7cbp8VRWQs8C2QAxMzTx8zZJ0MmMpxTwEHtXqZe8UImghkl69veIDuOng9nCQyl2k9plqjbyojziDCv7MGr1ii~OzJM2aK9-sez~tSngD~FOi91i5tIxNw5oXhLYTwjocBvP4lhU3NWWkBWuZAlx~XNgBEsmgHLCpskLP1JgLBSs-YP3XsNrdRd5y8vqd2AvlP8yb~ZEf2eZlXP~8YiI-ye-hPUNNU7t6Lg9Z3vXYyUdQ6hqtlR4lPQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-8058-7136-9a26-6fce1039a097/output/model.obj?Expires=4927910400&Signature=GqF4ZGi9VWXXyvvH~ydMyfGgxxa0XT-dhiqSoRFyLLXF8ISdKNHVRC3tGoIpC8bBBOWa0y4TlNCCPOSKwedFVms-VoALXRkF1sZ1ypoCRGA2R5GqGmQo2k1rWhGKgy2e76G2TIw9s3CevkLNkOOXWcR63OaSAio5BTD9hFQBeSaqpCAtpEA21yxELhPzt~EfxMMONf6HrIKYmxeP4yurv0ixbluCMDhuXO2xZAquUp0kiargOb7Gp2A5XK5iShgDh66PN5Fzo0rqfF-8hcakM5rdpe9kH~CYU5kaoAeHcf-ZVJlj-aj17LUpp3VNbOlLw4no1mRrmxc0hzmN2P0V3Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-8058-7136-9a26-6fce1039a097/output/model.stl?Expires=4927910400&Signature=DCsyKSUWbrpUxTk2zFqfNou5GYPQ741m2pLRWugflbUXVUqKXt2dizOvhYHUnrLUT4AvYmcHX92p31O8jKAYNpLN0WakrFhDJaRWpvlMH2QGxyO14JpPpD0sWOPzJwuKJR-LJqZ1sensW8TzhGXMZy1Q43spmhhNiBeBuj~FSneDvce5wHXqc6KZJQwednFMI9czb1djr3U4AQlgMYixmIFbB2wN7TtIKYoEunvbxc~s6gwoIekYHiOdznxVbX2B9P-pqs1QOQb2STXnbViVWxycpoGRM3t-Qq2YYaWNRpFmb9Bki-0x3QJRgqTLCPhzQ-GZStaXRLPycnKWwzAhPg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-892e-73a9-82c8-a1a1d2b0f31b",
+    "assetId": "rock1",
+    "category": "rocks",
+    "variation": 4,
+    "prompt": "large chunky rock, stylized forest rock, low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:20.061Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-892e-73a9-82c8-a1a1d2b0f31b/output/model.glb?Expires=4927910400&Signature=aQHh7XTz5gPUeNnOAI3I61QDkY3U5hkRgflZEDAu8IHr4okJgZWEk3-kTSjvn3Zi5qn-E9uEHPyZr-j9moH4o7qogABITd5OSGvRTYurEUDFsmHKT2x46GlfIQ0C8hKZ3pmL8FcG~CSz08q2b9aLixmmQGaVFaDSU6lRi7GKQlLe4PP6PwJe29U1xcxXNajJ8rpP6mpzsFP5EtyoJQZqpxzl4OHlZCmKkx6lZvb47epCYFjkTerW5EXELhSkhKuMfbV0EW87spAJSVV-ICxX30lfLjwFgMN2jRcrB1Ck67adaWW6njSsXkApA~gSJLZi7O61xJ-iZtZJxSTfy4ZTUA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-892e-73a9-82c8-a1a1d2b0f31b/output/model.fbx?Expires=4927910400&Signature=hWMkkRyZGhczvCMzZOh4dodEstcMHoKSrOg8PIIlW5sAuXjcWIiJu-yGVvHEG5L39llh89gItjYDUwMiw3h7vwUuGuzKiK77tl7oHalAtqPo3ZWhgsjfzgiWdYO5O24ppWvo3xlJVImJDw32giburuhy64hmt22YHD~J313CV4aAKLrMuI2~SizS8wYyyDGBHm9k1A-HPlZNRcUxDxHW2NBqu8gM47Sf7JrCOY9ab13-v6UdUI7RDZYx3bTfFupWoelBjje4-dXrIxLROGcbpoVxHqEWAOOg3fXz6aLwKXFkJgv4Ky-aNtDWIT-ZMcOclner939VGva-smBF~7B3CQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-892e-73a9-82c8-a1a1d2b0f31b/output/model.usdz?Expires=4927910400&Signature=AAwJY~KOwdav1v5yD5-ip2P42yZvi5~yGmhhYK0sXOT1tT1XheD6QHMmXr0yDgBEBaSWX~xY0SP2ibtkG1zRdpxFSzuorFWvQWK3Fduucf4MeEt0~ItcAK-47DdhZUhfxyzI1UTYSozg7Y3Q-U66FumQYqUDsb3tkQ1PCcu3u35WTYhaHvFn8ZyNTRhZUjJqvPmcU2GwxLDuqaEdcU8bp~CHd~uCPY3vnVSxp2HNpkKYPbAGWW~CLi3QSsnwfztWeDKH5H2NDR5AItre3ZTch~06Q-kYxJNDde5MTctQsMtzwe9piJH1hmlm6j6ZesUzyB8HzkJ2CfSJqW7JW3YPhQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-892e-73a9-82c8-a1a1d2b0f31b/output/model.obj?Expires=4927910400&Signature=hQI2CvCCMRvzAZ5hc0qnmkX-RxGFhbGtqng2PLlBNnYT7ncjsBYCxneKCsyXr48FUorOD~gaMcMw7BFMOjewkOCqu35Xwz8XNRf5ahsS~-2MDmpVJ0fuLNdF~Ds2VBy8QxiRhmoQL1WP7eGi0sPpDS5PQAHSrQp-SQIAYkkPVJ-iZzl7rdx0AvQBlcZUfbJTxpYq9Hcqn5WUGfNBQmRTAksniBjyBPxQhBvTSwE2f7wuBJuRoBvA8Y4QK1M1gYHWznaxDu~XZP6ukcv~uXrOBCnJiPPqabUdXymsRPNgpy7eyfSCMV0BhwtnLJaM-VUHaR~aar3VvnOnlzycFtHNag__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-892e-73a9-82c8-a1a1d2b0f31b/output/model.stl?Expires=4927910400&Signature=K-jmjcxpOPCfScbQAGYunMyZBfuNeBdBxUYskx12YKd3ZtUXyvls-DQng34VviQHK1NJ6hot9lC6u4ZcxlWmzGjlggZMUuou2RRZZJb8ivgtwUMp2agyquJBNKqluR6VahxQFSWc~3M4SZ0Xnux73gCIRueWTBvODdfgEkCcZeyl-e9jy46uM32-mICe5t2tENbsHm2BpGXE3zjrmwpJQPvd7lCxGZG9Mar1NhISMKt5S7AeQzMToP6il9VgxSfLUS2apx2yKACliaFYyIuARSjg3VSkBCthLmeVYcGyU8UM5~cE-jN1K8lf80r~q0n3be3n6RnbOpzJpTKz5trIMQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-91f7-7864-9723-1fd3e79e043c",
+    "assetId": "rock1",
+    "category": "rocks",
+    "variation": 5,
+    "prompt": "large chunky rock, stylized forest rock, low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:22.247Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-91f7-7864-9723-1fd3e79e043c/output/model.glb?Expires=4927910400&Signature=NfNzQWCAzIuQYxVNoIRxuS52Ez-tAspm-Fj9rZdjD6knhX9lJfK4PL5maa63nwl3R-qqxnmgb-MLXJeu4kOJ6vDOvLRHIHJXwV0ywWcR3gDC3lzNnEwAo5zk9L6wZEX1AsPYr77kDrtBtNEcO0lG9BiDBHc19GfAHrHfa3yRlKL4DrKwtab1kiZM7O-fcpD3TbPSd3Ax0nxsoedi0Z2vBC2b~TBgLF2SlwjK7jeNyEe2X5NIFDBB49rd0109XC7nsok0bH8BbZ2vOElEpBBcAX1Mc5GR~NYt8MhJjtdS-v9Tnsm5r1zy4Q1s4274KvIaxelmDOby~Yn~Dcy0vtchUg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-91f7-7864-9723-1fd3e79e043c/output/model.fbx?Expires=4927910400&Signature=PQFAgzeinkz8NekEGmNJ69LQJcIS-bl2FB7MVelgCQWWyyni8LB4yYIlhWTLLACwGWwufURpNhozI8SoNP9yos4QJgMLnt4Y-60qpjQqDeF9HHfBWzLj6fAS0Oi900l~vl~1~IZG36gE-UH2mH4lUzj1YLh20Cjsnhto-cGrMZa65ARcZJXEhYZAgeT~91P8X8RMA55y~x1QJVnaTykCAqK-8Y5YlTj~UxFEkTI9YX9uFv2XToUVBKG2YIIDQzSuC1HH1edAJm4Hpu2kzZnVE9Kf3ZGf0HBIxJqkaocK89clPq-w1FH9a50jPnfu9b2hojXxmBvth2NCYqQNmI84xw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-91f7-7864-9723-1fd3e79e043c/output/model.usdz?Expires=4927910400&Signature=Xg82FHxFPmrkFynD7HkUTXGcvPgbVOEioK4MommtTvmLl7OLwgq1DyQQ5uqDM2IoukM8m2yxeMSs~lj7l7dJ5En01GDUPdqMGbH~dY-QhzHpEf8WndjSnFt5U5d4s6--q8o5s7~xoG~jV8HgGE4ic~fmEwJ8xiQ0u30cWV4~6k8n6pTUkE8NTMQYOcOuHc~8~GlDcjIoeP7XCLIPYq3Fb~tbx6igDqnq6zjJFSMXFcGg1yjIrnRfUdsKM4FXK4JlY85J4vbuqYNljQl5GJG9iYxqijIgeteJdh7aBhU893uCucg0XkT1UTE8H-cgsalsoKbnVc3bKlxGstXIm~t-jQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-91f7-7864-9723-1fd3e79e043c/output/model.obj?Expires=4927910400&Signature=JEqNMi1mrNXB7JwEBMLECvm~v1edbMJhzP8ZzBnDM6NhhMnksiCGBApwaKtirds~69FEmS8GwNHEFlGoypUmuole89Ih20YkR~aM-nRouVU9UZQWrs2LuC1r7OOJ~ukVT3MMch2qQUE2R3NDkQHQ3-pT-wOZJLQov9YmpKT-EnV81-fW83EthNs~QNwK3dgsd8eGCNp9fnEXssJcGpJ6Om~~r4pyaJxbONfU2GqtpicdJullv-xT0jp-oH~Pro2yUwScuawv8sGA41kQjqDHsPGbfW9G3-UtetzCirnPYyQUttH0cRI022ez-X1HgLVItyjSqynGx1VBw46fspmpsw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-91f7-7864-9723-1fd3e79e043c/output/model.stl?Expires=4927910400&Signature=XxogOwxX7E~UJDLV44RXOBK~j-abwA1MxisaYU0axjsUUouPnMNCehFzldFv2uhlmKOEjD-6-C8KeCqe802rFtYuslNFgvd1KCzVL76MPE5ojE~osPj1XGteNwQKe3WPw1QmiPv8ReVWk-kZRd1d-Y4XH0W1E-iqpiULc5daRXgnlv5ZAzER37P-1rYfWnXGWPUFoBFEKW~Tb~QaC3G3eZiJIby1U69JetUGpQDWjpzMigLt6p6DJSY4rIg0grPNXirFuzYurmctdoZPC3Lxswb4L1ujFwgjX-ufqbPxteMgcHTUpp-F7~JR2~72Hno0YEtw7sv~0IjOyU7ipkojcA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-9a84-713b-ab42-dc0f62fc52b9",
+    "assetId": "rock2",
+    "category": "rocks",
+    "variation": 1,
+    "prompt": "tall rock formation, vertical, rugged shape",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:25.490Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-9a84-713b-ab42-dc0f62fc52b9/output/model.glb?Expires=4927910400&Signature=fCNBOjR9L4ZoxwS~ueg5TGeDt28SDaw4v5U~hk76k9TN1cg0UYC~rpVOaAJflpbyL3yjXMpZO2NSUmjVNdAhh5qKSjr7Z5DZgSmzW3KTHErxfCZnGtszPPxupsvyTlWzn5LjEiMRULpgoDnqHudooXvUl4-oX7qqv22WN6p8o6PmZlEJTtrTCKeQE~UARiJqQD9v-19RfqPnpTYf-UBnANumutGzMpCKMWMaJ5hqUMCf4ouqTtIskxMtkt6Xq0I2qurIE4JMCUsFd45Qrqg-u-JLkZgiDpNuRSFsvYwBTd6ingOCnOJa8pU9jX3IkwU-G27XEvW-tc8WCh7z~2SgsA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-9a84-713b-ab42-dc0f62fc52b9/output/model.fbx?Expires=4927910400&Signature=e5zIaTh~dSw3nPL1IPTFWB4DSt~Ns4iZzvgXarI0QYz-ZDsOJw-POC0v5QQTAraa078xJhB3sT8SIoEhRmEGDBS5tH-PuQFn-w5ZK7Y6Vuk4RDdTsHniwCFPPOvW~ZjAMcNr1B1ZLRAUu8~lBtbOJFq7USxC7YpM1tqJRsXrUIdv8KSk8juX3htvS8tOROGirhh3xrz362a8cETVYCg47MEK6FsD8S4uLq0guPwYcgn0lM-prfm-bpFv5HaZV7y3~Zfj-Cs-MLwCE1wfFoizQY-S19GDj5lRromzHP3cs0FPn-dcH~WrCx5ps~AR9dCW0ryhbBp0EDMHR5YIjAFgjQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-9a84-713b-ab42-dc0f62fc52b9/output/model.usdz?Expires=4927910400&Signature=FH5cUUNphDmyceNX33bfCcxn2jyb2JrI1u5vUnfSF8ZPm~-G42fpTECNsc3Q9nhO3se5NOF2IYtgBMUpBh~cCR26G59Vrt10oW0bwnPv1Ti3zgjU6asjPj5izdOTipi2bwnge7nVCP6bmSFkkGlQ4jzL~fK6fGHTu-TBW50tdvu6OXH1hxmbz7T-hWM8QUAZJbrVYS-dFtoZoV8iCsaVxkmuEaez1KsolJSWffVFFYQcZRuNITx4UlsRiWwzrZipai-Tb3eo55EdYQ7KzOb52X8uRVL4wObsMBe9NXTHJYB4~Tckf0Ht~EYx~HIwZ71DUSBwHySFAtjMUhtB8a8JzQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-9a84-713b-ab42-dc0f62fc52b9/output/model.obj?Expires=4927910400&Signature=eghK75TF3GEpFZ-DeoSEjz-S4MiqCkRmvx~h94ggV9JHMAaubD31VGxCZnOG-8-Loe785J0MAfFJ4na5Kg0NiAjxt-ghbsR3MgUse6C4DrqD6n6SMdsvBUmk2Aqby0eKCod~Jc9j8hi4-p-sQSPxz2uhmAvGsII13AWeAlHO8NQFvg53gHc2W0o8PwQCpQzwjgRfeTE9OvQHFMxEhTqI161Ki0rcvcqom9-ysyrtuC4ebsaxoM-p30ROYBGBPXtaZXJnlwVLy1pRLDTA6Jfd1VNYaM2ERZxcBcbq2jgn29hyNM~E6WgSqBY2-iUfw7Zg8c4HifB4NsLwOjIpVC5cTA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-9a84-713b-ab42-dc0f62fc52b9/output/model.stl?Expires=4927910400&Signature=qKzzoe4lZ2AMQ9BibJ0nvXp0dTaywaMp2iY9UAPAZlPq0Yqkl-DRvTiE0ur1LEWgduQEEf3xh2hTw6pQD2p75yrhmeDIuIyYZXCF232n4WbVUTiq7DuuTK30MIRhfwwakK1ugevahYDEr91FGM3BeLLBWpUlrs74B4sIkDrMSCjUYsNQTb-5NdFLm1okHrIr0ufk4sGgiVWY-wXbLREtDw2FecVYcLeCkQAEqvpYKYxTk83LxekZStO2G6TDzChHD7G3miBcLCO~MlT5a-v99R5XDLDMtGIjwN5NCt6ZxcR8Fa258dtCAQCgYxcVagpiJLnr-gKmkC9lWw7cBbyNDA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-a734-713d-b916-05d89a15e490",
+    "assetId": "rock2",
+    "category": "rocks",
+    "variation": 2,
+    "prompt": "tall rock formation, vertical, rugged shape",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:27.719Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-a734-713d-b916-05d89a15e490/output/model.glb?Expires=4927910400&Signature=grwpE6Ebl9Q8jrOcPFqk5oHsDXfdSEUYkOc-j2VAtRXBrljDdUJ1wNLGagAvaL-Wm-~uZcjxXkpi7PPsPGkb6tJ6v9sbDP-9BUVXGf2lhYcNmMHGk6XaXEkLaHYBmw7b7joB5gPGVkKq-4cOfBM84SeUswyJ8hF49AFEEDLDbqrvdkrvfapwl2dMGKjvoyhRDvthi-qEtFYpXmfB~gmRm8eNJXperrpnxUqnchzehq6bGfedaMXvbETTIH8QgZZysYeFFNsW3g4PV1~mcU0MJyt8vverMu2b73X7ZbMu9FmoDrLapZzcQpFgNfBFhD4-6O-bwdeKuSKpADzbtJ3Utg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-a734-713d-b916-05d89a15e490/output/model.fbx?Expires=4927910400&Signature=HLFkXk2cw341kC1FoOAv9impJ00ggXo8Vd-~SVf3pghoTvnOwNQarYad-rvf6sI-zYac78FYN0puoxdmMwHD5wAHjtbLs0Lbj4hO6JF6ejEmqVpy6JeDK0EnM4oiFiNHcJlKcLSBuEKhweslLhmIt6i~tY7DxbWuJUoBkGlxWgVJ58kwULqoXJBQiaYhLGvTxfbih55PDGhBI2VQvyu2bHecgEHfAnNm3ZG898IlvLfUW1oZvKRdsoDR3bvKbBkaz8Teu3mTv3s7XUjF3-~yJPhKrvFcVyGV~K6V~LJwkW70cHJ6HJe9CI7rpWeuHkOn3TDoukV9etKQUk5ooDsYpw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-a734-713d-b916-05d89a15e490/output/model.usdz?Expires=4927910400&Signature=PdzJH8pbQJrIZ1aj41zBbkoioNLoDnGlW8fbsRAu065KF-KF1Udz7PVKTpw9FZ5czrsG4T-VSusCLxr6MaS5gW8isDdegccmJVWwnfvnnpQwFE8M41~M0kwNHzNdEl7JrCDFu427PYgkZWuX18PZSfFWerAbGOhuLKkBTJKhKTIAl0tWbUqff~q7yb3TNXf2NATUDrDr5QLRR~YlR997Ek-EWVmP5dMZrHpkhVu92Dp00Lf~MsNLuXSveFIkp9SbVmGDgarc~JjrrsYBn5P7Vod~cQ1XQ~k2RyJvvXHwlRDrTde8hwDf~sTgaEa0oeXxHlOUV9xXvM-vu7L5PgfRwA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-a734-713d-b916-05d89a15e490/output/model.obj?Expires=4927910400&Signature=TG2814EhzAi54JwiOFiqGDdI62wFwqQ9C-ls93cBblNMiqjiCmL0uc2KPYyM4hAWfkQE8IPOHStdjmA64OWJorQCHBU1QCiPSjFkY9H5TcR9Egj8SEjzjIjopi1NAIQJTFEXXd0bdoIodz9lVY7RNb0GZw7U6JuPhH9CE0dQNkDxJ~dkAVgDTXwNEchrDbZCQGjmU0lGfgBL18nrkzADZLLs6L9Kwgq6tkV~mh4G59eoMyOggXWPECHTp5XLs-5wOXRd3ixbICElUcHXbKY8etDr3OkB3R9iFTKqZ-8gvWBAsS1sBz8~bBLoLj7fXMwxMP~wxYbwEgN3ZQS0AUilMQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-a734-713d-b916-05d89a15e490/output/model.stl?Expires=4927910400&Signature=YKnugBazcZtXISnunEASRiRK83FRnIf4oAbPJ8fu~dt-SHdRUJCbX5QRpQu7uZ5jpvHg0xhB3RHwgff37Unl~xPPk0iG5Z7BtvwHih6ElApMlGu4UGiB~PDKSzvdxOe3pH-eFi~e7VsDTjHJO50LIWooTdsWQUGv2brBnj3f7Bg76fTmoTk7LBUG0BlNaZZssnh9F~MJSHphd8FbEEBC8~sMHgImcpD8Prj0s6XS6Ch7a-lnmUWgB0Fs8UaS5V4LpVoY3iC6s4eSx46X9yoAWvBgxS3TsmYcmdjICqqDjI816YQwg6g0kcGzRDkB4eEcErPzT7ph1QHA6nVFC4vIjg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-afe0-7866-945b-cffca0f3b014",
+    "assetId": "rock2",
+    "category": "rocks",
+    "variation": 3,
+    "prompt": "tall rock formation, vertical, rugged shape",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:29.906Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-afe0-7866-945b-cffca0f3b014/output/model.glb?Expires=4927910400&Signature=gv1Ob4fIZqa2VehOL-vJuJAGlDYmaosvdaCfa6Qo8YzalwwSfFjlmBtlkySfc85mP0XyLAOLt3axx-kOPPiQLXL--p9y02nA1HuarI1W86Vfvm1FJRpT9t~ziHJF-bdGtRz17xZy6r~2E-gpeuPtYJ-f5bHbOjSeePMRGccpYlNG6plXr01WcRL2~9me18ueIezsk6SDcbFR1N6d8Q-A1djaK~LXTkhbt~m4UTHcdNG-kQAMqafDY1U4uvduYJDm66-S1vJjPp6Tzn7JqchAFPyY5D4eFw9xT~AAAKvrLMSCdbHSoJTFWCkXAGKXhy1cau4K9BIYjNcUIBdfDAUEIA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-afe0-7866-945b-cffca0f3b014/output/model.fbx?Expires=4927910400&Signature=Cowf7zFrBrSslR6yDrwWcuM2IFU8NgFbgHym2S6h2t0Kh5h5Iojoj0WeBl4~1RJIGB3WgPFIJSqpB4i3qWWh97dJk5HOIGcn38CtOncbyKhV4lq6JKuLKdwnyaEMznfsCFNT1JkZW9xXlc0fWEb5cirMiY5LW-5~OPt34pmauYQR5Tg~xH9kriAjFV5A1CV0-pb5GaI2QdA1aWeTW2nqT9bOiS7wishui7waaxOkAxUP5riyDYVxY8oeEFhz-ouHswDXXhQAQ8jxqvG4kF~5ncRwK0DZbRH6fhpcCuL6oV9UQkF8VqcY-8TL9OSEx-E7cEaYnPd1-IlEjdYOt2X2tg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-afe0-7866-945b-cffca0f3b014/output/model.usdz?Expires=4927910400&Signature=glF~cSMGFL8IvHQbaWf4ITNj~26iHI9urqgmNMMzI3AnnObHtLECB9Y99mfjoWle-~d4J~SniYi936rq8ds6aa7tyXC7XbCvufe~13UUL2Nm5ipxBv6zoBJMUlgPQoPVctKd-CHs9vOJqc96QcJD7DAjcj24z51-K4ugMXEQdyVTrnIBc5yj0WvF0GwC47QgBEQVxgLlyA8mDgT1P9Jr9eC5xoFBwibx~6~CC8L1b17t0ndu0lUskWo~8ApRDeOKfyaKM826GKX9icBljqsCW9BHii3rL4gC9OMj3yF~FndzeP8KKm-EPyuAK6-Ge-mvSMhUjE5tmE5rRw5Ia36dRA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-afe0-7866-945b-cffca0f3b014/output/model.obj?Expires=4927910400&Signature=SUqWJR1tFBZe9QmvOKgejk0Dpk7fqbZwduzkzysvECSSYTQWFAAGw-DP88hbBufnsQkEzC3oi8QDB~PjmEGdIBC~7gQtjgTT~b8u1zz5cQLxnklXGmlXkVouf7B3K16jjVC~uzYMly3gB9uxFYD5hTNVC043Yk6YQfC4-QZjxmXhypjlYpUrHuQoq0lwDVkjRUanpKwvaHB-FGII30JylEghmIMsdoH3TaO7WaT3-25UggMmYFDEuImPMOo8KqrjFlKeefxGTOA79Oao7BS7ikwHchPb8a5aLx4XVlQjFwzUi247-nwoWuhoMGILcsThzLd75~Md~e0IfqC8gQjRNg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-afe0-7866-945b-cffca0f3b014/output/model.stl?Expires=4927910400&Signature=F3Tp4cxNckduQqoQhpamyBBOyPjmNOb~CqnFhg2enbqAE0iF-Q6KV41lCYsSqfdwqybpUZdN5ZfCECYmCgp6au9KMz9T5ZZG40Jrs6hsc6r2jHPsAoGy003ZTsOuxhWsdtRUGWvMBPrTn-b~VzltkKWBEkqQr6buGv8f8dmuo3ViAF1BneUuYD31vDK4niECi-S-EReEF2G6tVhI4YkoGsCFVGXlHqtCOcmHMp6E8t1j8EhQsl61PwGOzyidApmhk7Juwb~OeeZTbvHlMyeUoSsz1CJDt~YFKoGnDmne9~JG2olizJeTXR3vBlLL-fgJuuMRd3NnEKYIP0izrU-UBw__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-b875-7158-af04-56430c7d84a4",
+    "assetId": "rock2",
+    "category": "rocks",
+    "variation": 4,
+    "prompt": "tall rock formation, vertical, rugged shape",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:32.146Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-b875-7158-af04-56430c7d84a4/output/model.glb?Expires=4927910400&Signature=rsfiOAoCyIAQ8-Nh7LrUDtHplfuD1dcR-ws2OsWN5IgPpqGuP-PonXI9bayQk3WaQLzVXO4x4RIXfT1PZSGBPWpR6mE4bsjtvC6G98q5XGlgw9NQUcvR6glCBzvJyk5teIlW-ksR1Huu9Msc93nqiZ7309adh8kLMLYzS6BmSQly8LCD4NcAuiy6aXbJ1E7l8lvsJUEuBVepSNgTM3~PZLhBi3j587e~b19x2qzN0wg2Dh8PYIlmDsRMGkm9qfLzgiSvpdVvQsC9pJVbBWUIJVNbtPTh4YFuDicCIghSyaAQS1FP5ScSO75t8zikR7i0eVUggGZJhcVV0krx37~fYA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-b875-7158-af04-56430c7d84a4/output/model.fbx?Expires=4927910400&Signature=H9jgvJj3en1aav2YIqTyfICMQxEe90HMiN~J4Y1fS~boDjC4D57NLmVxTMqJVxwNXSf8bxos8Uw5jX32fmiqr4qLH8x4VI3Z~73JkAqi-kbavrFM1wl8iGAqThG8Yx5aWSieFj05wvMTYANhAqU2gclXkvvbWEmvzfEdSIuQleHzieQNIVAn1k7JZaRYhpjpQCCJLlz9HTxCZZWPYVAprgy0rcSH95CHos4i2SMDbDV-wlnV0F-NUS3k5QQdvrexYZg1bGvdWBaTtMbjQqhSomIBQ1ZVCnz0~EIm6DBw94960GJP1PZFZ4SIWs1IbrQDIqbximXI3oSPq1J4YIHcmQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-b875-7158-af04-56430c7d84a4/output/model.usdz?Expires=4927910400&Signature=JMn8FzOKIpiDwy~nxrCc205eClEEqf9neBUBAwh7Bcgn-i9wZ9ahSVQECPF94Jcmrpgp86aRnLFekEtDlmvlVJKYJ6JILP73eyFySn8xJkMeGVw6K95kGSyhdaBT4ImGtb~JRc0Qe8ZTdCxaAPDdQxTdaZEcxoIYrDyx43qyYyi5prb9GMy8Az0HgEsp2Sqb4Blj~dXerasIfWWgi-PzC-G75nVnn41naJlhmEU0PfY~RAP9nZGDeZXkzG9nt3HnpTWCGX6tSyp5r7Vbgm4BR4ADTYyN8MDhEtTvcK5ndyCXnRmyh2PlnvLv7B8yVpPcL0f70oUi76tiqU1No6AfhQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-b875-7158-af04-56430c7d84a4/output/model.obj?Expires=4927910400&Signature=oyDIX9x6U8WvOZrj4LK3OnHIChYO3eKZ8dfjRmYSVLi0LR9-bS-k53PYuCAEOPVtiE6eXTLSTSAuF0s3LkVCfD5VTYYp~oM92M4XI6JV~j6kv3nnTG~tc88hUYK81xmomSnLkKwX3TtWE-Aikhfu0cU2l64mND0~Pyf2UNDAA1QuWzcAg3WnjXdqpofw7SvTgfg9HE-qJ8uHd4Hn6cehEcE1qVoDS01nl2emRuZKRf1uINZJT8UorIp7cLh0YXuQTirBjegU73zlu8PZeLVeSjuhqXyBZrmX5hM9MFj2mYRsYtPIqU6~qjqTDr6DLDORxXQrTN7Q7qmJ~tfYrEfqRw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-b875-7158-af04-56430c7d84a4/output/model.stl?Expires=4927910400&Signature=mqOaaRxqVbtgT8GX7sNFRdkPtYC25asJFyAiqtKIppUlgDIBGuDprdzF-KnWLSTWE1KcTh33aENONtq-MYwWBONubaZF1CpnJ7lUKrnkQT3BxK0JmmifaU3Kes2~dwlJoDCrlqCIhJMcyu~Q5LachD7nsfd3iKvpGNdHhh9775prdO0NENMn0gNUXbcuR4CePmeYImMceZm77V~u2Z00sdy5l2XjkAcehqDoopN4xXK04gGsprz03l9F6ABm1zckCamggtNGiSJfFIcJlA-Pdyrri37gvFPhML6N1NYjZri8NU9dDKBFY-EqxQcZ1dyE4AfIk9bGIzDslFxpM5TxMA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-c129-7867-b127-d27ad524c114",
+    "assetId": "rock2",
+    "category": "rocks",
+    "variation": 5,
+    "prompt": "tall rock formation, vertical, rugged shape",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:34.398Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c129-7867-b127-d27ad524c114/output/model.glb?Expires=4927910400&Signature=lryadtIy3OIT3wr--61LO4KgjyHUtQ9FghB3Z06N2J~MkVsAbHbLnwjsuI1DFMkoDkFLP7tjwj4uFzgl~yzL82qzeWFEfw2diuhcu0PtIdOu6dkAwFEmMAkt6uvf8WKIL1K0TKa4SVRIi26N5fv20QvIH5vmaMyynbpZg0RvsoGbaeYV8dcdxHMr1E2IBqH9WqiQXCeVxk2M3uiS1Y1If6U8a-9TG6ipdy4~gf-~6eba2cXxUTmv~8Qd3y5AdahlVCAbd80rxHnkYVb44DzQbVYQRxmKfxn1yTd8IzLEd9FTpK-VqGHF1apHeAM98FBnxuLo3IDqx2on5RGED617BA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c129-7867-b127-d27ad524c114/output/model.fbx?Expires=4927910400&Signature=PCIOsrCz1W6n6Rnv7T1XMrl706yCIr5i3O3mTW49A3x~UmA3jVPMpU0wmT-CrCKTvTVnyg~nAjgFqZCyDNixEGlHbnS9s3Kxc-MG8na9z09Eu9slBqmquR29U7BEbc01IdBbB41DxBp~cvV0-58G56Xo~ZiFUnAQkArC~EuvUk6LbBqUAdHyHomXe1mFy-N7T0XMhk-tx0-Czkrb8vn9qnIoCHir94Btl7T6YD1xnEcVsKszcl4qcK68xuWzJVMDcCD4loatCapCWrpy-64FcIcDYz8D9yom-wYVn7Azlp-Hn7ZfhFf10vsHJFcmfAiFYaqcimhN1N6dKGLfNHsPsw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c129-7867-b127-d27ad524c114/output/model.usdz?Expires=4927910400&Signature=K59xkx2onsWSPFWRIjkGw3hGQ9tHIs~eMmxJ28-Jk7oCKXHzeULWZYAKPMh86B-tf0l74EcbzRZicO9KGSdQGiPXi5Lx68cMVswaSrbNwcMrCWZZMZHhXd-WkdicowPosHYKKHCnorhG9Cy-xS2Ev2FoJwnNrWZqOyx2jrehblQfs7TrqDmYRQtrtS-8HqL9P5xgGKBK9i5nredxgbNe~xHaGOkuP-4LBO1M4h8q66uW7nJ19P~mRHPklF4KBf5ndzstC5Ioa4nsH1LZkZnYbHYpvDOdjPjD4G~Pcd5A1tgMlfbw5mUuiCzb7PcfXr4cPfyYDPyhdL5mfdOyFnWiyg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c129-7867-b127-d27ad524c114/output/model.obj?Expires=4927910400&Signature=Dj9REUU8xTPu-24t9umeMbB6PxKPzH2pdpYEXolF5RO8Jr-R-7RrJSn1xFBHrlH1Piqn2Mc1CUrv06Q~EM99yUqzGXUH3AcuaNfshgD~oN81FEe7pIFvQoz9h-Dh5ITjG-wdFmhJHK21HG0YBXgnMTDIjOPsSZcNGvbs4Ol3EL2nsO5MOZ3bqnhx8I7CHy1t-X~anrVJEaHiw10yurluVsP2IRrc-dQeUEM-cXQGUcTQHRS4oElkbyYvKiPL-GEtXWD~vMoC874u4fScjNMpMbd5y4KKOtygX535gMVXSSFhzhYUW1pVfNCm0kECZbVLeBx7f2ZELp6~w7mNhZ~kIg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c129-7867-b127-d27ad524c114/output/model.stl?Expires=4927910400&Signature=QFFlp8vyd6y3fq2dh8vDj2w6wKQ8Q95SlFE3xKTfH1LR1mQGp1PV4xdAHkWba0f~ge19mZSic350KUN5Lq1-ybxCKy9CzpbNjqpjklL-MxlHeVPKujG5tNQ14t0DYnqWEdmqToX5cbtFA72Jbfv1vPqE2DREuJERpuDv856p6p8KQgulis2Arj-xGiSnrNKKFdiBZz4KtdqLN7i-1jPLcPXwUs78EDnboiFIJccbQav01~03S0m1uFMzV8syhSK67ccWgT5AOX2QE2roHnI26OZMblUbP1~cqFWhXtbcFVuabwd9Iyp9ZP8AEzALlYwyJW-GZur9uwvgV16bo~zB5w__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-c9fc-713e-b293-311b5d3fcddc",
+    "assetId": "tree1",
+    "category": "trees",
+    "variation": 1,
+    "prompt": "simple round tree, green leaves, brown trunk, stylized low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:37.675Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c9fc-713e-b293-311b5d3fcddc/output/model.glb?Expires=4927910400&Signature=cU9s0zcCfsXzl70DpOnE67raveELum2-4voOo5gZOsPnXnz0H2QUVCbNbfz2GqIh1RyU1U1UIG7LdI6u~rA10O8luPXdO6zveft351K2o~ERP9YHnpRh5Gttfcq7THVosXpeiW7gWhpAuN4cIfOfzmHdUoewfaO7nrHQNlSy4Wy~TZ-U2fkCb0PgB5SzyhQ2Mk1n5QzndvZygiwrR6B8vFrX3rYiiFsTioOy0sJlVjxs4BJD-cWJ6w4Nnus-IGZtG-p87SA6vyRj4ZpGW6eotRwMwuvDtk~nq1kzqsdwJ8qyK1iYsiDDk7z39kmjIoyMb4nPZo-4HARBjRAcDc0Yxw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c9fc-713e-b293-311b5d3fcddc/output/model.fbx?Expires=4927910400&Signature=mdeupjAkqHK4~era0gV3Up10MnEDzn2R4jrcgCGXRq-V4oPy3apkKTs9iK6SHX77hGUhcycGS8O~yAeD5-kjDb3IG0ADk9UeNlOMGfxNedqA0qkf2I1uKJdzmqq7VkQoTtNPAs72E8llZ~he9~4ZAPo9UV0zLsPNDvzjROaXR-Xfr4o0RMVjs1VBC5oAb2qU~2a1BulNWpPMHrM743j5CwMA36j2CKJ2k0vY8Fxuo~ZAr~nx~x9eho~fAEZXccX2utrtBYnRwtNKcd7PB2ZHG0vA7CsCMkj0YaP6PU-lmAhiC2U2Vn5dfDt-ZfUw1bXxWUsR6bwzHSlWlBaSgPOL4A__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c9fc-713e-b293-311b5d3fcddc/output/model.usdz?Expires=4927910400&Signature=VL7Y9V9a4cZMcVsmXEMewqYyZPPob5VNW3mEoZ8kUFYFftD7SDGJrlKIUnAs7z3HKCN6ePKcgWUbNOVC1n3SAN1fxGax37r6rL6Ws5prz4wcu2~TrGMuxk~UsTPd-SNfB5TECcg96LTEoMpCjQdJZR0mPZ-gXsQ5nMe5kRaFpVX5jLxN~iqVn6lGhDwCHgyFAwKrp6svBZApVhSQuds14zqOAkdfQz9iVOj2wZdYywAb8uQnZ~DtMtPs2smk4Lpf9cWoj9GCkZz0ouVVXUNXKNQqPl6jUlCM90DSJzm1yn8f8Uf8BMbj~t-Vf7leyBGSvVqsoNb5m0tckX8ie3JT5Q__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c9fc-713e-b293-311b5d3fcddc/output/model.obj?Expires=4927910400&Signature=OFRqKOLFEEffLO0fgi26JC~Sk1joNUx6wFoe5LeNaYixiWtRd-nAkBUZrZTKZhI-wXoJEfKs2k1zexGhZTCD~fr4UA486FdJO0pZPJ0Z9q0jBdMz-5ULrX8-T3fbNbBEbrjWEGYY777MlqratxeteScmhe8BrPXZwjkdS04On4lK9MDvTUfsn4EHwT~sI8dPcj~m9T9ItvLNnyDJ6q90EbpyzHMipY1uSnGHyujqJGb9Urd7Tx1m2u10pwAbyf71kgY4aDRyk8vY8i3dJI1L08-8uMphqo3YHPxWMOaXbflhjIfGeXJQLXTKunmT3JjK~5jFCeqa5IYyDPzIDKSiKQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-c9fc-713e-b293-311b5d3fcddc/output/model.stl?Expires=4927910400&Signature=mt62tARPMWpYKk73Vbiup61trnLtnFICaviIiRZgfQRkIZivIoKq1Kefob3BrLTXpwHovnqzJT1-GJ7K--vXjytgFvS95d-s9JJWMbqIFrII7bfb20d5GGDjpVT6wSM4NCXob~q9RH5kb7r6rwUpPAfV86LawTBx-XjFmyPcVxsYBXUh9dOeNOH0mqGAjag6m2vM9rwgHBYTXLbUZBtVZzFo3Wv9CP41WOAQYd4BkRtrq1fH67Y8N6AsDBdqe0tDtx~N9wKDgCHiS9q4lmIhkoXLCprCsVduX99frTO0I1bn3UUhBHvG6X2gURWB7gblo6TFRAIAGV9JTlv1UQpEwA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-d6d2-7145-8f23-39459ee85373",
+    "assetId": "tree1",
+    "category": "trees",
+    "variation": 2,
+    "prompt": "simple round tree, green leaves, brown trunk, stylized low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:39.928Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-d6d2-7145-8f23-39459ee85373/output/model.glb?Expires=4927910400&Signature=shFYdQ8gzrIE4SAp3wAw0t3VWJd5mWg377hu9KNj9qgpqC5bJcKmM788DmDthOmMBApJpaD8zjWSkof5ITrJb7Qg0VgP5jKN7La923hQgqpe0L1CXj8pU2eDpgqEABMATk2971L2gIkdrfROD8XA99-tHy3ON3dc2xl7AO8ZEClsLA0JEBye1zh80OzH9VPQryTjsO30cLIXGDw0XcMsAJFWKWYh78Wfqk0VHC7jPwH-2xgZJVYbg3ByJuthrOLzgAlOhTnOhI8efmNc-L5U9t4Z1mAAjnmmaUXNPbyjc8diIaPwkyHbs5U~dzTYV4WO5HQ16fIWGIh8G-hjR-UTqA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-d6d2-7145-8f23-39459ee85373/output/model.fbx?Expires=4927910400&Signature=Jz88e9kqFxvBFOl3ySR1TRrrSGZwYH2iWLNRTHXf-YVwIInkub7WJXdGyXdmGVl18nypWdpLRlulIAk7g064h4knYjZKTdk8l6MvOyBHd2K~DlqPiAezEVyQxtZB29BXYAM~CKw~VSn-8DPE-ok36iNZ8vwIW~EiT85Vn0dpIiktEHN98q9-uNCrIbFPO8snT2aKODPLm4v-TMNXDlohLHMJ-usEEoBW1b223dipv7weOAUPjZT2AZlByg6QfAOOtWqJzt4i4RWvtJFJ3m1HRV3EOBhyTO89LX6FSYPjZ7zuk3WXMGqrg1PMaxMZY4fcD~jgQm3ggppKBx79iK2Bog__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-d6d2-7145-8f23-39459ee85373/output/model.usdz?Expires=4927910400&Signature=aPtxAJDl-vZilkqrjv36EJp7amQUBG8~tBdliclYSTyBFXF~Y1u4o5GlPX7MH9tiBwihMWeo6vFyHj3i7BHRuwiO6D-d~FvxGnM4mBcngvKqv3eNrwB9c07XyVUAWOXItJOLJmy7Xay3vyxcTPxf52JvreX3pcKEIbsJu4Vx07NW388jmiMrA7Cm5T3F-aGi6YOWZBCozrtM~XclPAwS-bL2u3Mav-V0SUSLhydThZGZe8T5zgm4oaDr7T07rluqQJiJI~g3DZTKxQGIrlTWGCD-9tnfXVeFCRRSOQPBmTk5ix-SPAZVSqGRSFrVyYHBvjM1jwT0jCbKsxRZlTfkKA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-d6d2-7145-8f23-39459ee85373/output/model.obj?Expires=4927910400&Signature=ZWKqbCCQr42Wb09nrmGYapmrOymwDqrsVARlgOTkyMvvnMeBKY2EzmNT9AKGGwvU-aLXQy4oqsDocsZzwcYyG8Fun8j49aSBmBRNyv3Pb7aKtXFeiPRtK6qQGYqTyRK-Gy5KzmA~ID05-3Z5qXypEpcgH9I33v1~W~oXIwYxbTXUdFgoO6jegpu4gTz99S5v9g8MyIP9rV1zahxcOwT1Q265yrwEDYGtUk4thwtlbIBhFqyNJZEF67cTkZ4dEHE1zN0rK40afDidKni6gY4xuZd7uPgDH~KcPDq4tTfhtOdE1K1VBM31YIcx3WqL2iVKi2YssWsPx5Rpm2wRcJvUlg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-d6d2-7145-8f23-39459ee85373/output/model.stl?Expires=4927910400&Signature=SZ~XJhn4CNbqLIFWpdRwHVzFGgrstPUBynXvqU9wwZ5bif7rlAbKOWU8PqKOKT5sSNug3qUwRPpfNdQ8LbTY5-3hYfno4Tv0ggc5wXhoBapzLe~Fm7vAO-tde~SGbCyNxAZM2Gm1BG76~SwWVlOSEadfmdLwGPgGJkujm94owPElbJ8Es0fLd06nV4crCveTGRPggzYnz4CzhqzcGNMxwwkw9KKeZvwzDyD0w~oqUa2gCFDsmUU3Fv2w7LHQ7a~QpVec4MFi11YcTrc01vG3qAqnkfySqxKwQtavxLkH0Lasgjb85aa7PHLRFqFuTSOv~TNgL6ImxHZwo2hme4TLXg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-df9c-7146-8bea-f7fcf3d9160a",
+    "assetId": "tree1",
+    "category": "trees",
+    "variation": 3,
+    "prompt": "simple round tree, green leaves, brown trunk, stylized low poly",
+    "status": "FAILED",
+    "created_at": "2026-03-24T13:00:42.181Z",
+    "progress": 30,
+    "model_urls": {}
+  },
+  {
+    "taskId": "019d1fee-e865-7147-aeb6-2a8797857376",
+    "assetId": "tree1",
+    "category": "trees",
+    "variation": 4,
+    "prompt": "simple round tree, green leaves, brown trunk, stylized low poly",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:44.434Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-e865-7147-aeb6-2a8797857376/output/model.glb?Expires=4927910400&Signature=PIi5Jbq-WX6c1Bpy16PxJ2ySgqx1~M~0xiKFfrV~7ZAZiLOkNPhMyfEV-~Bfk-JFlqy17GL-lur-YUB0hASkXEazlEcdYxbwzhWUE5LBs4tsfc99XcNgI6IkBXG0dG1~Fe20zfo8B8SD67ljZOPAPOI4I7fEKswxyL767aErn-YRgXZ8RegMSXNj1rSlrqGeaVTTeiQsZLJTfvZPgLPxLWD60vVrSzdAYDh6-c8JZ4BB0a74zOnPVli3bBsKRkjVvxxQI5tZ5N1BwTiHcbV99NL-nCX61gJLiJVvtIeAyLpUNmgJ5EnPPD7KtHR3aPYUQDtpeTaDuyCVuz~Fu99XGw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-e865-7147-aeb6-2a8797857376/output/model.fbx?Expires=4927910400&Signature=HOWJKGjmvnXlC2W6rrUJlV3~bgNXFf0rPaG2GCDf62rLdW2CAHp5q85-EifiHUAZxkrOTm3mWsdbzlsRQk-GgJ8mKOrLltxEY9wMLgwnd4SNsDYqwTtSTxwhHnPu0OaJDnU2CSguuoGc68i44atNOof19YqbfojxxDudK57K-xBdKGKTqgMN5yfn1FUwSZ3oat9bZzNHziGeysh6XfoRWnmGNy4r72al4330Lk4FBlz5wX~L-Nwyd8zw5CAQH2VTBG6S7KjDeMNat17LqEBOmJRCrk6961rQxFBx1de0YroNhPlpzl~ygzcznpq0Rm~eE6EMKeYE8cQs7gYtw8XRNg__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-e865-7147-aeb6-2a8797857376/output/model.usdz?Expires=4927910400&Signature=BHk1beV0SY8kpoEdyaP3QSB57gJmA7SGV~fe9EoPKmG01mw65QCqdhqc5YmdscinPGlMSMWhXHD2CnfjgJa-3~liNSnYGe6gJmOlAWmsKF7KAfYNg6V5l4e2UAz~RWZua2ELWHpeQZztSZLw4HzL0BPE6nzDqOA2zzf8RsQ4SGKMRYGoCtDm1x57dsMMf8J5tbe7IeJZbxlamGDkWXTBaIjV7AoalC6qbHebVY-J-w02yCcjSkWWo75htFQSJgpT9CdOicIQeNU4dmZ21J6HK~Ef3x6s2tMFvgL3Ah7ch0FyTvCN8R56gc57M1-wknicPM7-PW8zPNeglTrCG1ZK7w__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-e865-7147-aeb6-2a8797857376/output/model.obj?Expires=4927910400&Signature=CcrmwhNA-28m4C7tSRORGzb3RMDA9DF0bAWDXHTp5eH6YbdFB3ZpVGK0HQ0VVhKsoHUo7yfzaf8l5wwksRKwEY95lXJ~H2qNWCmOkIROTtn~BE62rcL~y2MZ1KzwAymYjTHma0nZgD~y~E5rCXqgNPqyvwlp-Mlk-A0TZ0VlFGUyDwqwI8rLfw2E6lcDfQRRoBTKhisWbfSKfJID-eTBqJTF02~z4RsLPwynFs~8bbq95tfnxz-Z1zXuU-vhjCUdcTZAv~RC6eRLb52pJZDzCy7Xaehn4QlBEPd-8FpdY5P3vntRa5GpK81RVgFNJURKNG5iVJyF2D0PgY6AasceuA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-e865-7147-aeb6-2a8797857376/output/model.stl?Expires=4927910400&Signature=VomMEhWxfpd84TDXHaNprzVn6g8KXRfsu-9lLaxK3a4sPjG~GE13Lbm-Hsfp78ZBWar87DatZf8pJsFAJrmcOCjffQsvViXh0dx-hIHSHWHMnBEtvYKrPfG374flKrnO4SkPZzezJbsxLvLp~8Js7Zmw7yGUKIy0TIpWSSdssaQZwYxhC53jC-s0G7QLEdCcqzUnZ~6MTstn3flvUyWjKvP4cg~IMcUKBpmlfF5viBc6fNanuNJSpnl7ZDOUnqH6qUvNDpPTsOgX~DnAmco16W8fEm7GI4CNTD8ZxJVyrWhUWSLXMpLzkdI2oNYo0WiYap2vnipHRHanQCGd-WSZEA__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fee-fa00-7883-aa9e-6fb017e97672",
+    "assetId": "tree2",
+    "category": "trees",
+    "variation": 1,
+    "prompt": "low poly pine tree, triangular shape, stylized forest",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:49.822Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-fa00-7883-aa9e-6fb017e97672/output/model.glb?Expires=4927910400&Signature=XoH~wraYvaJ7qg2UimtVt5PxonCHObFi5XEXMXcsZU8vQojRzvFU8WGXuBAhmjPIUcgbj03GcOVAmW~lfzBepgil6SY~QYF3nr710tWdC4mouOK-58DBXp1oZYC6PMuP1ZZ4Y~GHZ2ZIIFfc1kBS8VR-jSIrFWEFz23jqeWQyTenGYRQnEsWr4hk4kkzE3363MkoSqh08s5QRmTNEjNjn259i7Csrg26vJrFDjFl3b9TlEaj~Dj8EpIGl2~ymD-58ZzEsmGrW-IFonILmo5-jFumcuiivJfzVWG-RwPP~WgubF0hKOy0EZRjvAXUeK7yujRXwYpt3iNoLOOgFImPEQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-fa00-7883-aa9e-6fb017e97672/output/model.fbx?Expires=4927910400&Signature=V6xJAFJaw6FhNL0fbYh6qEdjq0OPP7PndSWqzqLQXsXK1E6nwOrf-M3qQNGbLYolY3LPCdb~I88qFBvDiOujwkRX-tniCRqi~UUo5E3UrCOPJms9SXhAnNfPPhQ1Gk1oz11S0D10b2g9Xl1KCeyxfrGtVh9-~muW2mMLhH7TOKaGMjJT3hUpNVWhuYpN1QAWHKBehSJ6Gugn7CJxXC3oJFMHwq8mN35XGpkjcotg~V45BRPkCi-bbcHKH4tc4LKbAZchGtidryjAmCsV2Gt1p5jML9jxpa8v5Y8zqrPUqmf54GZBzjzQay49WvxDnz8U31Y9TnMq~5Ofu6CILz6DJQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-fa00-7883-aa9e-6fb017e97672/output/model.usdz?Expires=4927910400&Signature=rZ0eWHRRPkDBoKS578PAPwvkv5701NHu8CzBflDCfpmY6fjXk7Xm~Aqpov6lDSkAD6cG1Xk9DbVtPvnhNrnJRsQs-lg-cj0cLh-cLpPeDEowMdoz2CbU63cB6ZSQHgSOcQfiNowjKnPAMYidnHTDdJaptlAAQsQ76x9K7QK~gC8v49bXqMWRhIh0pwpKn2Ta72mUVqo3fgePZtitgjNy7gV8~IklnURIFWEN8kjWP2BJmNEpHmAzq2nJuS1SCr0cw7JPa967OtNjhkEAnkKxvfSODrFrdWAooSE6DeS8TbDqR2HbVO2j0oEnDDSb8lxMoyy0YsSj5zuHBD8rNVKR3w__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-fa00-7883-aa9e-6fb017e97672/output/model.obj?Expires=4927910400&Signature=T-fiXmv6U4V-Duq~zoPNE5TlB~dL3gPJ5whYadF5V0lwXsfvdzDCZxIcSwdYLja3Z0g7gW7IuW3yQO~lNeEhWbxmJnovs44gfEKkwNvcI4O-axIrjFroherCCchoCO27XkiIfdPHlAnX58ngqzsWXUx5Q7IHVjzcylphRUX3KeJfGe9e3XiP~wBnrWxbRU6RTHJi2akMrR3qWlbLyYhhwFx9aWZj41cNnYmVczIJ0PTwqeN2C7GKY4auXiYFmR-QGsl-twOpP3WzsfUiGaF8V39n6clPMV~kfTHQ6cN4ZOmTnyhQgcZNsFHj0RoB6WDMlBXMvoNIOalH5kkHugVwcA__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fee-fa00-7883-aa9e-6fb017e97672/output/model.stl?Expires=4927910400&Signature=pgIm0w1xbQ5dTi6mNBNqxs5ZAQfrIk2ZL6AtIqIQMZzY9f3zQWY~IfEn6ewhKpFk3850ElW6LZV5HQy7h5UtY2bQk9vWOVDWjBCql8pi4pb8~4EcxSXEWEUel9YLVQ4cVv8UC~jrValwKIy~KBeAuf2qCXY9BNsrjFxDyJ3LwlNpiDUN45wcv1JXD63F9Zp-kJOZg6saIYHpLrHII-aFrBchxajMtB31wGIOZiDDxeAYzys6WnXfxiGtKQK~PxnVrrCBPfJWXFCt0v4xhQTFYohAypr218TkgVGygQ5GjWUQoC0yiOxLXU7xwf9bsZZFiOaSvTbJiyLTv~HH~NVwrQ__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  },
+  {
+    "taskId": "019d1fef-0643-714f-91c7-a252e72f3b58",
+    "assetId": "tree2",
+    "category": "trees",
+    "variation": 2,
+    "prompt": "low poly pine tree, triangular shape, stylized forest",
+    "status": "SUCCEEDED",
+    "created_at": "2026-03-24T13:00:52.113Z",
+    "progress": 100,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fef-0643-714f-91c7-a252e72f3b58/output/model.glb?Expires=4927910400&Signature=GUv4XZd-b6N48O1TzuaN52FePW30MLowW8JDoEXMShitoB5JNRT~aI9BO8Vb183LqG~tQq9i21-rh-3SZ8LPyD6wyzLF2ZFBbTUdRnWO2KjdnCJN0pOeeCDd8O2pBPnB~CfheQefaikAmiL6LyW3kQDZW8Juk5BMdBYoypKBVXcpOo5OwPtnwWg5hL~GtJJUp-DrRCCFDxJQSIMkqN9tF-2FKHhCG7cnMB~Rha~rxJygsF~W4XMBT-jVys6We3frsPmVGPh5k44AnDpbzWKc9OSCW7I8z1Xnrz1MARgx3gdQV-ZdSdIAxGAahL3fKJD2OSkX08DkMfqZ6toRo3epNQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "fbx": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fef-0643-714f-91c7-a252e72f3b58/output/model.fbx?Expires=4927910400&Signature=feBif0KX0NVeKbVuBC33tBnRLtN3yaGFg18RxajOMgUgtHjYWIT8Wx6bGKZpbtG1RO03GRqyzSWHDpLRRiAQV86-FokX6e2J~yiGQssaDUEhE1k6-vjpUPcoUseBvi~P7YgW6q6DWsejJcM6XWbqwXPQSJvbLibuB0g-8Br7SZ4aIqhepakxqcGLeKrLl4CHdM79es1BJdu1u7~wOZvoq7Gest-arfMUioCdIrKM0Vu~GYzKk2Ivl2D7~13p9nT22lLlYIxN6lgzISm3YfLw4vRgHUFX8BiBYadF4oYDdITr600wcbMd2q-waAx0wxpHsta47u2631Ma5-Pl~VsF4g__&Key-Pair-Id=KL5I0C8H7HX83",
+      "usdz": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fef-0643-714f-91c7-a252e72f3b58/output/model.usdz?Expires=4927910400&Signature=nDeF-uY-xqB3fgKcBEWTSS24Pvf7KGLYIV2ulhLeceehh-8pn5DBZCWykJqfkxyE-f2yYfoNOfEubgNdsrem2gfgPRinQGSBHk8sFci-RdDg1KmSzSc0DA4gRUC9Oa7dvfyQhLz7z1S-lGmdfsXWtro-Ot9TFxNhCf9ggKBcLBVP96tH7ugYYc6SxQ38XYkKNGZHaE~S5TrIN-GZ93PbQbeJznNcbLUpKzJMk4ONXg7mT2ZwlL59J1CyqCJYURZuqwwIKDbC0DY52EZAqiQY0TCMZ3GWnwSrt7nJdHEymPFcBIeFrtneEjABdhK04Vp8aE8C1NPxG51I-yzL6TK9zw__&Key-Pair-Id=KL5I0C8H7HX83",
+      "obj": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fef-0643-714f-91c7-a252e72f3b58/output/model.obj?Expires=4927910400&Signature=IjB7IgpqTFgGp9Ev-AiasqI4XFPaxdpfE5oqq1wZfQj74uvhfvstEc9qKOn9BCDR~-8MJzDKAnm5QINzmAVhBAMXNGzSYKKB9HjQk4pseJF6aHRNNW3pdfdekVW1UCvFgH-HUG8DHQ87pcAQe-HuGjqcuQ0H0X1K4~WlGNpyqz24-ZTdAmptYGFV0eu-MSHfeelVPuxVomC48DtFluoRBEg1t9YZxa54umyfjyfCppr0DgTgMIq92176RE5txk73HeNxMXtaAVIJR6ExKHPw9ruF87TU~yBXI8pwMqZ4SJKrH-0gx779tKt38OjPl4DjEClIO2TZ17k~Hm6185vqWQ__&Key-Pair-Id=KL5I0C8H7HX83",
+      "stl": "https://assets.meshy.ai/69004cf8-2d46-458b-8aae-00570b22439d/tasks/019d1fef-0643-714f-91c7-a252e72f3b58/output/model.stl?Expires=4927910400&Signature=L9mi2t8P1tMFRb-eQ8Nus1nOXv5OiasM~YNvUG4nYFiKsykMsC2QheNWx8ziPuikiw5gIardzK5rKda3d3QcBXi6vNYJbbzqQg4ojNjlGtN~yy0B1VkFMKHtHPI8dbJVH2LfKOrlvHIEI89ASTXJyGzFV1p8oeUkUFytodi6yRaM8T9OKWVBGMb~4V7sMS1RVKWGJoiAc9mk-FsUcSDZPsDGQDSBAIcnF-R0OkyqHk8UYbRwVrqoWeG6c2jPt-lu5G9YiEVPrkHXga9N8DFvbTT5LchfPRUxmrehulsHyOAVnPVq8vzco2x1Yb8BAVV5ynT9PzQDhTQ65IjPf3xCSg__&Key-Pair-Id=KL5I0C8H7HX83"
+    }
+  }
+]

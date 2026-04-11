@@ -14,19 +14,11 @@ export class WordCardSystem {
   }
 
   onCorrectCollected(obj) {
-    // Visual feedback - remove card
-    if (obj.mesh) {
-      this.scene.remove(obj.mesh);
-      obj.mesh.visible = false;
-    }
+    // Logic for scores/level advance is handled in Game.js
   }
 
   onWrongCollected(obj) {
-    // Visual feedback - remove card
-    if (obj.mesh) {
-      this.scene.remove(obj.mesh);
-      obj.mesh.visible = false;
-    }
+    // Logic for hit reaction is handled in Game.js
   }
 
   update(dt) {
@@ -35,7 +27,11 @@ export class WordCardSystem {
     for (const obj of objects) {
       if (obj.type === 'word_card_correct' || obj.type === 'word_card_wrong') {
         if (obj.mesh && obj.mesh.visible) {
-          obj.mesh.position.y = 1.2 + Math.sin(Date.now() * 0.003 + obj.mesh.id) * 0.15;
+          if (obj.baseY === undefined) {
+             obj.baseY = obj.mesh.position.y;
+          }
+          // The floating animation is now relative to the track's height when the card was spawned!
+          obj.mesh.position.y = obj.baseY + Math.sin(Date.now() * 0.003 + obj.mesh.id) * 0.15;
         }
       }
     }

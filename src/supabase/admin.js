@@ -101,3 +101,11 @@ export async function deleteVerse(id) {
     .eq('id', id);
   if (error) throw error;
 }
+export async function deletePlayer(id) {
+  if (!supabase) throw new Error('Supabase 설정이 필요합니다.');
+  const { error } = await supabase
+    .from('players')
+    .delete()
+    .eq('id', id);
+  if (error) throw error;
+}

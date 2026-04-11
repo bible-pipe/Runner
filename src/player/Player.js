@@ -8,10 +8,22 @@ const JUMP_DURATION = 0.6;
 export class Player {
   constructor(scene) {
     this.scene = scene;
-    this.mesh = assetLoader.createPlayerMesh();
-    // Fix 6: Move player closer to camera (z=3 instead of z=0)
-    this.mesh.position.set(0, 0, 3);
+    this.placeholderMesh = assetLoader.createPlayerMesh();
+    this.mesh = this.placeholderMesh;
+    // Base position handles curve placing; mesh gets transformed
     this.scene.add(this.mesh);
+
+    // Virtual position relative to current curve point (x: lane offset, y: jump height, z: 0)
+    this.localPosition = new THREE.Vector3(0, 0, -2.0);
+
+    // Animation properties
+    this.mixer = null;
+    this.animations = {};
+    this.currentAction = null;
+    this.modelLoaded = false;
+
+    // Load actual model
+    this._loadModel();
 
     // Lane system
     this.currentLane = 1; // 0: Left, 1: Center, 2: Right
@@ -49,8 +61,95 @@ export class Player {
     this.boostCooldown = 10;
   }
 
+  async _loadModel() {
+    try {
+      const basePath = '/assets/models/Meshy_AI_Joyful_Schoolboy_Runn_biped/Meshy_AI_Joyful_Green_Baseball_biped/';
+      
+      const animationFiles = {
+        run: 'Meshy_AI_Joyful_Green_Baseball_biped_Animation_Running_withSkin.glb',
+        sprint: 'Meshy_AI_Joyful_Green_Baseball_biped_Animation_RunFast_withSkin.glb',
+        jump: 'Meshy_AI_Joyful_Green_Baseball_biped_Animation_Unarmed_Vault_withSkin.glb',
+        hit: 'Meshy_AI_Joyful_Green_Baseball_biped_Animation_Hit_Reaction_withSkin.glb'
+      };
+
+      // Load all GLBs in parallel
+      const results = {};
+      const loadPromises = Object.entries(animationFiles).map(async ([key, fileName]) => {
+        try {
+          const gltf = await assetLoader.loadGLB(basePath + fileName);
+          results[key] = gltf;
+        } catch (err) {
+          console.error(`Failed to load animation file: ${fileName}`, err);
+        }
+      });
+
+      await Promise.all(loadPromises);
+
+      // We need at least the 'run' model to start
+      if (!results.run) {
+        throw new Error("Base 'run' model failed to load.");
+      }
+
+      const model = results.run.scene;
+      model.position.copy(this.mesh.position);
+      model.rotation.y = Math.PI; // Fix for Meshy model orientation
+      model.scale.set(1.5, 1.5, 1.5); // Adjust scale if needed
+      model.traverse(node => {
+        if (node.isMesh) {
+          node.castShadow = true;
+          node.receiveShadow = true;
+        }
+      });
+
+      // Remove placeholder, add model
+      this.scene.remove(this.placeholderMesh);
+      this.scene.add(model);
+      this.mesh = model;
+
+      // Setup animations
+      this.mixer = new THREE.AnimationMixer(model);
+      
+      // Map animations from each loaded GLB
+      Object.entries(results).forEach(([key, gltf]) => {
+        if (gltf.animations && gltf.animations.length > 0) {
+          // Meshy GLBs usually have one main animation per file
+          this.animations[key] = gltf.animations[0];
+          console.log(`Mapped animation '${key}' from ${animationFiles[key]}`);
+        }
+      });
+
+      this.modelLoaded = true;
+      this.playAnimation('run'); // Default
+    } catch (err) {
+      console.error("Failed to load player character model:", err);
+    }
+  }
+
+  playAnimation(name) {
+    if (!this.mixer || !this.animations[name]) return;
+    
+    const clip = this.animations[name];
+    const newAction = this.mixer.clipAction(clip);
+    
+    if (this.currentAction === newAction) return;
+
+    if (this.currentAction) {
+      this.currentAction.fadeOut(0.2);
+    }
+
+    newAction.reset()
+      .setEffectiveTimeScale(1)
+      .setEffectiveWeight(1)
+      .fadeIn(0.2)
+      .play();
+
+    this.currentAction = newAction;
+  }
+
   reset() {
-    this.mesh.position.set(0, 0, 3);
+    this.localPosition.set(0, 0, -2.0);
+    this.mesh.position.set(0, 0, 0);
+    this.mesh.rotation.set(0, 0, 0);
     this.mesh.scale.set(1, 1, 1);
     this.currentLane = 1;
     this.lastInput = { left: false, right: false };
@@ -89,6 +188,13 @@ export class Player {
         this.isStunned = false;
         this.stunTimer = 0;
       }
+      this.playAnimation('hit');
+    } else if (this.isJumping) {
+      this.playAnimation('jump');
+    } else if (this.isBoosting) {
+      this.playAnimation('sprint');
+    } else {
+      this.playAnimation('run');
     }
 
     // --- STRICT LANE-BASED MOVEMENT SYSTEM ---
@@ -125,15 +231,12 @@ export class Player {
     const targetX = LANES[this.currentLane];
 
     // Smooth movement interpolation
-    this.mesh.position.x += (targetX - this.mesh.position.x) * 0.25;
+    this.localPosition.x += (targetX - this.localPosition.x) * 0.25;
 
     // Hard snap (anti floating error)
-    if (Math.abs(this.mesh.position.x - targetX) < 0.01) {
-      this.mesh.position.x = targetX;
+    if (Math.abs(this.localPosition.x - targetX) < 0.01) {
+      this.localPosition.x = targetX;
     }
-
-    // Debug logs
-    console.log("Lane:", this.currentLane, "TargetX:", targetX, "ActualX:", this.mesh.position.x);
 
     // --- DIAGONAL MOVEMENT / FULL AIR CONTROL ---
     if (input && input.jump && !this.isJumping && !this.isStunned) {
@@ -158,17 +261,17 @@ export class Player {
       const t = this.jumpTime / JUMP_DURATION;
       if (t >= 1) {
         this.isJumping = false;
-        this.mesh.position.y = this.baseY;
+        this.localPosition.y = this.baseY;
         this.jumpTime = 0;
       } else {
         // Parabolic arc
-        this.mesh.position.y = this.baseY + JUMP_HEIGHT * 4 * t * (1 - t);
+        this.localPosition.y = this.baseY + JUMP_HEIGHT * 4 * t * (1 - t);
       }
     }
 
-    // Running animation (slight bob)
-    if (!this.isJumping) {
-      this.mesh.position.y = this.baseY + Math.sin(Date.now() * 0.01) * 0.05;
+    // Running animation (slight bob) - Only for placeholder
+    if (!this.isJumping && !this.modelLoaded) {
+      this.localPosition.y = this.baseY + Math.sin(Date.now() * 0.01) * 0.05;
     }
 
     // Hit flash (extended for stun)
@@ -185,10 +288,10 @@ export class Player {
       }
     }
 
-    // Stun shake effect
+    // Stun shake effect relies on localX
     if (this.isStunned) {
       const shake = Math.sin(Date.now() * 0.03) * 0.05;
-      this.mesh.position.x += shake;
+      this.localPosition.x += shake;
     }
 
     // --- BOOSTER UPDATE ---
@@ -204,6 +307,11 @@ export class Player {
       }
     }
 
+    // Update Mixer
+    if (this.mixer) {
+      this.mixer.update(dt);
+    }
+
     // Update collider
     this._updateCollider();
   }
@@ -216,8 +324,13 @@ export class Player {
     this.collider.setFromCenterAndSize(center, half.clone().multiplyScalar(2));
   }
 
+  // Now returns the actual world position after Game maps it
   getPosition() {
     return this.mesh.position;
+  }
+
+  getLocalPosition() {
+    return this.localPosition;
   }
 
   getCollider() {
